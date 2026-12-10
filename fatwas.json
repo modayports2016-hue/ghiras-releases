@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-11",
   "categories": [
     {
@@ -152,6 +152,19 @@
       ],
       "src": "قناة الشيخ عصام جاد على يوتيوب",
       "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-fatwa-1/12-fatwa-10.mp3"
+    },
+    {
+      "id": "fatwa-11",
+      "cat": "hajj",
+      "q": "هل تطوف الحائض للإفاضة لأجل ضرورة السفر؟",
+      "dur": "1:52",
+      "tags": [
+        "women"
+      ],
+      "src": "3 فتاوى الحج والعمرة — قناة الشيخ عصام جاد على يوتيوب",
+      "attribution": "منقول بصوت الشيخ عن الشيخ ابن عثيمين رحمه الله",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-fatwa-1/fatwa-11.mp3",
+      "youtube": "https://www.youtube.com/watch?v=Cmn1kx7OSV4"
     }
   ]
 }
