@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "categories": [
+    {
+      "key": "salah",
+      "label": "الصلاة"
+    },
+    {
+      "key": "family",
+      "label": "الأسرة"
+    },
+    {
+      "key": "hajj",
+      "label": "الحج"
+    },
+    {
+      "key": "janaiz",
+      "label": "الجنائز"
+    },
+    {
+      "key": "hayd",
+      "label": "الحيض والنفاس"
+    }
+  ],
+  "filters": [
+    {
+      "key": "women",
+      "label": "المرأة المسلمة"
+    },
+    {
+      "key": "youth",
+      "label": "الشباب"
+    }
+  ],
+  "items": []
+}
