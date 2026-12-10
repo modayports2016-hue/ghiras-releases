@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "sources": [
+    { "key": "khawatir", "name": "خواطر دعوية", "url": "https://www.youtube.com/@saed123451" },
+    { "key": "riwayat", "name": "روايات عربي لكل عربي", "url": "https://www.youtube.com/@mahmoudalsayedail4575" }
+  ],
+  "videos": [
+    { "videoId": "D4vsXHgsiFE", "title": "صفة الكلام — معارج القبول | الشيخ د. عصام جاد", "source": "khawatir", "duration": "43:08", "start": 0, "end": 0 },
+    { "videoId": "LQfdNptF9gU", "title": "صفة العلم الإلهي — معارج القبول | الشيخ د. عصام جاد", "source": "khawatir", "duration": "45:41", "start": 0, "end": 0 },
+    { "videoId": "Q3jxnyH_iTk", "title": "شرح دليل الطالب — المجلس ٢٠ | المسح على الخفين: الشرط الثاني", "source": "khawatir", "duration": "11:59", "start": 0, "end": 0 },
+    { "videoId": "blwtWVG69ak", "title": "شرح دليل الطالب — المجلس ٢٠ | المسح على الخفين: الشرط الأول", "source": "khawatir", "duration": "7:55", "start": 0, "end": 0 },
+    { "videoId": "YjWQNUtgnxs", "title": "سنن الوضوء | السنة ١٨: أن يتولى وضوءه بنفسه | الشيخ عصام جاد", "source": "khawatir", "duration": "1:14", "start": 0, "end": 0 },
+    { "videoId": "Bhfrc3YKyLw", "title": "النقض الجلي لحجة المجاز العقلي | د. سلطان العميري", "source": "khawatir", "duration": "27:34", "start": 0, "end": 0 },
+    { "videoId": "UezKBZQlf2U", "title": "روايات عربي لكل عربي — ١٣ سلسلة صوتية كاملة مجانًا", "source": "riwayat", "duration": "3:01", "start": 0, "end": 0 },
+    { "videoId": "sDXI-XvjPw4", "title": "قاطع الطريق اللي كتب أعظم مرثية في العربية | مالك بن الرَّيْب", "source": "riwayat", "duration": "3:01", "start": 0, "end": 0 },
+    { "videoId": "ZyyF6VGHu5c", "title": "القصيدة اللي كتبها وهو بيموت | مالك بن الرَّيْب", "source": "riwayat", "duration": "3:05", "start": 0, "end": 0 },
+    { "videoId": "L_N9nEMRrO8", "title": "تاريخ الجبرتي: الحملة الفرنسية على مصر | الجزء 1", "source": "riwayat", "duration": "42:03", "start": 0, "end": 0 },
+    { "videoId": "inNsMtWOM-g", "title": "تاريخ الجبرتي: الحملة الفرنسية على مصر | الجزء 8", "source": "riwayat", "duration": "8:04", "start": 0, "end": 0 },
+    { "videoId": "CzYT41ElAq8", "title": "المثقف والسلطة | الجزء 39: أرباب دائبة الخذلان (8)", "source": "riwayat", "duration": "7:00", "start": 0, "end": 0 }
+  ]
+}
