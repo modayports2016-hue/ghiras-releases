@@ -1,22 +1,190 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-10",
+  "note": "مقاطع قصيرة قائمة بذاتها، كل واحد بيفيد بفكرة. مفيش دروس كاملة ولا خطب من أولها لآخرها.",
   "sources": [
-    { "key": "khawatir", "name": "خواطر دعوية", "url": "https://www.youtube.com/@saed123451" },
-    { "key": "riwayat", "name": "روايات عربي لكل عربي", "url": "https://www.youtube.com/@mahmoudalsayedail4575" }
+    {
+      "key": "khawatir",
+      "name": "خواطر دعوية",
+      "url": "https://www.youtube.com/@saed123451"
+    },
+    {
+      "key": "riwayat",
+      "name": "روايات عربي لكل عربي",
+      "url": "https://www.youtube.com/@mahmoudalsayedail4575"
+    }
   ],
   "videos": [
-    { "videoId": "D4vsXHgsiFE", "title": "صفة الكلام — معارج القبول | الشيخ د. عصام جاد", "source": "khawatir", "duration": "43:08", "start": 0, "end": 0 },
-    { "videoId": "LQfdNptF9gU", "title": "صفة العلم الإلهي — معارج القبول | الشيخ د. عصام جاد", "source": "khawatir", "duration": "45:41", "start": 0, "end": 0 },
-    { "videoId": "Q3jxnyH_iTk", "title": "شرح دليل الطالب — المجلس ٢٠ | المسح على الخفين: الشرط الثاني", "source": "khawatir", "duration": "11:59", "start": 0, "end": 0 },
-    { "videoId": "blwtWVG69ak", "title": "شرح دليل الطالب — المجلس ٢٠ | المسح على الخفين: الشرط الأول", "source": "khawatir", "duration": "7:55", "start": 0, "end": 0 },
-    { "videoId": "YjWQNUtgnxs", "title": "سنن الوضوء | السنة ١٨: أن يتولى وضوءه بنفسه | الشيخ عصام جاد", "source": "khawatir", "duration": "1:14", "start": 0, "end": 0 },
-    { "videoId": "Bhfrc3YKyLw", "title": "النقض الجلي لحجة المجاز العقلي | د. سلطان العميري", "source": "khawatir", "duration": "27:34", "start": 0, "end": 0 },
-    { "videoId": "UezKBZQlf2U", "title": "روايات عربي لكل عربي — ١٣ سلسلة صوتية كاملة مجانًا", "source": "riwayat", "duration": "3:01", "start": 0, "end": 0 },
-    { "videoId": "sDXI-XvjPw4", "title": "قاطع الطريق اللي كتب أعظم مرثية في العربية | مالك بن الرَّيْب", "source": "riwayat", "duration": "3:01", "start": 0, "end": 0 },
-    { "videoId": "ZyyF6VGHu5c", "title": "القصيدة اللي كتبها وهو بيموت | مالك بن الرَّيْب", "source": "riwayat", "duration": "3:05", "start": 0, "end": 0 },
-    { "videoId": "L_N9nEMRrO8", "title": "تاريخ الجبرتي: الحملة الفرنسية على مصر | الجزء 1", "source": "riwayat", "duration": "42:03", "start": 0, "end": 0 },
-    { "videoId": "inNsMtWOM-g", "title": "تاريخ الجبرتي: الحملة الفرنسية على مصر | الجزء 8", "source": "riwayat", "duration": "8:04", "start": 0, "end": 0 },
-    { "videoId": "CzYT41ElAq8", "title": "المثقف والسلطة | الجزء 39: أرباب دائبة الخذلان (8)", "source": "riwayat", "duration": "7:00", "start": 0, "end": 0 }
+    {
+      "videoId": "Tn43OSeytbw",
+      "title": "لا تنظر إلى صغر المعصية | روضة العقلاء ونزهة الفضلاء — الشيخ د. عصام جاد",
+      "source": "khawatir",
+      "duration": "2:38",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "20pJngBUd5U",
+      "title": "الفلاح والحية | فاكهة الخلفاء ومفاكهة الظرفاء لابن عربشاه",
+      "source": "riwayat",
+      "duration": "2:57",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "GFlHC9W-few",
+      "title": "يا عبادي كلكم ضال إلا من هديت | صفة العلم الإلهي",
+      "source": "khawatir",
+      "duration": "0:55",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "hA9CvPjpiag",
+      "title": "رحيل الفرنساوية عن مصر | تاريخ الجبرتي",
+      "source": "riwayat",
+      "duration": "1:07",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "uMML5BXm27I",
+      "title": "أول تَمكُّن المرء من مكارم الأخلاق لزومُ العقل | روضة العقلاء — المقطع الثالث",
+      "source": "khawatir",
+      "duration": "2:50",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "70Xj8E7uGrI",
+      "title": "وصية ملك يحتضر | حكاية شهريار من «فاكهة الخلفاء»",
+      "source": "riwayat",
+      "duration": "2:57",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "wkChzbLsvcI",
+      "title": "والعاقل يُكرم على غير مال | روضة العقلاء",
+      "source": "khawatir",
+      "duration": "2:55",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "vwwgRsQGUQ0",
+      "title": "اغتيال كليبر | تاريخ الجبرتي",
+      "source": "riwayat",
+      "duration": "2:01",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "MCg6uUES5_E",
+      "title": "إلى أين المصير؟ | ماذا تقول لربك غدًا؟",
+      "source": "khawatir",
+      "duration": "1:45",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "IAJbswzUHcI",
+      "title": "العريش وحصار يافا | تاريخ الجبرتي",
+      "source": "riwayat",
+      "duration": "2:27",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "hSgcl9K_90U",
+      "title": "أصبحت من الدنيا راحلًا | كلمات الشافعي على فراش الموت",
+      "source": "khawatir",
+      "duration": "1:56",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "k7XX8-EnmRc",
+      "title": "بيان بونابرت لأهل مصر | تاريخ الجبرتي",
+      "source": "riwayat",
+      "duration": "2:35",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "EsyWn57OkaQ",
+      "title": "لو تعلمون ما أعلم لضحكتم قليلًا ولبكيتم كثيرًا",
+      "source": "khawatir",
+      "duration": "1:06",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "7bb-nutqRPI",
+      "title": "من هو المثقف؟ | المثقف والسلطة لإدوارد سعيد",
+      "source": "riwayat",
+      "duration": "0:37",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "yTLXvU-aReg",
+      "title": "علم الله ليس كعلم المخلوقين | صفة العلم الإلهي",
+      "source": "khawatir",
+      "duration": "0:49",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "ZGX0N790HhI",
+      "title": "الضمير والسلطة | خمسات",
+      "source": "riwayat",
+      "duration": "2:47",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "23zxs_BLupw",
+      "title": "خير الشرين: الموازنة بين المفاسد والمصالح | روضة العقلاء — المقطع الخامس",
+      "source": "khawatir",
+      "duration": "2:50",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "sEjW9-8nqY4",
+      "title": "أماني بلا عمل | هل أنت ممن يعمل بطاعة الله؟",
+      "source": "khawatir",
+      "duration": "0:37",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    },
+    {
+      "videoId": "YjWQNUtgnxs",
+      "title": "سنن الوضوء | السنة ١٨: أن يتولى وضوءه بنفسه",
+      "source": "khawatir",
+      "duration": "1:14",
+      "start": 0,
+      "end": 0,
+      "kind": "short"
+    }
   ]
 }
