@@ -1,8 +1,27 @@
 {
- "version": 2,
- "batch": "bag-2026-12-11-ramadan",
+ "version": 3,
+ "batch": "bag-2026-12-11-taharah",
  "updated": "2026-12-11",
  "items": [
+  {
+   "id": "tah-01",
+   "type": "لوحة",
+   "batch": "bag-2026-12-11-taharah",
+   "badge": "فقه الطهارة",
+   "quote": "لوحة ١ — الطهارة: يعني إيه؟",
+   "sub": "سلسلة فقه الطهارة للنساء والفتيات • مخطط تشجيري مبسط",
+   "source": "",
+   "path": [
+    "خطوات النور",
+    "واحة المربيات"
+   ],
+   "track": [
+    "young",
+    "mothers"
+   ],
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-taharah/taharah-01-panel.jpg",
+   "a4_pdf_url": null
+  },
   {
    "id": "ram-01",
    "type": "بطاقة",
