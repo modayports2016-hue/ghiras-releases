@@ -1,47 +1,95 @@
 {
-  "version": 1,
-  "batch": "bag-2026-12-11",
-  "updated": "2026-12-11",
-  "items": [
-    {
-      "id": "bag-01",
-      "type": "بطاقة",
-      "badge": "شفاء القلوب",
-      "quote": "إنَّ للحسنةِ لنورًا في القلبِ، وقوَّةً في البدنِ، وضياءً في الوجهِ، وسعةً في الرزقِ، ومحبَّةً في قلوبِ الخلقِ",
-      "sub": "قال بعضُ السلف، ويُروى عن ابن عبَّاس",
-      "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
-      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-01-share.png",
-      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-01-a4.pdf"
-    },
-    {
-      "id": "bag-02",
-      "type": "بطاقة",
-      "badge": "شفاء القلوب",
-      "quote": "في مدحِ الإنسانِ نفسَه وثنائِه عليها نهيٌ من اللهِ عزَّ وجل؛ ﴿فلا تُزكُّوا أنفسَكم﴾",
-      "sub": "تزكية النفس بالثناء عليها تُطفئ نور القلب",
-      "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
-      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-02-share.png",
-      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-02-a4.pdf"
-    },
-    {
-      "id": "bag-03",
-      "type": "بطاقة",
-      "badge": "شفاء القلوب",
-      "quote": "القلبُ الحيُّ المنوَّرُ يسمعُ ويبصرُ ويعقلُ؛ فحياتُه بالإيمانِ والطاعةِ، ونورُه نورُ البصيرةِ",
-      "sub": "حياة القلب ونوره من الإيمان والطاعة",
-      "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ١٠",
-      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-03-share.png",
-      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-03-a4.pdf"
-    },
-    {
-      "id": "bag-04",
-      "type": "مطوية",
-      "badge": "أثر العمل في القلب",
-      "quote": "ستُّ كلماتٍ من السلف في أثر الطاعة والمعصية على القلب",
-      "sub": "مطوية A4 جاهزة للطباعة — ٣٠٠dpi",
-      "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
-      "share_image_url": null,
-      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-04-mutawiya-a4.pdf"
-    }
-  ]
+ "version": 2,
+ "batch": "bag-2026-12-11-ramadan",
+ "updated": "2026-12-11",
+ "items": [
+  {
+   "id": "ram-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-11-ramadan",
+   "badge": "غراس التربوية",
+   "quote": "كان قتادة يختم القرآن في سبع، فإذا دخل رمضان ختم في ثلاث ليال، فإذا دخل العشر ختم كل ليلة",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-01-a4.pdf"
+  },
+  {
+   "id": "ram-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-11-ramadan",
+   "badge": "غراس التربوية",
+   "quote": "وكان الشافعي رحمه الله يختم القرآن ستين ختمة في رمضان",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-02-a4.pdf"
+  },
+  {
+   "id": "ram-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-11-ramadan",
+   "badge": "غراس التربوية",
+   "quote": "شهر رمضان هو شهر القرآن؛ «شهر رمضان الذي أنزل فيه القرآن هدى للناس»",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-03-a4.pdf"
+  },
+  {
+   "id": "ram-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-11-ramadan",
+   "badge": "غراس التربوية",
+   "quote": "شهر رمضان شهر الجود والكرم؛ كان النبي ﷺ أجود الناس، وكان أجود ما يكون في رمضان",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-04-a4.pdf"
+  },
+  {
+   "id": "bag-01",
+   "type": "بطاقة",
+   "badge": "شفاء القلوب",
+   "quote": "إنَّ للحسنةِ لنورًا في القلبِ، وقوَّةً في البدنِ، وضياءً في الوجهِ، وسعةً في الرزقِ، ومحبَّةً في قلوبِ الخلقِ",
+   "sub": "قال بعضُ السلف، ويُروى عن ابن عبَّاس",
+   "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-01-a4.pdf",
+   "batch": "bag-2026-12-11"
+  },
+  {
+   "id": "bag-02",
+   "type": "بطاقة",
+   "badge": "شفاء القلوب",
+   "quote": "في مدحِ الإنسانِ نفسَه وثنائِه عليها نهيٌ من اللهِ عزَّ وجل؛ ﴿فلا تُزكُّوا أنفسَكم﴾",
+   "sub": "تزكية النفس بالثناء عليها تُطفئ نور القلب",
+   "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-02-a4.pdf",
+   "batch": "bag-2026-12-11"
+  },
+  {
+   "id": "bag-03",
+   "type": "بطاقة",
+   "badge": "شفاء القلوب",
+   "quote": "القلبُ الحيُّ المنوَّرُ يسمعُ ويبصرُ ويعقلُ؛ فحياتُه بالإيمانِ والطاعةِ، ونورُه نورُ البصيرةِ",
+   "sub": "حياة القلب ونوره من الإيمان والطاعة",
+   "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ١٠",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-03-a4.pdf",
+   "batch": "bag-2026-12-11"
+  },
+  {
+   "id": "bag-04",
+   "type": "مطوية",
+   "badge": "أثر العمل في القلب",
+   "quote": "ستُّ كلماتٍ من السلف في أثر الطاعة والمعصية على القلب",
+   "sub": "مطوية A4 جاهزة للطباعة — ٣٠٠dpi",
+   "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
+   "share_image_url": null,
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-04-mutawiya-a4.pdf",
+   "batch": "bag-2026-12-11"
+  }
+ ]
 }
