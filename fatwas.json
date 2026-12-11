@@ -29,6 +29,10 @@
     {
       "key": "rida",
       "label": "الرضاع"
+    },
+    {
+      "key": "ruqya",
+      "label": "الرقية والعقيدة"
     }
   ],
   "filters": [
@@ -165,6 +169,18 @@
       "attribution": "منقول بصوت الشيخ عن الشيخ ابن عثيمين رحمه الله",
       "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-fatwa-1/fatwa-11.mp3",
       "youtube": "https://www.youtube.com/watch?v=Cmn1kx7OSV4"
+    },
+    {
+      "id": "fatwa-12",
+      "cat": "ruqya",
+      "q": "حكم ذبح ذبيحة ووضع ملابس المولود في دمها بعد الولادة",
+      "dur": "2:21",
+      "tags": [
+        "women"
+      ],
+      "src": "مجالس الفتاوى فقهية (7) — قناة الشيخ عصام جاد على يوتيوب",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-fatwa-1/1-fatwa-12.mp3",
+      "youtube": "https://www.youtube.com/watch?v=4IoTM7biJdY"
     }
   ]
 }
