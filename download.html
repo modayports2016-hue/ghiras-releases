@@ -55,7 +55,7 @@ footer a{color:var(--sage)}
 <div class="badges"><span class="badge">مجاني بالكامل</span><span class="badge">بدون إعلانات</span><span class="badge gold">يعمل بدون إنترنت</span></div>
 <div class="cta">
 <a class="btn" href="https://github.com/modayports2016-hue/ghiras-releases/releases/latest/download/1-ghiras.apk" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>حمّلي التطبيق الآن</a>
-<div class="meta"><span>الإصدار <b>١٫٤٩</b></span><span>الحجم <b>٥٫٨ ميجابايت</b></span><span>أندرويد <b>٥٫٠ وأحدث</b></span><span>تاريخ النشر <b>١٢ ديسمبر ٢٠٢٦</b></span></div>
+<div class="meta"><span>الإصدار <b id="m-ver">١٫٥٠</b></span><span>الحجم <b id="m-size">٥٫٨ ميجابايت</b></span><span>أندرويد <b>٥٫٠ وأحدث</b></span><span>تاريخ النشر <b id="m-date">١٢ ديسمبر ٢٠٢٦</b></span></div>
 <p class="note">التحميل مباشر من صفحة الإصدارات على GitHub (ملف APK موقّع).</p>
 </div>
 </header>
@@ -86,5 +86,21 @@ footer a{color:var(--sage)}
 <div class="warn">التطبيق أندرويد فقط حاليًا (ملف APK)، ومش موجود على Google Play.</div>
 </section>
 <footer class="wrap"><p>غِراس — برعاية منصة خواطر دعوية</p><p><a href="https://github.com/modayports2016-hue/ghiras-releases/releases">كل الإصدارات السابقة</a></p></footer>
+<script>
+(function(){
+  var ar=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+  function n2ar(s){return String(s).replace(/[0-9]/g,function(d){return ar[+d]});}
+  fetch('https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases/latest',{cache:'no-store'})
+   .then(function(r){return r.json()})
+   .then(function(d){
+     if(!d||!d.tag_name) return;
+     var v=String(d.tag_name).replace(/^v/,'');
+     var el=document.getElementById('m-ver'); if(el) el.textContent=n2ar(v.replace('.','٫'));
+     var a=(d.assets||[])[0];
+     if(a&&a.size){var mb=(a.size/1048576).toFixed(1);var s=document.getElementById('m-size');if(s)s.textContent=n2ar(mb)+' ميجابايت';}
+     if(d.published_at){var dt=new Date(d.published_at);var months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];var dd=document.getElementById('m-date');if(dd)dd.textContent=n2ar(dt.getDate())+' '+months[dt.getMonth()]+' '+n2ar(dt.getFullYear());}
+   }).catch(function(){});
+})();
+</script>
 </body>
 </html>
