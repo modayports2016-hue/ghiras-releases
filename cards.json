@@ -1,8 +1,63 @@
 {
- "version": 3,
- "batch": "bag-2026-12-11-taharah",
- "updated": "2026-12-11",
+ "version": 4,
+ "batch": "bag-2026-12-12",
+ "updated": "2026-12-12",
  "items": [
+  {
+   "id": "d3-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-12",
+   "badge": "غراس التربوية",
+   "quote": "الإنسانُ قد يكون عنده شعبة من نفاق وكفر، وإن كان معه إيمان",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-01-a4.pdf"
+  },
+  {
+   "id": "d3-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-12",
+   "badge": "غراس التربوية",
+   "quote": "أربعٌ مَن كُنَّ فيه كان منافقًا خالصًا: إذا حدَّث كذَب، وإذا اؤتُمِن خان، وإذا عاهد غدَر، وإذا خاصَم فجَر (متفق عليه)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-02-a4.pdf"
+  },
+  {
+   "id": "d3-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-12",
+   "badge": "غراس التربوية",
+   "quote": "أدركتُ ثلاثين من أصحاب محمدٍ ﷺ، كلُّهم يخاف النفاق على نفسه",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-03-a4.pdf"
+  },
+  {
+   "id": "d3-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-12",
+   "badge": "غراس التربوية",
+   "quote": "وقلبٌ فيه مادتان: مادة تمدّه الإيمان، ومادة تمدّه النفاق",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-04-a4.pdf"
+  },
+  {
+   "id": "d3-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-12",
+   "badge": "غراس التربوية",
+   "quote": "ليس معنى «اهدنا الصراط المستقيم» الثبات على الإسلام فقط؛ المراد العمل بما أمر الله وترك ما نهى عنه، والعبد محتاج في كل صلاة أن يسأل الله الثبات",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-05-a4.pdf"
+  },
   {
    "id": "tah-01",
    "type": "لوحة",
