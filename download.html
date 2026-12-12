@@ -90,6 +90,12 @@ footer a{color:var(--sage)}
 (function(){
   var ar=['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
   function n2ar(s){return String(s).replace(/[0-9]/g,function(d){return ar[+d]});}
+  function dlText(n){
+    if(n===1) return 'مرة واحدة';
+    if(n===2) return 'مرتين';
+    if(n>=3&&n<=10) return n2ar(n)+' مرات';
+    return n2ar(n)+' مرة';
+  }
   fetch('https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases/latest',{cache:'no-store'})
    .then(function(r){return r.json()})
    .then(function(d){
@@ -100,7 +106,7 @@ footer a{color:var(--sage)}
      if(a&&a.size){var mb=(a.size/1048576).toFixed(1);var s=document.getElementById('m-size');if(s)s.textContent=n2ar(mb)+' ميجابايت';}
      if(a&&typeof a.download_count==='number'&&isFinite(a.download_count)&&a.download_count>=0){
        var w=document.getElementById('m-dl-wrap'), n=document.getElementById('m-dl');
-       if(w&&n){n.textContent=n2ar(a.download_count)+' مرة';w.removeAttribute('hidden');}
+       if(w&&n){n.textContent=dlText(a.download_count);w.removeAttribute('hidden');}
      }
      if(d.published_at){var dt=new Date(d.published_at);var months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];var dd=document.getElementById('m-date');if(dd)dd.textContent=n2ar(dt.getDate())+' '+months[dt.getMonth()]+' '+n2ar(dt.getFullYear());}
    }).catch(function(){});
