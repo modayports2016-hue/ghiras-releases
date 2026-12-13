@@ -1,8 +1,63 @@
 {
- "version": 5,
- "batch": "bag-2026-12-12",
+ "version": 6,
+ "batch": "bag-2026-12-13",
  "updated": "2026-12-13",
  "items": [
+  {
+   "id": "d4-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-13",
+   "badge": "غراس التربوية",
+   "quote": "عملٌ بلا علمٍ ضلال، وعلمٌ بلا عملٍ وبال",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-01-a4.pdf"
+  },
+  {
+   "id": "d4-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-13",
+   "badge": "غراس التربوية",
+   "quote": "الدنيا جهلٌ ومواتٌ إلا العلم، والعلم كله حجة إلا العمل، والعمل كله هباء إلا الإخلاص",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-02-a4.pdf"
+  },
+  {
+   "id": "d4-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-13",
+   "badge": "غراس التربوية",
+   "quote": "ليس العلم بكثرة الرواية، وإنما العالم من اتبع العلم واستعمله واقتدى بالسنن وإن كان قليل العلم",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-03-a4.pdf"
+  },
+  {
+   "id": "d4-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-13",
+   "badge": "غراس التربوية",
+   "quote": "مجرد العلم بالحق لا يحصل به الاهتداء إن لم يعمل بعلمه",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-04-a4.pdf"
+  },
+  {
+   "id": "d4-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-13",
+   "badge": "غراس التربوية",
+   "quote": "ليس بين العبد وبين ربه طريق أقرب إليه من الافتقار",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-05-a4.pdf"
+  },
   {
    "id": "d3-01",
    "type": "بطاقة",
