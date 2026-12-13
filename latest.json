@@ -1,5 +1,8 @@
 {
- "versionCode": 82,
- "versionName": "1.75",
- "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/latest/download/1-ghiras.apk"
+ "versionCode": 87,
+ "versionName": "1.80",
+ "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v1.80/1-ghiras.apk",
+ "sha256": "06cadb49a302ce1f2fa147e0924a3bf7a552a8fd316d646cceb9a839fa1c6628",
+ "size": 11141154,
+ "generated": "2026-12-13T19:12:36Z"
 }
