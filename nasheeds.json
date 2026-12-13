@@ -1,386 +1,66 @@
 {
- "version": 2,
- "updated": "2026-12-13",
- "items": [
-  {
-   "id": "nasheed-01",
-   "title": "صدقة",
-   "dur": "1:41",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/1-sadaqa.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-02",
-   "title": "خمس بطات",
-   "dur": "1:27",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/2-khams-batat.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-03",
-   "title": "بسم الله الحمد لله",
-   "dur": "1:34",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/3-bismillah-alhamdulillah.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-04",
-   "title": "الحمامة والنملة",
-   "dur": "2:18",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/4-al-hamama-wal-namla.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-05",
-   "title": "المسجد الأقصى",
-   "dur": "2:24",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/5-al-aqsa.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-06",
-   "title": "الرفق بالحيوان",
-   "dur": "2:07",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/6-rifq-bil-hayawan.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-07",
-   "title": "ذهب الليل طلع الفجر",
-   "dur": "2:24",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/7-dhahaba-al-layl.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-08",
-   "title": "في منزل أنثى الأسماك",
-   "dur": "2:40",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/8-fish-house-3.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-09",
-   "title": "دق دق الباب الخضروات",
-   "dur": "2:48",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/9-daq-daq-al-khudrawat.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "nasheed-10",
-   "title": "الصيصان",
-   "dur": "2:15",
-   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/10-al-sisyan.mp3",
-   "collection": "kids"
-  },
-  {
-   "id": "ghiras-01",
-   "title": "يا مشعلًا للخير",
-   "munshid": "أسامة السلمان",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-01.mp3",
-   "dur": "4:57",
-   "seconds": 297,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-02",
-   "title": "يا سيد القدر",
-   "munshid": "أفلح المسروري",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-02.mp3",
-   "dur": "2:22",
-   "seconds": 142,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-03",
-   "title": "ولمى قسا قلبي",
-   "munshid": "كلمات الإمام الشافعي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-03.mp3",
-   "dur": "2:58",
-   "seconds": 178,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-04",
-   "title": "ودعت روحي",
-   "munshid": "منصور الخليفي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-04.mp3",
-   "dur": "2:44",
-   "seconds": 164,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-05",
-   "title": "وإن ضعف المسير",
-   "munshid": "ياسر العجيلي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-05.mp3",
-   "dur": "3:07",
-   "seconds": 187,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-06",
-   "title": "هذا أبي",
-   "munshid": "عبد الله المهداوي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-06.mp3",
-   "dur": "2:56",
-   "seconds": 176,
-   "collection": "ghiras",
-   "track": "mothers"
-  },
-  {
-   "id": "ghiras-07",
-   "title": "هب النسيم",
-   "munshid": "علاء ناجي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-07.mp3",
-   "dur": "3:59",
-   "seconds": 239,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-08",
-   "title": "نظرة في شموخ يتيم",
-   "munshid": "مشاري العرادة",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-08.mp3",
-   "dur": "5:40",
-   "seconds": 340,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-09",
-   "title": "محمد ﷺ",
-   "munshid": "عبد الله المهداوي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-09.mp3",
-   "dur": "1:48",
-   "seconds": 108,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-10",
-   "title": "لو غنيت بأغلى اثنين",
-   "munshid": "عبد العزيز الوهيبي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-10.mp3",
-   "dur": "2:52",
-   "seconds": 172,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-11",
-   "title": "لجودك",
-   "munshid": "عبد الله المهداوي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-11.mp3",
-   "dur": "2:33",
-   "seconds": 153,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-12",
-   "title": "لا ترتحل",
-   "munshid": "",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-12.mp3",
-   "dur": "8:06",
-   "seconds": 486,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-13",
-   "title": "فرحة اللقاء",
-   "munshid": "عبد الله البشر",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-13.mp3",
-   "dur": "4:19",
-   "seconds": 259,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-14",
-   "title": "فداك العباد وجند شداد",
-   "munshid": "منشد الشهداء",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-14.mp3",
-   "dur": "5:31",
-   "seconds": 331,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-15",
-   "title": "سوى الله",
-   "munshid": "عمار صرصر",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-15.mp3",
-   "dur": "4:43",
-   "seconds": 283,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-16",
-   "title": "سمي تسامى",
-   "munshid": "زيد الزبيدي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-16.mp3",
-   "dur": "3:48",
-   "seconds": 228,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-17",
-   "title": "سلمت قلبي يا ربي",
-   "munshid": "",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-17.mp3",
-   "dur": "2:04",
-   "seconds": 124,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-18",
-   "title": "سكن فؤادك",
-   "munshid": "أيمن سنبل",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-18.mp3",
-   "dur": "3:12",
-   "seconds": 192,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-19",
-   "title": "سرت والشوق طريقي",
-   "munshid": "إبراهيم النقيب ومحمد عباس",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-19.mp3",
-   "dur": "2:41",
-   "seconds": 161,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-20",
-   "title": "رحلت فلم تعد دنياي دنيا",
-   "munshid": "",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-20.mp3",
-   "dur": "3:17",
-   "seconds": 197,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-21",
-   "title": "ذكرينا كيف مر الحزن",
-   "munshid": "عبد الله جابر",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-21.mp3",
-   "dur": "3:28",
-   "seconds": 208,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-22",
-   "title": "دين السلام",
-   "munshid": "بدر النفيس",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-22.mp3",
-   "dur": "2:45",
-   "seconds": 165,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-23",
-   "title": "دندن معي",
-   "munshid": "",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-23.mp3",
-   "dur": "1:03",
-   "seconds": 63,
-   "collection": "ghiras",
-   "track": "youth"
-  },
-  {
-   "id": "ghiras-24",
-   "title": "دع الأيام تفعل ما تشاء",
-   "munshid": "كلمات الإمام الشافعي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-24.mp3",
-   "dur": "2:38",
-   "seconds": 158,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-25",
-   "title": "خلسة",
-   "munshid": "محمد العود",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-25.mp3",
-   "dur": "4:21",
-   "seconds": 261,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-26",
-   "title": "حبًا عبدتك",
-   "munshid": "أحمد اليافعي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-26.mp3",
-   "dur": "4:34",
-   "seconds": 274,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-27",
-   "title": "تاج راسي",
-   "munshid": "محمد الشرمي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-27.mp3",
-   "dur": "2:40",
-   "seconds": 160,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-28",
-   "title": "بوح مكلوم",
-   "munshid": "عبد الله أبودجين",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-28.mp3",
-   "dur": "3:40",
-   "seconds": 220,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-29",
-   "title": "الموت حق",
-   "munshid": "عبد الله المهداوي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-29.mp3",
-   "dur": "5:48",
-   "seconds": 348,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-30",
-   "title": "الله يعلم ما نشكو من الألم",
-   "munshid": "عبد العزيز الراشد",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-30.mp3",
-   "dur": "14:06",
-   "seconds": 846,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-31",
-   "title": "الأم",
-   "munshid": "عبد الله المهداوي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-31.mp3",
-   "dur": "9:19",
-   "seconds": 559,
-   "collection": "ghiras",
-   "track": "mothers"
-  },
-  {
-   "id": "ghiras-32",
-   "title": "أيام عجاف",
-   "munshid": "أيمن مراد",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-32.mp3",
-   "dur": "3:45",
-   "seconds": 225,
-   "collection": "ghiras"
-  },
-  {
-   "id": "ghiras-33",
-   "title": "أمي",
-   "munshid": "عبد الله المهداوي",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-33.mp3",
-   "dur": "4:16",
-   "seconds": 256,
-   "collection": "ghiras",
-   "track": "mothers"
-  },
-  {
-   "id": "ghiras-34",
-   "title": "أرى فجرًا",
-   "munshid": "محمد العريني",
-   "audio": "https://modayports2016-hue.github.io/ghiras-releases/audio/nasheed/nasheed-34.mp3",
-   "dur": "3:25",
-   "seconds": 205,
-   "collection": "ghiras"
-  }
- ]
+  "version": 1,
+  "updated": "2026-12-11",
+  "items": [
+    {
+      "id": "nasheed-01",
+      "title": "صدقة",
+      "dur": "1:41",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/1-sadaqa.mp3"
+    },
+    {
+      "id": "nasheed-02",
+      "title": "خمس بطات",
+      "dur": "1:27",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/2-khams-batat.mp3"
+    },
+    {
+      "id": "nasheed-03",
+      "title": "بسم الله الحمد لله",
+      "dur": "1:34",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/3-bismillah-alhamdulillah.mp3"
+    },
+    {
+      "id": "nasheed-04",
+      "title": "الحمامة والنملة",
+      "dur": "2:18",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/4-al-hamama-wal-namla.mp3"
+    },
+    {
+      "id": "nasheed-05",
+      "title": "المسجد الأقصى",
+      "dur": "2:24",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/5-al-aqsa.mp3"
+    },
+    {
+      "id": "nasheed-06",
+      "title": "الرفق بالحيوان",
+      "dur": "2:07",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/6-rifq-bil-hayawan.mp3"
+    },
+    {
+      "id": "nasheed-07",
+      "title": "ذهب الليل طلع الفجر",
+      "dur": "2:24",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/7-dhahaba-al-layl.mp3"
+    },
+    {
+      "id": "nasheed-08",
+      "title": "في منزل أنثى الأسماك",
+      "dur": "2:40",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/8-fish-house-3.mp3"
+    },
+    {
+      "id": "nasheed-09",
+      "title": "دق دق الباب الخضروات",
+      "dur": "2:48",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/9-daq-daq-al-khudrawat.mp3"
+    },
+    {
+      "id": "nasheed-10",
+      "title": "الصيصان",
+      "dur": "2:15",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-nasheed-1/10-al-sisyan.mp3"
+    }
+  ]
 }
