@@ -46,7 +46,7 @@
 <body>
 <div class="wrap">
   <header>
-    <div class="logo">🌿</div>
+    <div class="logo"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c0-6 0-9 0-12"/><path d="M12 9c0-3 2.5-5.5 6-5.5 0 3.5-2.5 6-6 6z"/><path d="M12 13c0-2.8-2.2-5-5-5 0 2.8 2.2 5 5 5z"/></svg></div>
     <div class="brand">غِراس</div>
     <div class="sub">تطبيق تربوي إيماني للمرأة المسلمة</div>
     <div class="verse">﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾</div>
@@ -54,7 +54,7 @@
 
   <div class="card">
     <div class="ver">آخر نسخة <b id="ver-name">١٫٨١</b></div>
-    <div class="meta" id="ver-meta">الحجم 11,145,313 بايت · أندرويد</div>
+    <div class="meta" id="ver-meta">الحجم ١١٬١٤٥٬٣١٣ بايت · أندرويد</div>
     <div class="count">
       <span class="ic">⬇</span>
       <span class="n" id="dl-count">٦٬٠٨٧</span>
@@ -87,7 +87,7 @@
 <script>
 (function(){
   var API='https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases/latest';
-  function arNum(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
+  function arNum(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}).replace(/\./g,'\u066B');}
   function withCommas(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');}
   var FALLBACK_DOWNLOADS=6087;
   function arDigits(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
@@ -121,7 +121,7 @@
     var v=(d.tag_name||'').replace(/^v/,'');
     if(v){var el=document.getElementById('ver-name');if(el)el.textContent=arNum(v);var f=document.getElementById('foot-ver');if(f)f.textContent=arNum(v);}
     var a=(d.assets||[]).filter(function(x){return /\.apk$/i.test(x.name);})[0];
-    if(a&&a.size){var m=document.getElementById('ver-meta');if(m)m.textContent='الحجم '+withCommas(a.size)+' بايت · أندرويد';}
+    if(a&&a.size){var m=document.getElementById('ver-meta');if(m)m.textContent='الحجم '+arThousands(a.size)+' بايت · أندرويد';}
   }).catch(function(){});
 })();
 </script>
