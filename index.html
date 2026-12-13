@@ -57,9 +57,10 @@
     <div class="meta" id="ver-meta">الحجم ١١٬١٤٥٬٣١٣ بايت · أندرويد</div>
     <div class="count">
       <span class="ic">⬇</span>
-      <span class="n" id="dl-count">٦٬٠٨٧</span>
+      <span class="n" id="dl-count">٧٠</span>
       <span class="lbl">تحميل للتطبيق</span>
     </div>
+    <div class="dlnote" id="content-count" style="margin:-10px 0 14px">و٦٬٠٢١ تحميل للمحتوى (صوتيات وملفات)</div>
     <a class="dl" id="dl-btn" href="https://github.com/modayports2016-hue/ghiras-releases/releases/latest/download/1-ghiras.apk">
       <span class="ico">⬇</span>
       <span>حمّلي التطبيق</span>
@@ -89,29 +90,34 @@
   var API='https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases/latest';
   function arNum(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}).replace(/\./g,'\u066B');}
   function withCommas(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');}
-  var FALLBACK_DOWNLOADS=6087;
+  var FALLBACK_APK=70, FALLBACK_CONTENT=6021;
   function arDigits(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
   function arThousands(n){
     var parts=String(n).split('').reverse().join('').replace(/(\d{3})(?=\d)/g,'$1\u066C');
     return arDigits(parts.split('').reverse().join(''));
   }
-  function setDownloads(n){
+  function setDownloads(apk,content){
     var el=document.getElementById('dl-count');
-    if(el&&n>0) el.textContent=arThousands(n);
+    if(el) el.textContent=arThousands(apk||FALLBACK_APK);
+    var c=document.getElementById('content-count');
+    if(c) c.textContent='و'+(arThousands(content||FALLBACK_CONTENT))+' تحميل للمحتوى (صوتيات وملفات)';
   }
   // مجموع التحميلات لكل الأصول في كل الإصدارات (مع pagination)
   (function loadDownloads(){
-    var total=0,page=1;
+    var apk=0,other=0,page=1;
     function step(){
       fetch('https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases?per_page=100&page='+page,{cache:'no-store'})
         .then(function(r){return r.ok?r.json():null;})
         .then(function(list){
-          if(!Array.isArray(list)){setDownloads(total||FALLBACK_DOWNLOADS);return;}
-          list.forEach(function(rel){(rel.assets||[]).forEach(function(a){total+=(a.download_count||0);});});
-          setDownloads(total||FALLBACK_DOWNLOADS);
+          if(!Array.isArray(list)){setDownloads(apk,other);return;}
+          list.forEach(function(rel){(rel.assets||[]).forEach(function(a){
+            var n=a.download_count||0;
+            if(/\.apk$/i.test(a.name||'')) apk+=n; else other+=n;
+          });});
+          setDownloads(apk,other);
           if(list.length===100){page++;step();}
         })
-        .catch(function(){setDownloads(total||FALLBACK_DOWNLOADS);});
+        .catch(function(){setDownloads(apk,other);});
     }
     step();
   })();
