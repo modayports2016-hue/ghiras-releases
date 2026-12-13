@@ -1,0 +1,315 @@
+{
+ "version": 1,
+ "group": "غراس — أناشيد مختارة",
+ "count": 34,
+ "updated": "2026-12-13",
+ "base_url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/audio/",
+ "items": [
+  {
+   "id": "ghiras-01",
+   "title": "أرى فجرًا",
+   "munshid": "محمد العريني",
+   "path": "audio/nasheed/ghiras-01-ara-fajran.m4a",
+   "duration": 205,
+   "size": 3333614,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-02",
+   "title": "أمي",
+   "munshid": "عبد الله المهداوي",
+   "path": "audio/nasheed/ghiras-02-ommi.m4a",
+   "duration": 256,
+   "size": 4152277,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-03",
+   "title": "أيام عجاف",
+   "munshid": "أيمن مراد",
+   "path": "audio/nasheed/ghiras-03-ayyam-ijaf.m4a",
+   "duration": 225,
+   "size": 3659796,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-04",
+   "title": "الأم",
+   "munshid": "عبد الله المهداوي",
+   "path": "audio/nasheed/ghiras-04-al-omm.m4a",
+   "duration": 559,
+   "size": 9030525,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-05",
+   "title": "الله يعلم ما نشكو من الألم",
+   "munshid": "عبد العزيز الراشد",
+   "path": "audio/nasheed/ghiras-05-allah-yaalam.m4a",
+   "duration": 846,
+   "size": 13652224,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-06",
+   "title": "الموت حق",
+   "munshid": "عبد الله المهداوي",
+   "path": "audio/nasheed/ghiras-06-al-mawt-haqq.m4a",
+   "duration": 348,
+   "size": 5646548,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-07",
+   "title": "بوح مكلوم",
+   "munshid": "عبد الله أبودجين",
+   "path": "audio/nasheed/ghiras-07-bawh-makloum.m4a",
+   "duration": 220,
+   "size": 3570559,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-08",
+   "title": "تاج راسي",
+   "munshid": "محمد الشرمي",
+   "path": "audio/nasheed/ghiras-08-taj-rasi.m4a",
+   "duration": 160,
+   "size": 2599879,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-09",
+   "title": "حبًا عبدتك",
+   "munshid": "أحمد اليافعي",
+   "path": "audio/nasheed/ghiras-09-hubban-abadtuk.m4a",
+   "duration": 274,
+   "size": 4233299,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-10",
+   "title": "خلسة",
+   "munshid": "محمد العود",
+   "path": "audio/nasheed/ghiras-10-khulsa.m4a",
+   "duration": 261,
+   "size": 4199858,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-11",
+   "title": "دع الأيام تفعل ما تشاء",
+   "munshid": "كلمات الإمام الشافعي",
+   "path": "audio/nasheed/ghiras-11-daal-ayyam.m4a",
+   "duration": 158,
+   "size": 2583405,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-12",
+   "title": "دندن معي",
+   "munshid": "",
+   "path": "audio/nasheed/ghiras-12-dandin-maai.m4a",
+   "duration": 63,
+   "size": 956422,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-13",
+   "title": "دين السلام",
+   "munshid": "بدر النفيس",
+   "path": "audio/nasheed/ghiras-13-din-al-salam.m4a",
+   "duration": 165,
+   "size": 2661137,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-14",
+   "title": "ذكرينا كيف مر الحزن",
+   "munshid": "عبد الله جابر",
+   "path": "audio/nasheed/ghiras-14-dhakkirina.m4a",
+   "duration": 208,
+   "size": 3374293,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-15",
+   "title": "رحلت فلم تعد دنياي دنيا",
+   "munshid": "",
+   "path": "audio/nasheed/ghiras-15-rahalt.m4a",
+   "duration": 197,
+   "size": 3188100,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-16",
+   "title": "سرت والشوق طريقي",
+   "munshid": "إبراهيم النقيب ومحمد عباس",
+   "path": "audio/nasheed/ghiras-16-sirtu-wal-shawq.m4a",
+   "duration": 161,
+   "size": 2618312,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-17",
+   "title": "سكن فؤادك",
+   "munshid": "أيمن سنبل",
+   "path": "audio/nasheed/ghiras-17-sakkin-fuadak.m4a",
+   "duration": 192,
+   "size": 3141441,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-18",
+   "title": "سلمت قلبي يا ربي",
+   "munshid": "",
+   "path": "audio/nasheed/ghiras-18-sallamtu-qalbi.m4a",
+   "duration": 124,
+   "size": 1993149,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-19",
+   "title": "سمي تسامى",
+   "munshid": "زيد الزبيدي",
+   "path": "audio/nasheed/ghiras-19-samiyyun-tasama.m4a",
+   "duration": 228,
+   "size": 3742693,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-20",
+   "title": "سوى الله",
+   "munshid": "عمار صرصر",
+   "path": "audio/nasheed/ghiras-20-siwa-allah.m4a",
+   "duration": 283,
+   "size": 4512225,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-21",
+   "title": "فداك العباد وجند شداد",
+   "munshid": "منشد الشهداء",
+   "path": "audio/nasheed/ghiras-21-fidak-al-ibad.m4a",
+   "duration": 331,
+   "size": 5369989,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-22",
+   "title": "فرحة اللقاء",
+   "munshid": "عبد الله البشر",
+   "path": "audio/nasheed/ghiras-22-farhat-al-liqa.m4a",
+   "duration": 259,
+   "size": 4234581,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-23",
+   "title": "لا ترتحل",
+   "munshid": "",
+   "path": "audio/nasheed/ghiras-23-la-tartahil.m4a",
+   "duration": 486,
+   "size": 7871203,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-24",
+   "title": "لجودك",
+   "munshid": "عبد الله المهداوي",
+   "path": "audio/nasheed/ghiras-24-li-judik.m4a",
+   "duration": 153,
+   "size": 2508530,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-25",
+   "title": "لو غنيت بأغلى اثنين",
+   "munshid": "عبد العزيز الوهيبي",
+   "path": "audio/nasheed/ghiras-25-law-ghannayt.m4a",
+   "duration": 173,
+   "size": 2805430,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-26",
+   "title": "محمد ﷺ",
+   "munshid": "عبد الله المهداوي",
+   "path": "audio/nasheed/ghiras-26-mohammad-salla-allah.m4a",
+   "duration": 108,
+   "size": 1755126,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-27",
+   "title": "نظرة في شموخ يتيم",
+   "munshid": "مشاري العرادة",
+   "path": "audio/nasheed/ghiras-27-nazrat-fi-shumukh.m4a",
+   "duration": 340,
+   "size": 5603358,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-28",
+   "title": "هب النسيم",
+   "munshid": "علاء ناجي",
+   "path": "audio/nasheed/ghiras-28-habba-al-nasim.m4a",
+   "duration": 239,
+   "size": 3858871,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-29",
+   "title": "هذا أبي",
+   "munshid": "عبد الله المهداوي",
+   "path": "audio/nasheed/ghiras-29-hadha-abi.m4a",
+   "duration": 176,
+   "size": 2862321,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-30",
+   "title": "وإن ضعف المسير",
+   "munshid": "ياسر العجيلي",
+   "path": "audio/nasheed/ghiras-30-wa-in-daafa.m4a",
+   "duration": 187,
+   "size": 2983046,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-31",
+   "title": "ودعت روحي",
+   "munshid": "منصور الخليفي",
+   "path": "audio/nasheed/ghiras-31-waddaatu-ruhi.m4a",
+   "duration": 164,
+   "size": 2587761,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-32",
+   "title": "ولمى قسا قلبي",
+   "munshid": "كلمات الإمام الشافعي",
+   "path": "audio/nasheed/ghiras-32-wa-lamma-qasa.m4a",
+   "duration": 178,
+   "size": 2892657,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-33",
+   "title": "يا سيد القدر",
+   "munshid": "أفلح المسروري",
+   "path": "audio/nasheed/ghiras-33-ya-sayyid-al-qadar.m4a",
+   "duration": 142,
+   "size": 2144339,
+   "mime": "audio/mp4"
+  },
+  {
+   "id": "ghiras-34",
+   "title": "يا مشعلًا للخير",
+   "munshid": "أسامة السلمان",
+   "path": "audio/nasheed/ghiras-34-ya-mishalan-lil-khayr.m4a",
+   "duration": 297,
+   "size": 4839006,
+   "mime": "audio/mp4"
+  }
+ ]
+}
