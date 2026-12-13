@@ -61,6 +61,7 @@
       <span class="lbl">تحميل للتطبيق</span>
     </div>
     <div class="dlnote" id="content-count" style="margin:-10px 0 14px">و٦٬٠٢١ تحميل للمحتوى (صوتيات وملفات)</div>
+    <div class="dlnote" id="device-count" style="margin:-10px 0 14px;display:none"></div>
     <a class="dl" id="dl-btn" href="https://github.com/modayports2016-hue/ghiras-releases/releases/latest/download/1-ghiras.apk">
       <span class="ico">⬇</span>
       <span>حمّلي التطبيق</span>
@@ -120,6 +121,17 @@
         .catch(function(){setDownloads(apk,other);});
     }
     step();
+  })();
+
+  // عدد الأجهزة الفريدة (عدّاد مجهول) — بيظهر أول ما يبقى فيه بيانات
+  (function loadDevices(){
+    fetch('https://abacus.jasoncameron.dev/get/ghiras-app/devices',{cache:'no-store'})
+      .then(function(r){return r.ok?r.json():null;})
+      .then(function(d){
+        if(!d||typeof d.value!=='number'||d.value<=0) return;
+        var el=document.getElementById('device-count');
+        if(el){el.style.display='block';el.textContent=arThousands(d.value)+' جهاز استخدم التطبيق';}
+      }).catch(function(){});
   })();
 
   fetch(API,{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
