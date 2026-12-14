@@ -1,70 +1,78 @@
 {
- "version": 8,
- "updated": "2026-12-14",
- "items": [
-  {
-   "id": "nafs-namat",
-   "title": "على نفس النمط في نظري",
-   "body": "لا توجد فتاة تستحق أن أغار منها، سوى تلك التي زاد إيمانها واحتشامها عني، وتقرّبت إلى الله أكثر مني!",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-nafs-namat.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "la-tantazir",
-   "title": "لا تنتظر حتى تتفرغ لآخرتك",
-   "body": "الأشغال لا تنتهي، والفراغ الذي نرجوه قد لا يأتي. فلا تجعلي طاعتك مؤجّلة إلى حين الفراغ، بل اجعليها جزءًا من يومك مهما ازدحمت تفاصيله؛ فالدنيا تمضي، والأعمار تنقضي، وما يبقى هو العمل الصالح.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-tantazir.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "la-takilni",
-   "title": "اللهم لا تكلني إلى نفسي",
-   "body": "اللهم لا تكلني إلى عبّادك، ولا إلى نفسي، ولكن كلني إليك؛ فأنت الراحم الرحيم، القادر القدير، الذي إذا أراد شيئًا فإنما يقول له كن.. فيكون.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-takilni.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "istighfar",
-   "title": "الاستغفار.. نجاة المستغفرين، وراحة القلوب المثقلة",
-   "body": "الاستغفار نجاة المستغفرين وراحة القلوب المثقلة. الورد اليومي: ١٠٠٠ استغفار، فمن لها؟ أحسن الله إليك، وتقبل الله منا ومنكم صالح الأعمال.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/istighfar3.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "kan-malazan",
-   "title": "كن ملاذًا آمنًا لإخوانك",
-   "body": "كُن ذلك القلب الذي يجدون عنده سعةً حين تضيق بهم الدنيا، وتلك الأذن التي تُحسن الاستماع دون ملل. فما أجمل أن تكون سببًا في طمأنينة قلب أرهقته الحياة، وأن يجدك الله ثِقَةً لمن يلجأ إليك!",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/kan-malazan.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "wird-salah-nabi",
-   "title": "وردنا اليوم: الصلاة على النبي ﷺ",
-   "body": "١٠٠٠ مرة في يومك. قال تعالى: ﴿إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾ (الأحزاب: ٥٦).",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/wird-salah-nabi.jpg",
-   "date": "2026-12-14",
-   "category": "أذكار"
-  },
-  {
-   "id": "wird-zidi",
-   "title": "ورد اليوم: زيدي ولا تتوقفي",
-   "body": "ركعتان من قيام الليل، والاستغفار والصلاة على النبي ﷺ من ١٠٠ إلى ١٠٠٠ مرة، ومحافظة على أذكار الصلاة من غير تفريط.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/wird-zidi.jpg",
-   "date": "2026-12-14",
-   "category": "ورد"
-  },
-  {
-   "id": "app-easy",
-   "title": "تطبيق سهل في تليفونك",
-   "body": "وردك من القرآن والأذكار، والفتاوى المهمة بصوت الشيخ عصام جاد، وصلاتك وصيامك، وكل ده على قدر طاقتك.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/app-easy.jpg",
-   "date": "2026-12-14",
-   "category": "التطبيق"
-  }
- ]
+  "version": 9,
+  "updated": "2026-12-14",
+  "items": [
+    {
+      "id": "ghibah-arba-hajat",
+      "title": "أبطل غيبة ازاي؟",
+      "body": "ج/ أربع حاجات تعينك على تركه:\nأولهم: اتعلم تسكت، وده 90% من علاج الغيبة.\nثانيهم: اشتغل بعيوب نفسك، فمَن اشتغل بعيوب نفسه اشتغل عن عيوب الناس.\nثالثهم: تذكّر وزر هذا الذنب؛ بمجرد تعريضك بأحد أو لمزك لأحد أو غيبتك لأحد تأثم، وهذا من الكبائر.\nآخرهم: اعلم أن الله عز وجل يسمعك حين تغتاب.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-ghibah.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "nafs-namat",
+      "title": "على نفس النمط في نظري",
+      "body": "لا توجد فتاة تستحق أن أغار منها، سوى تلك التي زاد إيمانها واحتشامها عني، وتقرّبت إلى الله أكثر مني!",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-nafs-namat.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "la-tantazir",
+      "title": "لا تنتظر حتى تتفرغ لآخرتك",
+      "body": "الأشغال لا تنتهي، والفراغ الذي نرجوه قد لا يأتي. فلا تجعلي طاعتك مؤجّلة إلى حين الفراغ، بل اجعليها جزءًا من يومك مهما ازدحمت تفاصيله؛ فالدنيا تمضي، والأعمار تنقضي، وما يبقى هو العمل الصالح.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-tantazir.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "la-takilni",
+      "title": "اللهم لا تكلني إلى نفسي",
+      "body": "اللهم لا تكلني إلى عبّادك، ولا إلى نفسي، ولكن كلني إليك؛ فأنت الراحم الرحيم، القادر القدير، الذي إذا أراد شيئًا فإنما يقول له كن.. فيكون.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-takilni.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "istighfar",
+      "title": "الاستغفار.. نجاة المستغفرين، وراحة القلوب المثقلة",
+      "body": "الاستغفار نجاة المستغفرين وراحة القلوب المثقلة. الورد اليومي: ١٠٠٠ استغفار، فمن لها؟ أحسن الله إليك، وتقبل الله منا ومنكم صالح الأعمال.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/istighfar3.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "kan-malazan",
+      "title": "كن ملاذًا آمنًا لإخوانك",
+      "body": "كُن ذلك القلب الذي يجدون عنده سعةً حين تضيق بهم الدنيا، وتلك الأذن التي تُحسن الاستماع دون ملل. فما أجمل أن تكون سببًا في طمأنينة قلب أرهقته الحياة، وأن يجدك الله ثِقَةً لمن يلجأ إليك!",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/kan-malazan.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "wird-salah-nabi",
+      "title": "وردنا اليوم: الصلاة على النبي ﷺ",
+      "body": "١٠٠٠ مرة في يومك. قال تعالى: ﴿إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾ (الأحزاب: ٥٦).",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/wird-salah-nabi.jpg",
+      "date": "2026-12-14",
+      "category": "أذكار"
+    },
+    {
+      "id": "wird-zidi",
+      "title": "ورد اليوم: زيدي ولا تتوقفي",
+      "body": "ركعتان من قيام الليل، والاستغفار والصلاة على النبي ﷺ من ١٠٠ إلى ١٠٠٠ مرة، ومحافظة على أذكار الصلاة من غير تفريط.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/wird-zidi.jpg",
+      "date": "2026-12-14",
+      "category": "ورد"
+    },
+    {
+      "id": "app-easy",
+      "title": "تطبيق سهل في تليفونك",
+      "body": "وردك من القرآن والأذكار، والفتاوى المهمة بصوت الشيخ عصام جاد، وصلاتك وصيامك، وكل ده على قدر طاقتك.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/app-easy.jpg",
+      "date": "2026-12-14",
+      "category": "التطبيق"
+    }
+  ]
 }
