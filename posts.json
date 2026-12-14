@@ -1,7 +1,31 @@
 {
- "version": 7,
+ "version": 8,
  "updated": "2026-12-14",
  "items": [
+  {
+   "id": "nafs-namat",
+   "title": "على نفس النمط في نظري",
+   "body": "لا توجد فتاة تستحق أن أغار منها، سوى تلك التي زاد إيمانها واحتشامها عني، وتقرّبت إلى الله أكثر مني!",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-nafs-namat.jpg",
+   "date": "2026-12-14",
+   "category": "خواطر"
+  },
+  {
+   "id": "la-tantazir",
+   "title": "لا تنتظر حتى تتفرغ لآخرتك",
+   "body": "الأشغال لا تنتهي، والفراغ الذي نرجوه قد لا يأتي. فلا تجعلي طاعتك مؤجّلة إلى حين الفراغ، بل اجعليها جزءًا من يومك مهما ازدحمت تفاصيله؛ فالدنيا تمضي، والأعمار تنقضي، وما يبقى هو العمل الصالح.",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-tantazir.jpg",
+   "date": "2026-12-14",
+   "category": "خواطر"
+  },
+  {
+   "id": "la-takilni",
+   "title": "اللهم لا تكلني إلى نفسي",
+   "body": "اللهم لا تكلني إلى عبّادك، ولا إلى نفسي، ولكن كلني إليك؛ فأنت الراحم الرحيم، القادر القدير، الذي إذا أراد شيئًا فإنما يقول له كن.. فيكون.",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-takilni.jpg",
+   "date": "2026-12-14",
+   "category": "خواطر"
+  },
   {
    "id": "istighfar",
    "title": "الاستغفار.. نجاة المستغفرين، وراحة القلوب المثقلة",
