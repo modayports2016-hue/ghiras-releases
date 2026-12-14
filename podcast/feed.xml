@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>السيرة النبوية — غراس</title>
+    <link>https://modayports2016-hue.github.io/ghiras-releases/</link>
+    <language>ar</language>
+    <description>سلسلة في السيرة النبوية للشيخ د. عصام جاد قاسم، إعداد وتقديم محمود السيد علي. صوت كامل مستضاف، بدون موسيقى.</description>
+    <copyright>غراس</copyright>
+    <lastBuildDate>Mon, 14 Dec 2026 13:40:48 +0000</lastBuildDate>
+    <generator>غراس</generator>
+    <atom:link xmlns:atom="http://www.w3.org/2005/Atom" href="https://modayports2016-hue.github.io/ghiras-releases/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>د. عصام جاد قاسم — إعداد وتقديم: محمود السيد علي</itunes:author>
+    <itunes:summary>سلسلة في السيرة النبوية للشيخ د. عصام جاد قاسم.</itunes:summary>
+    <itunes:type>serial</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png"/>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Islam"/>
+    </itunes:category>
+    <itunes:owner>
+      <itunes:name>غراس</itunes:name>
+    </itunes:owner>
+    <image>
+      <url>https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png</url>
+      <title>السيرة النبوية — غراس</title>
+      <link>https://modayports2016-hue.github.io/ghiras-releases/</link>
+    </image>
+    <item>
+      <title>الحلقة ١ — مقدمة وكيف وصلت إلينا السيرة</title>
+      <description>الحلقة الأولى من سلسلة السيرة النبوية: مقدمة وكيف وصلت إلينا السيرة.</description>
+      <enclosure url="https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/series/seerah/seerah-01.m4a?v=2" length="18848828" type="audio/mp4"/>
+      <guid isPermaLink="false">ghiras-seerah-01</guid>
+      <pubDate>Mon, 14 Dec 2026 13:40:48 +0000</pubDate>
+      <itunes:title>الحلقة ١ — مقدمة وكيف وصلت إلينا السيرة</itunes:title>
+      <itunes:duration>30:39</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png"/>
+    </item>
+  </channel>
+</rss>
