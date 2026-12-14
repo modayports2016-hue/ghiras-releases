@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2026-12-14",
  "topics": [
   {
@@ -205,7 +205,7 @@
    "title": "مقدمة وكيف وصلت إلينا السيرة",
    "series": "seerah",
    "ep": 1,
-   "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/series/seerah/seerah-01.m4a",
+   "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/series/seerah/seerah-01.m4a?v=2",
    "dur": "30:39",
    "seconds": 1839,
    "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png",
