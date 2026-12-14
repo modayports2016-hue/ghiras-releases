@@ -66,6 +66,7 @@
       <span class="ico">⬇</span>
       <span>حمّلي التطبيق</span>
     </a>
+    <a id="dl-alt" href="https://github.com/modayports2016-hue/ghiras-releases/releases/latest/download/1-ghiras.apk" style="display:none;margin-top:10px;font-size:13px;color:#5F7A61;text-decoration:underline">لو التحميل ما بدأش — لينك جيت هاب</a>
     <div class="dlnote">بيحمّل آخر نسخة على طول — من غير ما تحتاجي تختاري ملف</div>
   </div>
 
@@ -131,6 +132,21 @@
         if(!d||typeof d.value!=='number'||d.value<=0) return;
         var el=document.getElementById('device-count');
         if(el){el.style.display='block';el.textContent=arThousands(d.value)+' جهاز استخدم التطبيق';}
+      }).catch(function(){});
+  })();
+
+  // لينك التحميل: مرآة jsDelivr من latest.json (أسرع وأخف على الشبكات المحلية)، وجيت هاب احتياطي
+  (function(){
+    fetch('https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/latest.json?t='+Date.now(),{cache:'no-store'})
+      .then(function(r){return r.ok?r.json():null;})
+      .then(function(d){
+        if(!d||!d.url) return;
+        var a=document.getElementById('dl-btn');
+        if(a){ a.href=d.url; a.setAttribute('data-alt', d.url_github||''); }
+        var alt=document.getElementById('dl-alt');
+        if(alt&&d.url_github){ alt.href=d.url_github; alt.style.display='inline-block'; }
+        if(d.size){var m=document.getElementById('ver-meta');if(m)m.textContent='الحجم '+arThousands(d.size)+' بايت · أندرويد';}
+        if(d.versionName){var v=document.getElementById('ver-name');if(v)v.textContent=arNum(d.versionName);var f=document.getElementById('foot-ver');if(f)f.textContent=arNum(d.versionName);}
       }).catch(function(){});
   })();
 
