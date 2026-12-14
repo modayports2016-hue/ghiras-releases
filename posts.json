@@ -1,14 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-14",
- "items": [
-  {
-   "id": "post-test",
-   "title": "بوست تجريبي — مكان البوستات الدعوية",
-   "body": "ده بوست تجريبي مؤقت بس، عشان يبان شكل الشريط والشاشة. هيتشال ويتحط مكانه البوست الحقيقي «كن ملاذًا آمنًا لإخوانك» بعد ما الصورة المصححة توصل.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-test.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر دعوية"
-  }
- ]
+ "items": []
 }
