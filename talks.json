@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "2026-12-14",
  "topics": [
   {
@@ -229,7 +229,8 @@
     "seerah"
    ],
    "desc": "الحلقة الثانية — أسماء النبي ﷺ ونسبه الشريف",
-   "bytes": 16548851
+   "bytes": 16548851,
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-02.jpg"
   }
  ],
  "series": [
