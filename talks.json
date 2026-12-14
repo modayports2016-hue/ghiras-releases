@@ -1,6 +1,6 @@
 {
- "version": 1,
- "updated": "2026-12-13",
+ "version": 2,
+ "updated": "2026-12-14",
  "topics": [
   {
    "key": "salah",
@@ -199,6 +199,30 @@
     "tazkia",
     "dua"
    ]
+  },
+  {
+   "id": "seerah-01",
+   "title": "مقدمة وكيف وصلت إلينا السيرة",
+   "series": "seerah",
+   "ep": 1,
+   "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/series/seerah/seerah-01.m4a",
+   "dur": "30:39",
+   "seconds": 1839,
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png",
+   "track": "young",
+   "topics": [
+    "seerah"
+   ],
+   "desc": "الحلقة الأولى — مقدمة وكيف وصلت إلينا السيرة"
+  }
+ ],
+ "series": [
+  {
+   "id": "seerah",
+   "title": "السيرة النبوية",
+   "author": "د. عصام جاد قاسم — إعداد وتقديم: محمود السيد علي",
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png",
+   "desc": "سلسلة في السيرة النبوية"
   }
  ]
 }
