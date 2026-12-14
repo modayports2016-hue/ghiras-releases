@@ -1,8 +1,63 @@
 {
- "version": 6,
- "batch": "bag-2026-12-13",
- "updated": "2026-12-13",
+ "version": 7,
+ "batch": "bag-2026-12-14",
+ "updated": "2026-12-14",
  "items": [
+  {
+   "id": "d5-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-14",
+   "badge": "غراس التربوية",
+   "quote": "القلب الحي يكون صاحبه حييًا، فيه حياء يمنعه عن القبائح",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-01-a4.pdf"
+  },
+  {
+   "id": "d5-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-14",
+   "badge": "غراس التربوية",
+   "quote": "قلة الحياء من موت القلب، وكلما كان القلب أكثر حياة كان صاحبه أكثر حياء",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-02-a4.pdf"
+  },
+  {
+   "id": "d5-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-14",
+   "badge": "غراس التربوية",
+   "quote": "أكمل الناس حياة أكملهم حياء، ونقصان حياء المرء من نقصان حياته",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-03-a4.pdf"
+  },
+  {
+   "id": "d5-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-14",
+   "badge": "غراس التربوية",
+   "quote": "الحياء خلق يبعث على اجتناب القبيح من الأفعال والأقوال، ويمنع من التقصير في حق ذي الحق",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-04-a4.pdf"
+  },
+  {
+   "id": "d5-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-14",
+   "badge": "غراس التربوية",
+   "quote": "الحي يظهر عليه التأثر بالقبيح، وله إرادة تمنعه عن فعله، بخلاف الوقح الذي لا حياء معه ولا إيمان يزجره",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-05-a4.pdf"
+  },
   {
    "id": "d4-01",
    "type": "بطاقة",
