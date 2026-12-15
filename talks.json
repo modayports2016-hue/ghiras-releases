@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "updated": "2026-12-15",
  "topics": [
   {
@@ -299,6 +299,23 @@
    ],
    "desc": "الدرس الرابع — تكملة كتاب الصيام، الجزء الأول",
    "bytes": 50786099
+  },
+  {
+   "id": "fiqh-siyam-05",
+   "title": "الدرس الرابع: تكملة كتاب الصيام، الجزء الثاني",
+   "series": "fiqh-siyam",
+   "ep": 5,
+   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-05.m4a",
+   "dur": "33:16",
+   "seconds": 1997,
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/fiqh-siyam-05.png",
+   "track": "young",
+   "topics": [
+    "fiqh",
+    "siyam"
+   ],
+   "desc": "الدرس الرابع — تكملة كتاب الصيام، الجزء الثاني",
+   "bytes": 32358979
   }
  ],
  "series": [
