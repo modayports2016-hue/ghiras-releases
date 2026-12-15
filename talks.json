@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "updated": "2026-12-15",
  "topics": [
   {
@@ -255,7 +255,7 @@
    "series": "fiqh-siyam",
    "ep": 2,
    "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-02.m4a",
-   "dur": "59:55",
+   "dur": "59:54",
    "seconds": 3595,
    "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/fiqh-siyam-02.png",
    "track": "young",
