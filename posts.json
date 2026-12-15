@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "updated": "2026-12-15T21:19:29+02:00",
  "items": [
   {
@@ -73,6 +73,14 @@
    "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/tahleya-04-monajat.jpg",
    "date": "2026-12-15",
    "category": "مسارات"
+  },
+  {
+   "id": "tahleya-05",
+   "title": "إيّاك أن تنسب تيسير الأمور لنفسك",
+   "body": "",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/tahleya-05-taysir-al-omour.jpg",
+   "date": "2026-12-15",
+   "category": "بوستات دعوية"
   }
  ]
 }
