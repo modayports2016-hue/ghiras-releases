@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "updated": "2026-12-15",
   "topics": [
     {
@@ -247,6 +247,22 @@
       ],
       "desc": "سلسلة السيرة النبوية من دروس الشيخ د. عصام جاد، مرتّبة على كتاب «الفصول في سيرة الرسول» لابن كثير، مع ما يُضاف من كتب السيرة الأخرى في مواضعه.",
       "bytes": 18790480
+    },
+    {
+      "id": "seerah-04",
+      "title": "مبعثه ﷺ وبدء الوحي",
+      "series": "seerah",
+      "ep": 4,
+      "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/series/seerah/seerah-04.m4a",
+      "dur": "38:45",
+      "seconds": 2325,
+      "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-04.jpg",
+      "track": "young",
+      "topics": [
+        "seerah"
+      ],
+      "desc": "سلسلة السيرة النبوية من دروس الشيخ د. عصام جاد، مرتّبة على كتاب «الفصول في سيرة الرسول» لابن كثير، مع ما يُضاف من كتب السيرة الأخرى في مواضعه.",
+      "bytes": 16939756
     },
     {
       "id": "fiqh-siyam-01",
