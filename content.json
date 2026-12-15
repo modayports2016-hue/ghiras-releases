@@ -1,5 +1,5 @@
 {
- "version": 23,
+ "version": 24,
  "updated": "2026-12-15T21:19:29+02:00",
  "quiz": [
   {
@@ -1066,8 +1066,8 @@
     ]
    },
    "dua": "اللهم ارزقنا لذة مناجاتك، واجعل القرآن ربيع قلوبنا ونور صدورنا، وبلغنا رمضان بقلوب صافية مطمئنة.",
-   "audio": "",
-   "audioName": ""
+   "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/ramadan-prep-04-lazzat-almounajah.m4a",
+   "audioName": "صوت غراس"
   }
  ]
 }
