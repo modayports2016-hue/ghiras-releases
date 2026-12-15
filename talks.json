@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "updated": "2026-12-15",
   "topics": [
     {
@@ -263,6 +263,54 @@
       ],
       "desc": "سلسلة السيرة النبوية من دروس الشيخ د. عصام جاد، مرتّبة على كتاب «الفصول في سيرة الرسول» لابن كثير، مع ما يُضاف من كتب السيرة الأخرى في مواضعه.",
       "bytes": 16939756
+    },
+    {
+      "id": "seerah-05",
+      "title": "فتنة المعذبين والهجرة إلى الحبشة",
+      "series": "seerah",
+      "ep": 5,
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-seerah/seerah-05.m4a",
+      "dur": "44:27",
+      "seconds": 2667,
+      "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-05.jpg",
+      "track": "young",
+      "topics": [
+        "seerah"
+      ],
+      "desc": "الحلقة الخامسة — فتنة المعذبين والهجرة إلى الحبشة\n\nسلسلة السيرة النبوية من دروس الشيخ د. عصام جاد، مرتّبة على كتاب «الفصول في سيرة الرسول» لابن كثير، مع ما يُضاف من كتب السيرة الأخرى في مواضعه.\n\nفي هذه الحلقة: اشتداد أذى قريش على المؤمنين وتعذيب المستضعفين كبلال وعمار وسمية وخباب، ثم الهجرة الأولى والثانية إلى الحبشة، ومحاورة جعفر بن أبي طالب للنجاشي.\n\nقناة خواطر دعوية.",
+      "bytes": 19494967
+    },
+    {
+      "id": "seerah-06",
+      "title": "إسلام حمزة وعمر بن الخطاب",
+      "series": "seerah",
+      "ep": 6,
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-seerah/seerah-06.m4a",
+      "dur": "25:08",
+      "seconds": 1508,
+      "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-06.jpg",
+      "track": "young",
+      "topics": [
+        "seerah"
+      ],
+      "desc": "الحلقة السادسة — إسلام حمزة وعمر بن الخطاب\n\nسلسلة السيرة النبوية من دروس الشيخ د. عصام جاد، مرتّبة على كتاب «الفصول في سيرة الرسول» لابن كثير، مع ما يُضاف من كتب السيرة الأخرى في مواضعه.\n\nفي هذه الحلقة: إسلام حمزة بن عبد المطلب، ثم إسلام عمر بن الخطاب وخروجه أمام قريش، ثم حصار بني هاشم في شعب أبي طالب، وقصة الغرانيق، ورحلة الطائف.\n\nقناة خواطر دعوية.",
+      "bytes": 11002903
+    },
+    {
+      "id": "seerah-07",
+      "title": "الإسراء والمعراج",
+      "series": "seerah",
+      "ep": 7,
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-seerah/seerah-07.m4a",
+      "dur": "39:44",
+      "seconds": 2384,
+      "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-07.jpg",
+      "track": "young",
+      "topics": [
+        "seerah"
+      ],
+      "desc": "الحلقة السابعة — الإسراء والمعراج\n\nسلسلة السيرة النبوية من دروس الشيخ د. عصام جاد، مرتّبة على كتاب «الفصول في سيرة الرسول» لابن كثير، مع ما يُضاف من كتب السيرة الأخرى في مواضعه.\n\nفي هذه الحلقة: الإسراء برسول الله ﷺ بجسده من المسجد الحرام إلى المسجد الأقصى، والبراق، وصعوده إلى السماوات ولقاؤه بالأنبياء، وفرض الصلوات الخمس، ثم تكذيب قريش له وقصة من صدّقه.\n\nقناة خواطر دعوية.",
+      "bytes": 17419133
     },
     {
       "id": "fiqh-siyam-01",
