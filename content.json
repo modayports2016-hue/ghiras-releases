@@ -1,5 +1,5 @@
 {
- "version": 24,
+ "version": 25,
  "updated": "2026-12-15T21:19:29+02:00",
  "quiz": [
   {
@@ -993,8 +993,8 @@
     ]
    },
    "dua": "",
-   "audio": "",
-   "audioName": ""
+   "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/ramadan-prep-01-eltawaqquf-an-eldawsha.m4a",
+   "audioName": "صوت غراس"
   },
   {
    "id": "ser_seed_2",
