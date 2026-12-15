@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "updated": "2026-12-15",
  "topics": [
   {
@@ -265,6 +265,23 @@
    ],
    "desc": "الدرس الثاني — فرائض الصوم",
    "bytes": 59347802
+  },
+  {
+   "id": "fiqh-siyam-03",
+   "title": "الدرس الثالث: المفطرات",
+   "series": "fiqh-siyam",
+   "ep": 3,
+   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-03.m4a",
+   "dur": "48:01",
+   "seconds": 2882,
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/fiqh-siyam-03.png",
+   "track": "young",
+   "topics": [
+    "fiqh",
+    "siyam"
+   ],
+   "desc": "الدرس الثالث — المفطرات",
+   "bytes": 47127906
   }
  ],
  "series": [
