@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "updated": "2026-12-15",
   "topics": [
     {
@@ -327,7 +327,8 @@
         "siyam"
       ],
       "desc": "الدرس الأول — شروط وجوب الصوم",
-      "bytes": 38869610
+      "bytes": 38869610,
+      "fiqh": "siyam-shurut-wujub"
     },
     {
       "id": "fiqh-siyam-02",
@@ -344,7 +345,8 @@
         "siyam"
       ],
       "desc": "الدرس الثاني — فرائض الصوم",
-      "bytes": 59347802
+      "bytes": 59347802,
+      "fiqh": "siyam-faraid-sawm"
     },
     {
       "id": "fiqh-siyam-03",
@@ -361,7 +363,8 @@
         "siyam"
       ],
       "desc": "الدرس الثالث — المفطرات",
-      "bytes": 47127906
+      "bytes": 47127906,
+      "fiqh": "siyam-muftirat"
     },
     {
       "id": "fiqh-siyam-04",
@@ -414,7 +417,8 @@
         "siyam"
       ],
       "desc": "الدرس الخامس — الفدية وصوم التطوع",
-      "bytes": "44817153"
+      "bytes": "44817153",
+      "fiqh": "siyam-tatawwu"
     },
     {
       "id": "fiqh-siyam-07",
@@ -431,7 +435,8 @@
         "siyam"
       ],
       "desc": "الدرس السادس — الاعتكاف",
-      "bytes": "45419706"
+      "bytes": "45419706",
+      "fiqh": "siyam-itikaf"
     }
   ],
   "series": [
