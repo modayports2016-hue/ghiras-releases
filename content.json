@@ -1,5 +1,5 @@
 {
- "version": 25,
+ "version": 26,
  "updated": "2026-12-15T21:19:29+02:00",
  "quiz": [
   {
@@ -1017,7 +1017,7 @@
    },
    "dua": "اللهم طهّر سرائرنا كما جمّلت ظواهرنا، واجعل خلوتنا بك أُنسًا وطمأنينة لا معصية. 🤍",
    "audio": "audio/dhikr-makhfi.mp3",
-   "audioName": "dhikr-makhfi.mp3"
+   "audioName": "صوت غراس"
   },
   {
    "id": "ser_seed_3",
@@ -1041,7 +1041,7 @@
    },
    "dua": "اللهم إني أسألك الثبات في الأمر، والعزيمة على الرشد. 🤍",
    "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/ramadan-prep-03-taqwiyat-alqulub.m4a",
-   "audioName": "ramadan-prep-03-taqwiyat-alqulub.m4a"
+   "audioName": "صوت غراس"
   },
   {
    "id": "ser_seed_4",
