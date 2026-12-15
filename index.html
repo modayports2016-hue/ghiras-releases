@@ -62,11 +62,11 @@
     </div>
     <div class="dlnote" id="content-count" style="margin:-10px 0 14px">و٦٬٠٢١ تحميل للمحتوى (صوتيات وملفات)</div>
     <div class="dlnote" id="device-count" style="margin:-10px 0 14px;display:none"></div>
-    <a class="dl" id="dl-btn" href="https://github.com/modayports2016-hue/ghiras-releases/releases/latest/download/1-ghiras.apk">
+    <a class="dl" id="dl-btn" href="https://github.com/modayports2016-hue/ghiras-releases/releases/download/v2.0.9/1-ghiras.apk">
       <span class="ico">⬇</span>
       <span>حمّلي التطبيق</span>
     </a>
-    <a id="dl-alt" href="https://github.com/modayports2016-hue/ghiras-releases/releases/latest/download/1-ghiras.apk" style="display:none;margin-top:10px;font-size:13px;color:#5F7A61;text-decoration:underline">لو التحميل ما بدأش — لينك جيت هاب</a>
+    <a id="dl-alt" href="https://github.com/modayports2016-hue/ghiras-releases/releases/download/v2.0.9/1-ghiras.apk" style="display:none;margin-top:10px;font-size:13px;color:#5F7A61;text-decoration:underline">لو التحميل ما بدأش — لينك جيت هاب</a>
     <div class="dlnote">بيحمّل آخر نسخة على طول — من غير ما تحتاجي تختاري ملف</div>
   </div>
 
@@ -89,7 +89,7 @@
 
 <script>
 (function(){
-  var API='https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases/latest';
+  var API='https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases?per_page=30';
   function arNum(s){return String(s).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];}).replace(/\./g,'\u066B');}
   function withCommas(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');}
   var FALLBACK_APK=70, FALLBACK_CONTENT=6021;
@@ -150,7 +150,14 @@
       }).catch(function(){});
   })();
 
-  fetch(API,{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(d){
+  fetch(API,{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(list){
+    var d=null;
+    if(Array.isArray(list)){
+      for(var i=0;i<list.length;i++){
+        var rel=list[i], as=(rel.assets||[]).filter(function(x){return /\.apk$/i.test(x.name||'');});
+        if(as.length){ rel.assets=as; d=rel; break; }
+      }
+    }
     if(!d||!d.tag_name) return;
     var v=(d.tag_name||'').replace(/^v/,'');
     if(v){var el=document.getElementById('ver-name');if(el)el.textContent=arNum(v);var f=document.getElementById('foot-ver');if(f)f.textContent=arNum(v);}

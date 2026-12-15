@@ -54,7 +54,7 @@ footer a{color:var(--sage)}
 <p class="sub">رفيقة المرأة المسلمة: ورد قرآني، أذكار، بطاقات دعوية، ومحتوى تربوي مختار — في تطبيق واحد هادي وبسيط.</p>
 <div class="badges"><span class="badge">مجاني بالكامل</span><span class="badge">بدون إعلانات</span><span class="badge gold">يعمل بدون إنترنت</span></div>
 <div class="cta">
-<a class="btn" href="https://github.com/modayports2016-hue/ghiras-releases/releases/latest/download/1-ghiras.apk" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>تحميل التطبيق (APK)</a>
+<a class="btn" href="https://github.com/modayports2016-hue/ghiras-releases/releases/download/v2.0.9/1-ghiras.apk" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>تحميل التطبيق (APK)</a>
 <div class="meta"><span>الإصدار <b id="m-ver">١٫٧٥</b></span><span>الحجم <b id="m-size">٦٫٠ ميجابايت</b></span><span>أندرويد <b>٥٫٠ وأحدث</b></span><span>تاريخ النشر <b id="m-date">١٣ ديسمبر ٢٠٢٦</b></span><span id="m-dl-wrap" hidden>التحميلات <b id="m-dl">—</b></span></div>
 <p class="note">الملف مباشر من صفحة الإصدارات، وموقّع. لو التطبيق مثبّت عندك، التحديث بيتسطّب فوقه وبيحفظ بياناتك.</p>
 </div>
@@ -101,9 +101,14 @@ footer a{color:var(--sage)}
     .then(function(r){return r.ok?r.json():null})
     .then(function(j){var n=Number(j&&j.total_so_far);return (isFinite(n)&&n>=0)?n:null;})
     .catch(function(){return null;});
-  var relP = fetch('https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases/latest',{cache:'no-store'})
+  var relP = fetch('https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases?per_page=30',{cache:'no-store'})
     .then(function(r){return r.ok?r.json():null})
     .catch(function(){return null;});
+  // اللينك من latest.json (مرآة jsDelivr) — ولو فشل يفضل اللينك المباشر على جيت هاب
+  fetch('https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/latest.json?t='+Date.now(),{cache:'no-store'})
+    .then(function(r){return r.ok?r.json():null;})
+    .then(function(j){ if(!j||!j.url) return; var a=document.querySelector('a.btn'); if(a) a.href=j.url; })
+    .catch(function(){});
   Promise.all([baseP,relP]).then(function(res){
     var base=res[0], d=res[1];
     if(d&&d.tag_name){
