@@ -1,6 +1,6 @@
 {
- "version": 6,
- "updated": "2026-12-14",
+ "version": 7,
+ "updated": "2026-12-15",
  "topics": [
   {
    "key": "salah",
@@ -231,6 +231,23 @@
    "desc": "الحلقة الثانية — أسماء النبي ﷺ ونسبه الشريف",
    "bytes": 16548851,
    "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-02.jpg"
+  },
+  {
+   "id": "fiqh-siyam-01",
+   "title": "الدرس الأول: شروط وجوب الصوم",
+   "series": "fiqh-siyam",
+   "ep": 1,
+   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-01.m4a",
+   "dur": "39:42",
+   "seconds": 2382,
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/fiqh-siyam-01.png",
+   "track": "young",
+   "topics": [
+    "fiqh",
+    "siyam"
+   ],
+   "desc": "الدرس الأول — شروط وجوب الصوم",
+   "bytes": 38869610
   }
  ],
  "series": [
@@ -240,6 +257,13 @@
    "author": "د. عصام جاد قاسم — إعداد وتقديم: محمود السيد علي",
    "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png",
    "desc": "سلسلة في السيرة النبوية"
+  },
+  {
+   "id": "fiqh-siyam",
+   "title": "فقه الصيام",
+   "author": "الجامع في فقه الصيام — الشيخ د. عصام جاد · إعداد وتقديم: محمود السيد علي",
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/fiqh-siyam-01.png",
+   "desc": "دروس فقه الصيام على متن أبي شجاع، مرتّبة مسألة مسألة: الحكم بدليله، والراجح مع نص كلام الشيخ."
   }
  ]
 }
