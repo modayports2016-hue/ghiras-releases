@@ -103,6 +103,14 @@ footer a{color:var(--sage)}
     .catch(function(){return null;});
   var relP = fetch('https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases?per_page=30',{cache:'no-store'})
     .then(function(r){return r.ok?r.json():null})
+    .then(function(list){
+      if(!Array.isArray(list)) return null;
+      for(var i=0;i<list.length;i++){
+        var rel=list[i], as=(rel.assets||[]).filter(function(a){return /\.apk$/i.test(a.name||'');});
+        if(as.length){ rel.assets=as; return rel; }
+      }
+      return null;
+    })
     .catch(function(){return null;});
   // اللينك من latest.json (مرآة jsDelivr) — ولو فشل يفضل اللينك المباشر على جيت هاب
   fetch('https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/latest.json?t='+Date.now(),{cache:'no-store'})
