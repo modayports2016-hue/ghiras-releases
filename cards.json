@@ -1,279 +1,334 @@
 {
- "version": 7,
- "batch": "bag-2026-12-14",
- "updated": "2026-12-14",
- "items": [
-  {
-   "id": "d5-01",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-14",
-   "badge": "غراس التربوية",
-   "quote": "القلب الحي يكون صاحبه حييًا، فيه حياء يمنعه عن القبائح",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-01-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-01-a4.pdf"
-  },
-  {
-   "id": "d5-02",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-14",
-   "badge": "غراس التربوية",
-   "quote": "قلة الحياء من موت القلب، وكلما كان القلب أكثر حياة كان صاحبه أكثر حياء",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-02-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-02-a4.pdf"
-  },
-  {
-   "id": "d5-03",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-14",
-   "badge": "غراس التربوية",
-   "quote": "أكمل الناس حياة أكملهم حياء، ونقصان حياء المرء من نقصان حياته",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-03-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-03-a4.pdf"
-  },
-  {
-   "id": "d5-04",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-14",
-   "badge": "غراس التربوية",
-   "quote": "الحياء خلق يبعث على اجتناب القبيح من الأفعال والأقوال، ويمنع من التقصير في حق ذي الحق",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-04-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-04-a4.pdf"
-  },
-  {
-   "id": "d5-05",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-14",
-   "badge": "غراس التربوية",
-   "quote": "الحي يظهر عليه التأثر بالقبيح، وله إرادة تمنعه عن فعله، بخلاف الوقح الذي لا حياء معه ولا إيمان يزجره",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-05-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-05-a4.pdf"
-  },
-  {
-   "id": "d4-01",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-13",
-   "badge": "غراس التربوية",
-   "quote": "عملٌ بلا علمٍ ضلال، وعلمٌ بلا عملٍ وبال",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-01-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-01-a4.pdf"
-  },
-  {
-   "id": "d4-02",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-13",
-   "badge": "غراس التربوية",
-   "quote": "الدنيا جهلٌ ومواتٌ إلا العلم، والعلم كله حجة إلا العمل، والعمل كله هباء إلا الإخلاص",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-02-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-02-a4.pdf"
-  },
-  {
-   "id": "d4-03",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-13",
-   "badge": "غراس التربوية",
-   "quote": "ليس العلم بكثرة الرواية، وإنما العالم من اتبع العلم واستعمله واقتدى بالسنن وإن كان قليل العلم",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-03-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-03-a4.pdf"
-  },
-  {
-   "id": "d4-04",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-13",
-   "badge": "غراس التربوية",
-   "quote": "مجرد العلم بالحق لا يحصل به الاهتداء إن لم يعمل بعلمه",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-04-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-04-a4.pdf"
-  },
-  {
-   "id": "d4-05",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-13",
-   "badge": "غراس التربوية",
-   "quote": "ليس بين العبد وبين ربه طريق أقرب إليه من الافتقار",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-05-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-05-a4.pdf"
-  },
-  {
-   "id": "d3-01",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-12",
-   "badge": "غراس التربوية",
-   "quote": "الإنسانُ قد يكون عنده شعبة من نفاق وكفر، وإن كان معه إيمان",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-01-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-01-a4.pdf"
-  },
-  {
-   "id": "d3-02",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-12",
-   "badge": "غراس التربوية",
-   "quote": "أربعٌ مَن كُنَّ فيه كان منافقًا خالصًا: إذا حدَّث كذَب، وإذا اؤتُمِن خان، وإذا عاهد غدَر، وإذا خاصَم فجَر (متفق عليه)",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-02-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-02-a4.pdf"
-  },
-  {
-   "id": "d3-03",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-12",
-   "badge": "غراس التربوية",
-   "quote": "أدركتُ ثلاثين من أصحاب محمدٍ ﷺ، كلُّهم يخاف النفاق على نفسه",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-03-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-03-a4.pdf"
-  },
-  {
-   "id": "d3-04",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-12",
-   "badge": "غراس التربوية",
-   "quote": "وقلبٌ فيه مادتان: مادة تمدّه الإيمان، ومادة تمدّه النفاق",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-04-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-04-a4.pdf"
-  },
-  {
-   "id": "d3-05",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-12",
-   "badge": "غراس التربوية",
-   "quote": "ليس معنى «اهدنا الصراط المستقيم» الثبات على الإسلام فقط؛ المراد العمل بما أمر الله وترك ما نهى عنه، والعبد محتاج في كل صلاة أن يسأل الله الثبات",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-05-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-05-a4.pdf"
-  },
-  {
-   "id": "tah-01",
-   "type": "لوحة",
-   "batch": "bag-2026-12-11-taharah",
-   "badge": "فقه الطهارة",
-   "quote": "لوحة ١ — الطهارة: يعني إيه؟",
-   "sub": "سلسلة فقه الطهارة للنساء والفتيات • مخطط تشجيري مبسط",
-   "source": "",
-   "path": [
-    "خطوات النور",
-    "واحة المربيات"
-   ],
-   "track": [
-    "young",
-    "mothers"
-   ],
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-taharah/taharah-01-panel.jpg",
-   "a4_pdf_url": null
-  },
-  {
-   "id": "ram-01",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-11-ramadan",
-   "badge": "غراس التربوية",
-   "quote": "كان قتادة يختم القرآن في سبع، فإذا دخل رمضان ختم في ثلاث ليال، فإذا دخل العشر ختم كل ليلة",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-01-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-01-a4.pdf"
-  },
-  {
-   "id": "ram-02",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-11-ramadan",
-   "badge": "غراس التربوية",
-   "quote": "وكان الشافعي رحمه الله يختم القرآن ستين ختمة في رمضان",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-02-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-02-a4.pdf"
-  },
-  {
-   "id": "ram-03",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-11-ramadan",
-   "badge": "غراس التربوية",
-   "quote": "شهر رمضان هو شهر القرآن؛ «شهر رمضان الذي أنزل فيه القرآن هدى للناس»",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-03-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-03-a4.pdf"
-  },
-  {
-   "id": "ram-04",
-   "type": "بطاقة",
-   "batch": "bag-2026-12-11-ramadan",
-   "badge": "غراس التربوية",
-   "quote": "شهر رمضان شهر الجود والكرم؛ كان النبي ﷺ أجود الناس، وكان أجود ما يكون في رمضان",
-   "sub": "",
-   "source": "",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-04-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-04-a4.pdf"
-  },
-  {
-   "id": "bag-01",
-   "type": "بطاقة",
-   "badge": "شفاء القلوب",
-   "quote": "إنَّ للحسنةِ لنورًا في القلبِ، وقوَّةً في البدنِ، وضياءً في الوجهِ، وسعةً في الرزقِ، ومحبَّةً في قلوبِ الخلقِ",
-   "sub": "قال بعضُ السلف، ويُروى عن ابن عبَّاس",
-   "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-01-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-01-a4.pdf",
-   "batch": "bag-2026-12-11"
-  },
-  {
-   "id": "bag-02",
-   "type": "بطاقة",
-   "badge": "شفاء القلوب",
-   "quote": "في مدحِ الإنسانِ نفسَه وثنائِه عليها نهيٌ من اللهِ عزَّ وجل؛ ﴿فلا تُزكُّوا أنفسَكم﴾",
-   "sub": "تزكية النفس بالثناء عليها تُطفئ نور القلب",
-   "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-02-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-02-a4.pdf",
-   "batch": "bag-2026-12-11"
-  },
-  {
-   "id": "bag-03",
-   "type": "بطاقة",
-   "badge": "شفاء القلوب",
-   "quote": "القلبُ الحيُّ المنوَّرُ يسمعُ ويبصرُ ويعقلُ؛ فحياتُه بالإيمانِ والطاعةِ، ونورُه نورُ البصيرةِ",
-   "sub": "حياة القلب ونوره من الإيمان والطاعة",
-   "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ١٠",
-   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-03-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-03-a4.pdf",
-   "batch": "bag-2026-12-11"
-  },
-  {
-   "id": "bag-04",
-   "type": "مطوية",
-   "badge": "أثر العمل في القلب",
-   "quote": "ستُّ كلماتٍ من السلف في أثر الطاعة والمعصية على القلب",
-   "sub": "مطوية A4 جاهزة للطباعة — ٣٠٠dpi",
-   "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
-   "share_image_url": null,
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-04-mutawiya-a4.pdf",
-   "batch": "bag-2026-12-11"
-  }
- ]
+  "version": 8,
+  "batch": "bag-2026-12-15",
+  "updated": "2026-12-15",
+  "items": [
+    {
+      "id": "d6-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-15",
+      "badge": "غراس التربوية",
+      "quote": "الحسد بغضٌ وكراهةٌ لما تراه من حسن حال المحسود",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-01-a4.pdf"
+    },
+    {
+      "id": "d6-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-15",
+      "badge": "غراس التربوية",
+      "quote": "أعلى مراتب الحسد وأخبثها: أن تتمنى زوال النعمة عن أخيك وإن لم تصل إليك",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-02-a4.pdf"
+    },
+    {
+      "id": "d6-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-15",
+      "badge": "غراس التربوية",
+      "quote": "لا حسد إلا في اثنتين: رجلٌ آتاه الله القرآن فهو يقوم به آناء الليل والنهار، ورجلٌ آتاه الله مالًا فهو ينفق منه في الحق (متفق عليه)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-03-a4.pdf"
+    },
+    {
+      "id": "d6-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-15",
+      "badge": "غراس التربوية",
+      "quote": "والله يرزق من يشاء بغير حساب (البقرة ٢١٢)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-04-a4.pdf"
+    },
+    {
+      "id": "d6-05",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-15",
+      "badge": "غراس التربوية",
+      "quote": "من أحب أن ينعم الله عليه مع عدم التفاته إلى أحوال الناس، فليس عنده من الحسد شيء",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-05-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-15/bag-15-05-a4.pdf"
+    },
+    {
+      "id": "d5-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-14",
+      "badge": "غراس التربوية",
+      "quote": "القلب الحي يكون صاحبه حييًا، فيه حياء يمنعه عن القبائح",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-01-a4.pdf"
+    },
+    {
+      "id": "d5-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-14",
+      "badge": "غراس التربوية",
+      "quote": "قلة الحياء من موت القلب، وكلما كان القلب أكثر حياة كان صاحبه أكثر حياء",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-02-a4.pdf"
+    },
+    {
+      "id": "d5-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-14",
+      "badge": "غراس التربوية",
+      "quote": "أكمل الناس حياة أكملهم حياء، ونقصان حياء المرء من نقصان حياته",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-03-a4.pdf"
+    },
+    {
+      "id": "d5-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-14",
+      "badge": "غراس التربوية",
+      "quote": "الحياء خلق يبعث على اجتناب القبيح من الأفعال والأقوال، ويمنع من التقصير في حق ذي الحق",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-04-a4.pdf"
+    },
+    {
+      "id": "d5-05",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-14",
+      "badge": "غراس التربوية",
+      "quote": "الحي يظهر عليه التأثر بالقبيح، وله إرادة تمنعه عن فعله، بخلاف الوقح الذي لا حياء معه ولا إيمان يزجره",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-05-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-14/bag-14-05-a4.pdf"
+    },
+    {
+      "id": "d4-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-13",
+      "badge": "غراس التربوية",
+      "quote": "عملٌ بلا علمٍ ضلال، وعلمٌ بلا عملٍ وبال",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-01-a4.pdf"
+    },
+    {
+      "id": "d4-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-13",
+      "badge": "غراس التربوية",
+      "quote": "الدنيا جهلٌ ومواتٌ إلا العلم، والعلم كله حجة إلا العمل، والعمل كله هباء إلا الإخلاص",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-02-a4.pdf"
+    },
+    {
+      "id": "d4-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-13",
+      "badge": "غراس التربوية",
+      "quote": "ليس العلم بكثرة الرواية، وإنما العالم من اتبع العلم واستعمله واقتدى بالسنن وإن كان قليل العلم",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-03-a4.pdf"
+    },
+    {
+      "id": "d4-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-13",
+      "badge": "غراس التربوية",
+      "quote": "مجرد العلم بالحق لا يحصل به الاهتداء إن لم يعمل بعلمه",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-04-a4.pdf"
+    },
+    {
+      "id": "d4-05",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-13",
+      "badge": "غراس التربوية",
+      "quote": "ليس بين العبد وبين ربه طريق أقرب إليه من الافتقار",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-05-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-13/bag-13-05-a4.pdf"
+    },
+    {
+      "id": "d3-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-12",
+      "badge": "غراس التربوية",
+      "quote": "الإنسانُ قد يكون عنده شعبة من نفاق وكفر، وإن كان معه إيمان",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-01-a4.pdf"
+    },
+    {
+      "id": "d3-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-12",
+      "badge": "غراس التربوية",
+      "quote": "أربعٌ مَن كُنَّ فيه كان منافقًا خالصًا: إذا حدَّث كذَب، وإذا اؤتُمِن خان، وإذا عاهد غدَر، وإذا خاصَم فجَر (متفق عليه)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-02-a4.pdf"
+    },
+    {
+      "id": "d3-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-12",
+      "badge": "غراس التربوية",
+      "quote": "أدركتُ ثلاثين من أصحاب محمدٍ ﷺ، كلُّهم يخاف النفاق على نفسه",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-03-a4.pdf"
+    },
+    {
+      "id": "d3-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-12",
+      "badge": "غراس التربوية",
+      "quote": "وقلبٌ فيه مادتان: مادة تمدّه الإيمان، ومادة تمدّه النفاق",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-04-a4.pdf"
+    },
+    {
+      "id": "d3-05",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-12",
+      "badge": "غراس التربوية",
+      "quote": "ليس معنى «اهدنا الصراط المستقيم» الثبات على الإسلام فقط؛ المراد العمل بما أمر الله وترك ما نهى عنه، والعبد محتاج في كل صلاة أن يسأل الله الثبات",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-05-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-12/bag-12-05-a4.pdf"
+    },
+    {
+      "id": "tah-01",
+      "type": "لوحة",
+      "batch": "bag-2026-12-11-taharah",
+      "badge": "فقه الطهارة",
+      "quote": "لوحة ١ — الطهارة: يعني إيه؟",
+      "sub": "سلسلة فقه الطهارة للنساء والفتيات • مخطط تشجيري مبسط",
+      "source": "",
+      "path": [
+        "خطوات النور",
+        "واحة المربيات"
+      ],
+      "track": [
+        "young",
+        "mothers"
+      ],
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-taharah/taharah-01-panel.jpg",
+      "a4_pdf_url": null
+    },
+    {
+      "id": "ram-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-11-ramadan",
+      "badge": "غراس التربوية",
+      "quote": "كان قتادة يختم القرآن في سبع، فإذا دخل رمضان ختم في ثلاث ليال، فإذا دخل العشر ختم كل ليلة",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-01-a4.pdf"
+    },
+    {
+      "id": "ram-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-11-ramadan",
+      "badge": "غراس التربوية",
+      "quote": "وكان الشافعي رحمه الله يختم القرآن ستين ختمة في رمضان",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-02-a4.pdf"
+    },
+    {
+      "id": "ram-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-11-ramadan",
+      "badge": "غراس التربوية",
+      "quote": "شهر رمضان هو شهر القرآن؛ «شهر رمضان الذي أنزل فيه القرآن هدى للناس»",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-03-a4.pdf"
+    },
+    {
+      "id": "ram-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-11-ramadan",
+      "badge": "غراس التربوية",
+      "quote": "شهر رمضان شهر الجود والكرم؛ كان النبي ﷺ أجود الناس، وكان أجود ما يكون في رمضان",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11-ramadan/ram-04-a4.pdf"
+    },
+    {
+      "id": "bag-01",
+      "type": "بطاقة",
+      "badge": "شفاء القلوب",
+      "quote": "إنَّ للحسنةِ لنورًا في القلبِ، وقوَّةً في البدنِ، وضياءً في الوجهِ، وسعةً في الرزقِ، ومحبَّةً في قلوبِ الخلقِ",
+      "sub": "قال بعضُ السلف، ويُروى عن ابن عبَّاس",
+      "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-01-a4.pdf",
+      "batch": "bag-2026-12-11"
+    },
+    {
+      "id": "bag-02",
+      "type": "بطاقة",
+      "badge": "شفاء القلوب",
+      "quote": "في مدحِ الإنسانِ نفسَه وثنائِه عليها نهيٌ من اللهِ عزَّ وجل؛ ﴿فلا تُزكُّوا أنفسَكم﴾",
+      "sub": "تزكية النفس بالثناء عليها تُطفئ نور القلب",
+      "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-02-a4.pdf",
+      "batch": "bag-2026-12-11"
+    },
+    {
+      "id": "bag-03",
+      "type": "بطاقة",
+      "badge": "شفاء القلوب",
+      "quote": "القلبُ الحيُّ المنوَّرُ يسمعُ ويبصرُ ويعقلُ؛ فحياتُه بالإيمانِ والطاعةِ، ونورُه نورُ البصيرةِ",
+      "sub": "حياة القلب ونوره من الإيمان والطاعة",
+      "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ١٠",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-03-a4.pdf",
+      "batch": "bag-2026-12-11"
+    },
+    {
+      "id": "bag-04",
+      "type": "مطوية",
+      "badge": "أثر العمل في القلب",
+      "quote": "ستُّ كلماتٍ من السلف في أثر الطاعة والمعصية على القلب",
+      "sub": "مطوية A4 جاهزة للطباعة — ٣٠٠dpi",
+      "source": "شرح «شفاء القلوب» لابن تيمية — محاضرة ٦",
+      "share_image_url": null,
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-11/bag-04-mutawiya-a4.pdf",
+      "batch": "bag-2026-12-11"
+    }
+  ]
 }
