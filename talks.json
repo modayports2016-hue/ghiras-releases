@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 18,
   "updated": "2026-12-15",
   "topics": [
     {
@@ -205,7 +205,7 @@
       "title": "مقدمة وكيف وصلت إلينا السيرة",
       "series": "seerah",
       "ep": 1,
-      "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/series/seerah/seerah-01.m4a?v=2",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-seerah/seerah-01.m4a",
       "dur": "30:39",
       "seconds": 1839,
       "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png",
@@ -221,7 +221,7 @@
       "title": "أسماء النبي ﷺ ونسبه الشريف",
       "series": "seerah",
       "ep": 2,
-      "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/series/seerah/seerah-02.m4a",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-seerah/seerah-02.m4a",
       "dur": "33:26",
       "seconds": 2006,
       "track": "young",
@@ -237,7 +237,7 @@
       "title": "مولده ﷺ ونشأته",
       "series": "seerah",
       "ep": 3,
-      "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@92e5f2fc1a2bf5efb8aafa4c3097710c74eb02c3/audio/series/seerah/seerah-03.m4a",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-seerah/seerah-03.m4a",
       "dur": "40:30",
       "seconds": 2430,
       "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@92e5f2fc1a2bf5efb8aafa4c3097710c74eb02c3/covers/seerah-03.png",
@@ -253,7 +253,7 @@
       "title": "مبعثه ﷺ وبدء الوحي",
       "series": "seerah",
       "ep": 4,
-      "audio": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/series/seerah/seerah-04.m4a",
+      "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-seerah/seerah-04.m4a",
       "dur": "38:45",
       "seconds": 2325,
       "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-04.jpg",
