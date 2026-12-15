@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "updated": "2026-12-15",
  "topics": [
   {
@@ -282,6 +282,23 @@
    ],
    "desc": "الدرس الثالث — المفطرات",
    "bytes": 47127906
+  },
+  {
+   "id": "fiqh-siyam-04",
+   "title": "الدرس الرابع: تكملة كتاب الصيام، الجزء الأول",
+   "series": "fiqh-siyam",
+   "ep": 4,
+   "audio": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-04.m4a",
+   "dur": "51:39",
+   "seconds": 3100,
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/fiqh-siyam-04.png",
+   "track": "young",
+   "topics": [
+    "fiqh",
+    "siyam"
+   ],
+   "desc": "الدرس الرابع — تكملة كتاب الصيام، الجزء الأول",
+   "bytes": 50786099
   }
  ],
  "series": [
