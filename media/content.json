@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2026-12-16",
  "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/",
  "stories": [
@@ -26,6 +26,21 @@
    "audio": "usfur-120s.mp3",
    "videoSize": 5364073,
    "videoSha256": "b5e5ab277a7f185b75f9"
+  },
+  {
+   "id": "test-ota",
+   "title": "قصة تجريبية",
+   "subtitle": "اختبار التحديث",
+   "track": "youth",
+   "duration": "دقيقتان",
+   "age": "٥–٩ سنوات",
+   "voice": "بنت صغيرة",
+   "text": [
+    "اختبار إضافة قصة من غير نسخة جديدة."
+   ],
+   "lesson": "اختبار",
+   "cover": "cover-usfur-alshurfa.png",
+   "video": "usfur-120s.mp4"
   }
  ]
 }
