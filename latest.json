@@ -1,9 +1,9 @@
 {
- "versionCode": 138,
- "versionName": "2.1.20",
- "url": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@main/apk/v2.1.20/1-ghiras.apk",
- "url_github": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v2.1.20/1-ghiras.apk",
- "sha256": "51d470a59dc694e08915151086a04166270540f260ef9b21d54ea810bd30b3b3",
- "size": 13837491,
- "generated": "2026-12-16T16:21:22Z"
+ "versionCode": 139,
+ "versionName": "2.1.21",
+ "url": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@main/apk/v2.1.21/1-ghiras.apk",
+ "url_github": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v2.1.21/1-ghiras.apk",
+ "sha256": "9065c7948f307d3fd7f230329a4bba10e73e5e79ab5fd78a71dbf2695261e625",
+ "size": 19969349,
+ "generated": "2026-12-16T16:27:01Z"
 }
