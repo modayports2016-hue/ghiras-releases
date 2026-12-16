@@ -1,6 +1,6 @@
 {
- "version": 6,
- "updated": "2026-12-16",
+ "version": 7,
+ "updated": "2026-12-16T22:44:16Z",
  "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/",
  "stories": [
   {
@@ -150,6 +150,215 @@
    "video": "kalima-720.mp4",
    "videoSize": 7176565,
    "videoSha256": "52e8d2701fd798d458b1f389eb7e5837a1a94e3bcd5ca1b31c58d1f2d0b00972"
+  }
+ ],
+ "workbooks": [
+  {
+   "id": "salat-sawm",
+   "title": "كراسة صلاتي وصومي",
+   "subtitle": "الوضوء والصلاة والصيام خطوة بخطوة",
+   "pages": 64,
+   "dir": "kurrasa-salat/",
+   "pageExt": "jpg",
+   "pdf": "kurrasa-salat/salat-sawm-A4.pdf",
+   "pdfSize": 10145967,
+   "sections": [
+    {
+     "title": "الوضوء",
+     "from": 4,
+     "to": 21,
+     "lessons": [
+      {
+       "n": 1,
+       "title": "غسل الكفين",
+       "page": 4,
+       "colorPage": 5
+      },
+      {
+       "n": 2,
+       "title": "المضمضة",
+       "page": 6,
+       "colorPage": 7
+      },
+      {
+       "n": 3,
+       "title": "الاستنشاق",
+       "page": 8,
+       "colorPage": 9
+      },
+      {
+       "n": 4,
+       "title": "غسل الوجه",
+       "page": 10,
+       "colorPage": 11
+      },
+      {
+       "n": 5,
+       "title": "غسل اليدين",
+       "page": 12,
+       "colorPage": 13
+      },
+      {
+       "n": 6,
+       "title": "مسح الرأس",
+       "page": 14,
+       "colorPage": 15
+      },
+      {
+       "n": 7,
+       "title": "مسح الأذنين",
+       "page": 16,
+       "colorPage": 17
+      },
+      {
+       "n": 8,
+       "title": "غسل الرجلين",
+       "page": 18,
+       "colorPage": 19
+      },
+      {
+       "n": 9,
+       "title": "دعاء ما بعد الوضوء",
+       "page": 20,
+       "colorPage": 21
+      }
+     ]
+    },
+    {
+     "title": "الصلاة",
+     "from": 22,
+     "to": 33,
+     "lessons": [
+      {
+       "n": 1,
+       "title": "تكبيرة الإحرام",
+       "page": 22,
+       "colorPage": 23
+      },
+      {
+       "n": 2,
+       "title": "القيام والقراءة",
+       "page": 24,
+       "colorPage": 25
+      },
+      {
+       "n": 3,
+       "title": "الركوع",
+       "page": 26,
+       "colorPage": 27
+      },
+      {
+       "n": 4,
+       "title": "السجود",
+       "page": 28,
+       "colorPage": 29
+      },
+      {
+       "n": 5,
+       "title": "الجلوس بين السجدتين",
+       "page": 30,
+       "colorPage": 31
+      },
+      {
+       "n": 6,
+       "title": "التسليم",
+       "page": 32,
+       "colorPage": 33
+      }
+     ]
+    },
+    {
+     "title": "الصيام",
+     "from": 34,
+     "to": 62,
+     "lessons": [
+      {
+       "n": 1,
+       "title": "دعاء الإفطار",
+       "page": 36,
+       "colorPage": 37
+      },
+      {
+       "n": 2,
+       "title": "الشكور",
+       "page": 38,
+       "colorPage": 39
+      },
+      {
+       "n": 3,
+       "title": "تعجيل الفطر",
+       "page": 40,
+       "colorPage": 41
+      },
+      {
+       "n": 4,
+       "title": "تفطير الصائم",
+       "page": 42,
+       "colorPage": 43
+      },
+      {
+       "n": 5,
+       "title": "قراءة القرآن",
+       "page": 44,
+       "colorPage": 45
+      },
+      {
+       "n": 6,
+       "title": "صلاة التراويح",
+       "page": 46,
+       "colorPage": 47
+      },
+      {
+       "n": 7,
+       "title": "أصلي مع أهلي",
+       "page": 48,
+       "colorPage": 49
+      },
+      {
+       "n": 8,
+       "title": "لا أزعج المصلين",
+       "page": 50,
+       "colorPage": 51
+      },
+      {
+       "n": 9,
+       "title": "الصدقة",
+       "page": 52,
+       "colorPage": 53
+      },
+      {
+       "n": 10,
+       "title": "إذا وجدت سائلًا",
+       "page": 54,
+       "colorPage": 55
+      },
+      {
+       "n": 11,
+       "title": "حفظ اللسان",
+       "page": 56,
+       "colorPage": 57
+      },
+      {
+       "n": 12,
+       "title": "أزاعي ظروف عائلتي",
+       "page": 58,
+       "colorPage": 59
+      },
+      {
+       "n": 13,
+       "title": "ليلة القدر",
+       "page": 60,
+       "colorPage": 61
+      },
+      {
+       "n": 14,
+       "title": "أسئلة رمضان",
+       "page": 62,
+       "colorPage": 63
+      }
+     ]
+    }
+   ]
   }
  ]
 }
