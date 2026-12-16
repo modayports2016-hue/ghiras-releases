@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "2026-12-16",
  "stories": [
   {
@@ -107,7 +107,9 @@
    "duration": "دقيقتان",
    "age": "٥–٩ سنوات",
    "audio": "media/usfur-120s.mp3",
-   "video": "media/usfur-120s.mp4"
+   "video": "media/usfur-120s.mp4",
+   "videoUrl": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/usfur-120s.mp4",
+   "videoSize": 5364073
   }
  ]
 }
