@@ -1,7 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-16",
- "base": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/content/",
+ "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/",
  "stories": [
   {
    "id": "usfur-alshurfa",
