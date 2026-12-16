@@ -1,8 +1,63 @@
 {
-  "version": 8,
-  "batch": "bag-2026-12-15",
-  "updated": "2026-12-15",
+  "version": 9,
+  "batch": "bag-2026-12-16",
+  "updated": "2026-12-16",
   "items": [
+    {
+      "id": "d7-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-16",
+      "badge": "غراس التربوية",
+      "quote": "﴿وَفِي ذَلِكَ فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ﴾ (المطففين ٢٦)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-01-a4.pdf"
+    },
+    {
+      "id": "d7-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-16",
+      "badge": "غراس التربوية",
+      "quote": "التنافس ليس مذمومًا مطلقًا، بل هو محمود في الخير",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-02-a4.pdf"
+    },
+    {
+      "id": "d7-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-16",
+      "badge": "غراس التربوية",
+      "quote": "قال الحسن البصري: إذا رأيت الرجل ينافسك في الدنيا فنافسه في الآخرة",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-03-a4.pdf"
+    },
+    {
+      "id": "d7-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-16",
+      "badge": "غراس التربوية",
+      "quote": "قال وهيب بن الورد: إن استطعت ألا يسبقك أحد إلى الله فافعل",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-04-a4.pdf"
+    },
+    {
+      "id": "d7-05",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-16",
+      "badge": "غراس التربوية",
+      "quote": "قوت القلوب الإيمان، وقوت الأبدان الطعام والشراب",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-05-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-16/bag-16-05-a4.pdf"
+    },
     {
       "id": "d6-01",
       "type": "بطاقة",
