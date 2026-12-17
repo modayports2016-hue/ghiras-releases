@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مسار النشء — غراس</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#e8c874;--gold2:#c9a227;--cream:#f6efd8}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;min-height:100%}
+  body{font-family:'Cairo',system-ui,sans-serif;background:#0d150b;color:#f6efd8;display:flex;justify-content:center}
+  #app{position:relative;width:100%;max-width:480px;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden;
+    background:linear-gradient(180deg,#26331f 0%,#1e2b19 40%,#16200f 72%,#111a0c 100%)}
+  /* ===== رأس الصفحة ===== */
+  .top{position:relative;flex:0 0 auto;overflow:hidden;height:168px;
+    background:radial-gradient(120% 120% at 78% -20%,rgba(232,200,116,.20) 0%,rgba(232,200,116,0) 55%),
+      linear-gradient(180deg,#2b3a23 0%,#22301c 55%,#1e2b19 100%)}
+  .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;
+    background:linear-gradient(180deg,rgba(30,43,25,0),#1e2b19)}
+  .topbar{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;padding:12px 14px}
+  .back{display:inline-flex;align-items:center;gap:6px;background:rgba(12,20,10,.55);border:1px solid rgba(232,200,116,.4);
+    color:#f4e6bb;font-family:'Cairo',sans-serif;font-size:12px;font-weight:700;border-radius:999px;padding:7px 12px;backdrop-filter:blur(6px)}
+  .back svg{width:15px;height:15px;stroke:#f4e6bb;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .topttl{position:absolute;z-index:2;right:16px;left:16px;bottom:14px}
+  .topttl h1{margin:0;font-size:20px;font-weight:800;color:#fff7e2;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+  .topttl p{margin:4px 0 0;font-size:11.5px;color:#dfe6d2;opacity:.95}
+  /* ===== محتوى ===== */
+  .wrap{flex:1 0 auto;padding:12px 15px 26px}
+  .eyebrow{display:flex;align-items:center;gap:8px;justify-content:center;margin:2px 0 12px}
+  .eyebrow .ln{height:1px;flex:1;background:linear-gradient(90deg,rgba(232,200,116,0),rgba(232,200,116,.55))}
+  .eyebrow .ln.r{background:linear-gradient(90deg,rgba(232,200,116,.55),rgba(232,200,116,0))}
+  .eyebrow b{font-size:12.5px;font-weight:700;color:var(--gold);white-space:nowrap}
+  .eyebrow i{width:5px;height:5px;background:var(--gold2);transform:rotate(45deg);border-radius:1px;opacity:.85}
+  .card{position:relative;width:100%;display:flex;align-items:center;gap:12px;text-align:right;cursor:pointer;border:0;
+    padding:14px 13px;border-radius:22px;margin-bottom:12px;border:1px solid rgba(232,200,116,.34);
+    background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045) 46%,rgba(0,0,0,.16));
+    box-shadow:0 10px 22px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .18s;font-family:'Cairo',sans-serif}
+  .card:active{transform:scale(.985)}
+  .ic{width:48px;height:48px;border-radius:15px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,rgba(232,200,116,.30),rgba(201,162,39,.14));border:1px solid rgba(232,200,116,.45);color:#3a2f12}
+  .ic svg{width:24px;height:24px;stroke:#3a2f12;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .body{flex:1;min-width:0}
+  .body b{display:block;font-size:14.5px;font-weight:700;color:#f7ecc9}
+  .body span{display:block;font-size:11px;color:#cfd8c2;margin-top:2px}
+  .chev{flex:0 0 auto;color:#e8c874;opacity:.8}
+  .chev svg{width:16px;height:16px;stroke:#e8c874;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  /* قوائم */
+  .row{display:flex;align-items:center;gap:12px;width:100%;text-align:right;cursor:pointer;font-family:'Cairo',sans-serif;
+    padding:13px;border-radius:18px;margin-bottom:10px;border:1px solid rgba(232,200,116,.22);color:#f2ead2;
+    background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03) 60%,rgba(0,0,0,.14));transition:transform .15s}
+  .row:active{transform:scale(.99)}
+  .row .t{flex:1;min-width:0}
+  .row .t b{display:block;font-size:13.5px;font-weight:700;color:#f7ecc9}
+  .row .t span{display:block;font-size:11px;color:#bcc9ad;margin-top:3px;line-height:1.5}
+  .num{width:30px;height:30px;border-radius:10px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:rgba(232,200,116,.18);border:1px solid rgba(232,200,116,.4);color:#f4e6bb;font-size:12px;font-weight:700}
+  /* قارئ */
+  .reader h2{margin:2px 0 6px;font-size:17px;font-weight:800;color:#fdf6e2;line-height:1.5}
+  .reader .meta{font-size:10.5px;color:#a9b69c;margin-bottom:10px}
+  .verse{margin:0 0 14px;padding:12px 13px;border-radius:16px;border:1px solid rgba(232,200,116,.4);
+    background:linear-gradient(180deg,rgba(232,200,116,.14),rgba(232,200,116,.05));color:#f7ecc9;font-size:13px;line-height:1.9}
+  .reader p{font-size:13.5px;line-height:2;color:#e6ebdc;margin:0 0 12px}
+  /* اختبار */
+  .q{font-size:15px;font-weight:700;color:#fdf6e2;line-height:1.7;margin:4px 0 14px}
+  .opt{display:block;width:100%;text-align:right;font-family:'Cairo',sans-serif;font-size:13.5px;color:#f2ead2;cursor:pointer;
+    padding:13px 14px;border-radius:16px;margin-bottom:10px;border:1px solid rgba(232,200,116,.28);
+    background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));transition:transform .15s}
+  .opt:active{transform:scale(.99)}
+  .opt.ok{border-color:rgba(122,200,120,.8);background:linear-gradient(180deg,rgba(122,200,120,.28),rgba(122,200,120,.1))}
+  .opt.no{border-color:rgba(230,120,110,.75);background:linear-gradient(180deg,rgba(230,120,110,.24),rgba(230,120,110,.08))}
+  .prog{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .prog .bar{flex:1;height:6px;border-radius:99px;background:rgba(0,0,0,.35);overflow:hidden;border:1px solid rgba(255,255,255,.07)}
+  .prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#8f6f1c,#e8c874);width:0%;transition:width .3s}
+  .prog span{font-size:11px;color:#cfd8c2;font-variant-numeric:tabular-nums}
+  .pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:'Cairo',sans-serif;font-size:13px;font-weight:700;
+    color:#2a2410;padding:11px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.55);cursor:pointer;
+    background:linear-gradient(180deg,#f4e6bb,#dcc07a);box-shadow:0 6px 16px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.7)}
+  .center{display:flex;justify-content:center;margin-top:6px}
+  /* مهام */
+  .task{display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:16px;margin-bottom:9px;cursor:pointer;
+    border:1px solid rgba(232,200,116,.22);background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.025))}
+  .task .box{width:22px;height:22px;border-radius:7px;border:2px solid rgba(232,200,116,.55);flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+  .task.done .box{background:linear-gradient(180deg,#f4e6bb,#dcc07a);border-color:#f4e6bb}
+  .task.done .box svg{stroke:#2a2410}
+  .task .box svg{width:13px;height:13px;stroke:transparent;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .task span{font-size:13px;color:#eef2e6;line-height:1.5}
+  .task.done span{color:#9fb28f;text-decoration:line-through}
+  .badge{display:flex;flex-direction:column;align-items:center;gap:8px;padding:22px 16px;border-radius:22px;margin:6px 0 14px;
+    border:1px solid rgba(232,200,116,.45);background:radial-gradient(120% 90% at 50% 0%,rgba(232,200,116,.22),rgba(232,200,116,.03) 60%)}
+  .badge .ring{width:76px;height:76px;border-radius:999px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,#f4e6bb,#c9a227);box-shadow:0 8px 22px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.7)}
+  .badge .ring svg{width:38px;height:38px;stroke:#2a2410;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .badge b{font-size:16px;color:#fdf6e2}
+  .badge span{font-size:11.5px;color:#cfd8c2;text-align:center;line-height:1.6}
+  .hidden{display:none !important}
+  .fade{animation:fade .28s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="top" id="top">
+    <div class="topbar">
+      <button class="back" onclick="youthBack()"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg> رجوع</button>
+    </div>
+    <div class="topttl" id="topttl">
+      <h1>مسار النشء</h1>
+      <p>براعم الغِراس — تطبيق النشء والفتيات</p>
+    </div>
+  </div>
+
+  <!-- 1) الرئيسية -->
+  <div class="wrap" id="s-home">
+    <div class="eyebrow"><span class="ln"></span><i></i><b>اختار الباب اللي تحبه</b><i></i><span class="ln r"></span></div>
+    <button class="card" onclick="go('stories')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5V5.5"/><path d="M9 8h7M9 11.5h5"/></svg></span>
+      <span class="body"><b>قصص وحكايات</b><span>حكايات فيها عبرة وأمانة وشجاعة</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('adab')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg></span>
+      <span class="body"><b>آداب وأخلاق</b><span>آداب البيت والاستئذان والابتسامة</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('quiz')">
+      <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7"/><path d="M12 17h.01"/></svg></span>
+      <span class="body"><b>اختبارات وأوسمة</b><span id="quiz-sub">١٩ سؤال — اجمع أوسمة</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('tasks')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><rect x="3.5" y="4.5" width="17" height="16" rx="3"/></svg></span>
+      <span class="body"><b>مهامي اليوم</b><span id="tasks-sub">٥ مهام صغيرة</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+  </div>
+
+  <div class="wrap hidden" id="s-list"><div id="list-body"></div></div>
+  <div class="wrap hidden" id="s-read"><div class="reader" id="read-body"></div></div>
+  <div class="wrap hidden" id="s-quiz"><div id="quiz-body"></div></div>
+  <div class="wrap hidden" id="s-tasks"><div id="tasks-body"></div></div>
+</div>
+
+<script>
+var DATA = {"stories": [{"id": "y1", "track": "youth", "category": "stories", "categoryLabel": "قصص وقدوات", "title": "قصة أمانة الراعي الصغير ومراقبة الله", "summary": "حكاية جميلة تعلمنا أن الله يرانا في كل مكان حتى لو لم يرنا أحد من الناس.", "readTime": "٣ دقائق", "verse": "«اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ، وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا»", "paragraphs": ["في قديم الزمان، مرّ عبد الله بن عمر رضي الله عنهما براعي غنم صغير يرعى أغنامه في الصحراء، فأراد أن يختبر أمانته وصدقه.", "قال له عبد الله بن عمر: بعني شاةً من هذه الأغنام. فقال الغلام الصغير بثقة: إنها ليست لي يا سيدي، بل هي لصاحبها، وأنا مجرد راعٍ أمين عليها.", "أراد أن يختبره أكثر فقال: قل لصاحبها أكلها الذئب! فنظر الغلام إلى السماء وقال كلمته الخالدة: فأين الله؟!", "بكى عبد الله بن عمر من إيمان هذا الفتى الصغير، واشترى الأغنام وأعتقه، فكانت أمانته سبباً في خيره في الدنيا والآخرة."]}, {"id": "y2", "track": "youth", "category": "stories", "categoryLabel": "قصص وقدوات", "title": "أسماء بنت أبي بكر.. ذات النطاقين الشجاعة", "summary": "تعرفي على دور الفتاة الشجاعة أسماء في رحلة هجرة النبي ﷺ وصديقه أبي بكر.", "readTime": "٤ دقائق", "verse": "﴿ ثَانِيَ اثْنَيْنِ إِذْ هُمَا فِي الْغَارِ إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا ﴾", "paragraphs": ["كانت أسماء بنت أبي بكر رضي الله عنهما فتاة ذكية وشجاعة، حفظت سر هجرة النبي ﷺ ووالدها أبي بكر إلى غار ثور.", "كانت تصعد الجبل ليلاً لتوصل لهما الطعام والماء، وعندما لم تجد حبلاً تربط به الطعام، شقت نطاقها (حزامها) إلى نصفين، فسمّاها النبي ﷺ \"ذات النطاقين\".", "نتعلم من أسماء رضي الله عنها حفظ الأمانة، وبر الوالدين، والشجاعة في خدمة ديننا."]}], "adab": [{"id": "y3", "track": "youth", "category": "aqeedah", "categoryLabel": "العقيدة", "title": "آداب الاستئذان ودخول المنزل بابتسامة", "summary": "كيف نقتدي بالنبي ﷺ في سلامنا واستئذاننا داخل البيت وخارجه؟", "readTime": "٣ دقائق", "verse": "﴿ فَإِذَا دَخَلْتُم بُيُوتًا فَسَلِّمُوا عَلَىٰ أَنفُسِكُمْ تَحِيَّةً مِّنْ عِندِ اللَّهِ مُبَارَكَةً طَيِّبَةً ﴾", "paragraphs": ["المسلم الصغير مؤدب في كل حركاته؛ إذا أراد دخول غرفة والديه أو إخوته طرق الباب بلطف واستأذن ثلاث مرات.", "وعندما ندخل المنزل نبدأ بالسلام: \"السلام عليكم ورحمة الله وبركاته\"، ونذكر الله تعالى فتدخل البركة إلى بيتنا."]}], "quiz": [{"q": "كم عدد أركان الإسلام؟", "o": ["ثلاثة", "خمسة", "سبعة"], "c": 1}, {"q": "كم عدد أركان الإيمان؟", "o": ["أربعة", "خمسة", "ستة"], "c": 2}, {"q": "ما أول سورة في القرآن الكريم؟", "o": ["البقرة", "الفاتحة", "الناس"], "c": 1}, {"q": "ما اسم الكتاب الذي أنزله الله على نبينا محمد ﷺ؟", "o": ["التوراة", "الإنجيل", "القرآن"], "c": 2}, {"q": "من هو خاتم الأنبياء والمرسلين؟", "o": ["نوح عليه السلام", "محمد ﷺ", "موسى عليه السلام"], "c": 1}, {"q": "ما اسم الملك الذي نزل بالوحي على النبي ﷺ؟", "o": ["جبريل", "ميكائيل", "إسرافيل"], "c": 0}, {"q": "كم عدد الصلوات المفروضة في اليوم والليلة؟", "o": ["ثلاث", "خمس", "سبع"], "c": 1}, {"q": "كم عدد ركعات صلاة الفجر؟", "o": ["ركعتان", "ثلاث", "أربع"], "c": 0}, {"q": "كم عدد ركعات صلاة المغرب؟", "o": ["ركعتان", "ثلاث", "أربع"], "c": 1}, {"q": "كم عدد ركعات صلاة العشاء؟", "o": ["ثلاث", "أربع", "خمس"], "c": 1}, {"q": "إلى أي جهة يتوجه المسلمون في الصلاة؟", "o": ["بيت المقدس", "الكعبة", "المسجد النبوي"], "c": 1}, {"q": "في أي شهر يصوم المسلمون؟", "o": ["شعبان", "رمضان", "محرم"], "c": 1}, {"q": "بماذا نبدأ قبل الأكل؟", "o": ["بسم الله", "الحمد لله", "سبحان الله"], "c": 0}, {"q": "ماذا نقول إذا عطسنا؟", "o": ["بسم الله", "الحمد لله", "الله أكبر"], "c": 1}, {"q": "ما أول شهر في السنة الهجرية؟", "o": ["محرم", "رجب", "ذو الحجة"], "c": 0}, {"q": "ما أعظم آية في القرآن الكريم؟", "o": ["آية الكرسي", "آية الدين", "آية المواريث"], "c": 0}, {"q": "في أي يوم يجتمع المسلمون لصلاة الجمعة؟", "o": ["الخميس", "الجمعة", "السبت"], "c": 1}, {"q": "ما اسم أم النبي ﷺ؟", "o": ["آمنة بنت وهب", "خديجة بنت خويلد", "حليمة السعدية"], "c": 0}, {"q": "ما اسم الملك الموكل بالنفخ في الصور؟", "o": ["جبريل", "إسرافيل", "ميكائيل"], "c": 1}]};
+var $ = function(id){ return document.getElementById(id); };
+var cur = 'home';
+function show(name){
+  ['home','list','read','quiz','tasks'].forEach(function(k){ $('s-'+k).classList.add('hidden'); });
+  $('s-'+name).classList.remove('hidden'); $('s-'+name).classList.add('fade');
+  cur = name;
+}
+function youthBack(){
+  if(cur === 'home'){ try{ if(history.length>1) history.back(); else location.href='index.html'; }catch(e){ location.href='index.html'; } return; }
+  if(cur === 'read' || cur === 'list'){ show('home'); return; }
+  show('home');
+}
+function setTop(title, sub){
+  $('topttl').innerHTML = '<h1>'+title+'</h1>'+(sub?'<p>'+sub+'</p>':'');
+}
+function go(sec){
+  if(sec==='stories'||sec==='adab'){
+    var items = DATA[sec];
+    setTop(sec==='stories'?'قصص وحكايات':'آداب وأخلاق', sec==='stories'?'حكايات فيها عبرة':'آداب نتعلّمها كل يوم');
+    var h='';
+    items.forEach(function(a,i){
+      h += '<button class="row" onclick="openArticle(\''+sec+'\','+i+')"><span class="num">'+ar(i+1)+'</span>'
+        + '<span class="t"><b>'+a.title+'</b><span>'+a.summary+'</span></span></button>';
+    });
+    $('list-body').innerHTML = h;
+    show('list');
+  } else if(sec==='quiz'){ startQuiz(); }
+  else if(sec==='tasks'){ renderTasks(); }
+}
+function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];}); }
+function openArticle(sec,i){
+  var a = DATA[sec][i];
+  var paras = a.paragraphs;
+  if(typeof paras === 'string'){ try{ paras = eval(paras); }catch(e){ paras = []; } }
+  var h = '<h2>'+a.title+'</h2><div class="meta">'+a.categoryLabel+' · '+a.readTime+'</div>';
+  if(a.verse) h += '<div class="verse">'+a.verse+'</div>';
+  (paras||[]).forEach(function(p){ h += '<p>'+p+'</p>'; });
+  $('read-body').innerHTML = h;
+  setTop(sec==='stories'?'قصة':'آداب', a.title);
+  show('read');
+}
+/* ===== الاختبار ===== */
+var Q = {i:0, score:0, locked:false};
+function startQuiz(){ Q = {i:0,score:0,locked:false}; setTop('اختبارات وأوسمة','جاوب واجمع أوسمة'); renderQ(); show('quiz'); }
+function renderQ(){
+  var q = DATA.quiz[Q.i];
+  if(!q){ endQuiz(); return; }
+  var pct = Math.round((Q.i/DATA.quiz.length)*100);
+  var h = '<div class="prog"><div class="bar"><i style="width:'+pct+'%"></i></div><span>'+ar(Q.i+1)+' / '+ar(DATA.quiz.length)+'</span></div>';
+  h += '<div class="q">'+q.q+'</div>';
+  q.o.forEach(function(opt,idx){
+    h += '<button class="opt" data-i="'+idx+'" onclick="answer('+idx+')">'+opt+'</button>';
+  });
+  $('quiz-body').innerHTML = h;
+  Q.locked = false;
+}
+function answer(idx){
+  if(Q.locked) return; Q.locked = true;
+  var q = DATA.quiz[Q.i];
+  var btns = document.querySelectorAll('#quiz-body .opt');
+  btns.forEach(function(b){
+    var i = +b.dataset.i;
+    if(i === q.c) b.classList.add('ok');
+    else if(i === idx) b.classList.add('no');
+  });
+  if(idx === q.c) Q.score++;
+  setTimeout(function(){ Q.i++; renderQ(); }, 850);
+}
+function endQuiz(){
+  var total = DATA.quiz.length, sc = Q.score;
+  var title = sc >= total*0.8 ? 'بطل الغراس' : sc >= total*0.5 ? 'نجم صاعد' : 'بداية حلوة';
+  var h = '<div class="badge"><div class="ring"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg></div>'
+    + '<b>'+title+'</b><span>جاوبت '+ar(sc)+' من '+ar(total)+' صح</span></div>';
+  h += '<div class="center"><button class="pill" onclick="startQuiz()">جرّب تاني</button></div>';
+  $('quiz-body').innerHTML = h;
+}
+/* ===== مهام اليوم ===== */
+var TASKS = ['أذكار الصباح','قراءة صفحة من القرآن','أقول «جزاك الله خيرًا» لماما وبابا','أساعد في البيت حاجة صغيرة','أقرأ قصة قبل النوم'];
+function renderTasks(){
+  var done = {};
+  try{ done = JSON.parse(localStorage.getItem('ghiras_youth_tasks')||'{}'); }catch(e){}
+  var h = '';
+  TASKS.forEach(function(t,i){
+    h += '<div class="task '+(done[i]?'done':'')+'" onclick="toggleTask('+i+')"><span class="box"><svg viewBox="0 0 24 24"><path d="M5 12.5l4 4 10-10"/></svg></span><span>'+t+'</span></div>';
+  });
+  $('tasks-body').innerHTML = h;
+  setTop('مهامي اليوم','كل مهمة تخلصها علّم عليها');
+  show('tasks');
+}
+function toggleTask(i){
+  var done = {};
+  try{ done = JSON.parse(localStorage.getItem('ghiras_youth_tasks')||'{}'); }catch(e){}
+  done[i] = !done[i];
+  try{ localStorage.setItem('ghiras_youth_tasks', JSON.stringify(done)); }catch(e){}
+  renderTasks();
+}
+/* عدّاد المهام في الرئيسية */
+(function(){
+  try{
+    var done = JSON.parse(localStorage.getItem('ghiras_youth_tasks')||'{}');
+    var n = Object.keys(done).filter(function(k){return done[k];}).length;
+    if(n) $('tasks-sub').textContent = ar(n)+' من '+ar(TASKS.length)+' خلصتهم';
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
