@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>غراس — الواجهة الرئيسية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;min-height:100%}
+  body{font-family:'Cairo',system-ui,sans-serif;background:#0d150b;color:#f6efd8;display:flex;justify-content:center}
+  #screen{position:relative;width:100%;max-width:480px;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden;
+    background:linear-gradient(180deg,#26331f 0%,#1e2b19 38%,#16200f 70%,#111a0c 100%)}
+  #stage{position:relative;width:100%;container-type:inline-size;z-index:1}
+  #stage img{width:100%;height:auto;display:block}
+  #stage::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:86px;pointer-events:none;z-index:1;
+    background:linear-gradient(to bottom,rgba(30,43,25,0) 0%,rgba(30,43,25,.5) 52%,#1e2b19 100%)}
+  #screen.night #stage img{filter:brightness(.55) saturate(.9) sepia(.15)}
+  #screen.night .pcard{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03) 46%,rgba(0,0,0,.24))}
+  .hit{position:absolute;border:0;padding:0;margin:0;background:transparent;cursor:pointer;overflow:hidden;z-index:2;
+    border-radius:6cqw;transition:transform .18s ease, box-shadow .18s ease;color:transparent;font-size:0}
+  .hit:hover{transform:translateY(-.8cqw) scale(1.015);box-shadow:0 0 0 1px rgba(232,200,116,.5),0 10px 26px rgba(0,0,0,.35)}
+  .hit:active{transform:scale(.96)}
+  .hit.round{border-radius:999px}
+  .moon{left:5.4%;top:1.8%;width:7.7%;height:5.1%}
+  .search{left:14.6%;top:1.8%;width:7.7%;height:5.1%}
+  .c1{left:4.4%;top:29.1%;width:44%;height:25.6%}
+  .c2{left:51.6%;top:29.1%;width:44%;height:25.6%}
+  .c3{left:4.4%;top:57.2%;width:44%;height:28%}
+  .c4{left:51.6%;top:57.2%;width:44%;height:28%}
+  .ripple{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.55),rgba(255,255,255,0) 70%);
+    transform:scale(0);animation:rip .55s ease-out forwards;pointer-events:none}
+  @keyframes rip{to{transform:scale(1);opacity:0}}
+  #toast{position:absolute;left:50%;bottom:14px;transform:translate(-50%,14px);z-index:5;opacity:0;pointer-events:none;
+    background:rgba(18,26,15,.92);color:#f4e6bb;border:1px solid rgba(232,200,116,.45);border-radius:999px;
+    padding:8px 16px;font-size:12px;font-weight:700;transition:opacity .25s,transform .25s;white-space:nowrap}
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  .panel{position:relative;flex:1 0 auto;padding:10px 15px 22px}
+  .panel::before{content:"";position:absolute;top:0;left:8%;right:8%;height:1px;
+    background:linear-gradient(90deg,rgba(232,200,116,0),rgba(232,200,116,.45),rgba(232,200,116,0))}
+  .eyebrow{display:flex;align-items:center;gap:8px;justify-content:center;margin:6px 0 12px}
+  .eyebrow .ln{height:1px;flex:1;background:linear-gradient(90deg,rgba(232,200,116,0),rgba(232,200,116,.55))}
+  .eyebrow .ln.r{background:linear-gradient(90deg,rgba(232,200,116,.55),rgba(232,200,116,0))}
+  .eyebrow b{font-size:12.5px;font-weight:700;color:#e8c874;white-space:nowrap}
+  .eyebrow i{width:5px;height:5px;background:#c9a227;transform:rotate(45deg);border-radius:1px;opacity:.85}
+  .pcard{position:relative;width:100%;display:flex;align-items:center;gap:12px;text-align:right;cursor:pointer;
+    padding:13px 13px 13px 12px;border-radius:22px;margin-bottom:12px;border:1px solid rgba(232,200,116,.34);
+    background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045) 46%,rgba(0,0,0,.16));
+    box-shadow:0 10px 22px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .18s}
+  .pcard:active{transform:scale(.985)}
+  .pic{width:46px;height:46px;border-radius:14px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,rgba(232,200,116,.30),rgba(201,162,39,.14));border:1px solid rgba(232,200,116,.45);color:#3a2f12}
+  .pic svg{width:23px;height:23px;stroke:#3a2f12;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .pbody{flex:1;min-width:0}
+  .pbody b{display:block;font-size:14px;font-weight:700;color:#f7ecc9;margin-bottom:2px}
+  .ps{display:block;font-size:11px;color:#cfd8c2}
+  .pbar{position:relative;display:block;height:5px;border-radius:99px;background:rgba(0,0,0,.34);margin-top:8px;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+  .pbar>i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:linear-gradient(90deg,#8f6f1c,#e8c874);box-shadow:0 0 10px rgba(232,200,116,.5)}
+  .pmeta{display:block;font-size:10.5px;color:#a9b69c;margin-top:5px}
+  .ppill{flex:0 0 auto;font-size:11px;font-weight:700;color:#2a2410;padding:8px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+    background:linear-gradient(180deg,#f4e6bb,#dcc07a);box-shadow:0 4px 10px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.7)}
+  .play{flex:0 0 auto;width:44px;height:44px;border-radius:999px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,#f4e6bb,#d7b96f);border:1px solid rgba(255,255,255,.55);color:#2a2410}
+  .play svg{width:18px;height:18px;fill:#2a2410}
+  .orn{display:flex;align-items:center;justify-content:center;gap:7px;margin:2px 0 6px;opacity:.75}
+  .orn span{height:1px;width:38px;background:linear-gradient(90deg,rgba(232,200,116,0),rgba(232,200,116,.6))}
+  .orn span.r{background:linear-gradient(90deg,rgba(232,200,116,.6),rgba(232,200,116,0))}
+  .orn i{width:4px;height:4px;background:#c9a227;transform:rotate(45deg);border-radius:1px}
+  @media (prefers-reduced-motion: reduce){.hit,.pcard{transition:none}.ripple{animation:none}}
+</style>
+</head>
+<body>
+<div id="screen">
+  <div id="stage">
+    <img src="home.jpg" alt="الشاشة الرئيسية لتطبيق غراس">
+    <button class="hit round moon" data-act="night" aria-label="الوضع الليلي"></button>
+    <button class="hit round search" data-name="البحث" aria-label="بحث"></button>
+    <button class="hit c1" data-name="خطوات النور" aria-label="خطوات النور"></button>
+    <button class="hit c2" data-name="مسار غراس" aria-label="مسار غراس"></button>
+    <button class="hit c3" data-name="الأمهات والمربيات" aria-label="الأمهات والمربيات"></button>
+    <button class="hit c4" data-name="بودكاست وصوتيات" aria-label="بودكاست وصوتيات"></button>
+    <div id="toast" role="status"></div>
+  </div>
+
+  <div class="panel">
+    <div class="eyebrow"><span class="ln"></span><i></i><b>وردك اليوم</b><i></i><span class="ln r"></span></div>
+
+    <button class="pcard" data-name="الورد والحفظ والمراجعة">
+      <span class="pic"><svg viewBox="0 0 24 24"><path d="M12 6.5C10.6 5 8.6 4.3 6.5 4.3H4v13.4h2.5c2.1 0 4.1.7 5.5 2.2 1.4-1.5 3.4-2.2 5.5-2.2H20V4.3h-2.5c-2.1 0-4.1.7-5.5 2.2Z"/><path d="M12 6.5v13.4"/></svg></span>
+      <span class="pbody">
+        <b>الورد والحفظ والمراجعة</b>
+        <span class="ps">جزء ٣٠ · من الآية ١ إلى ٢٠</span>
+        <span class="pbar"><i style="width:40%"></i></span>
+        <span class="pmeta">٢ من ٥ أوراد خلصت النهاردة</span>
+      </span>
+      <span class="ppill">ابدأ</span>
+    </button>
+
+    <button class="pcard" data-name="متابعة الاستماع">
+      <span class="pic"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.6" y="13.4" width="4.2" height="6.2" rx="1.6"/><rect x="17.2" y="13.4" width="4.2" height="6.2" rx="1.6"/></svg></span>
+      <span class="pbody">
+        <b>متابعة الاستماع</b>
+        <span class="ps">قصة وآية — الحلقة ٢٩ · ١٢:٤٠</span>
+        <span class="pbar"><i style="width:58%"></i></span>
+        <span class="pmeta">آخر حاجة وقفت عندها</span>
+      </span>
+      <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+    </button>
+
+    <div class="orn"><span></span><i></i><span class="r"></span></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var screenEl=document.getElementById('screen'), toast=document.getElementById('toast'), tt, AC=null;
+  function ctx(){ try{ if(!AC){var C=window.AudioContext||window.webkitAudioContext; if(C) AC=new C();} if(AC&&AC.state==='suspended') AC.resume(); }catch(e){} return AC; }
+  function tone(f,t0,dur,vol,type){ var a=ctx(); if(!a) return; var o=a.createOscillator(), g=a.createGain(), t=a.currentTime+t0;
+    o.type=type||'sine'; o.frequency.value=f; g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(vol,t+0.012);
+    g.gain.exponentialRampToValueAtTime(0.0001,t+dur); o.connect(g); g.connect(a.destination); o.start(t); o.stop(t+dur+0.05); }
+  var SFX={ hover:function(){tone(1320,0,0.07,0.025);},
+    tap:function(){tone(784,0,0.5,0.14);tone(1175,0.07,0.55,0.1);tone(1568,0.15,0.6,0.06);},
+    search:function(){tone(1000,0,0.09,0.09,'triangle');tone(1400,0.08,0.12,0.08,'triangle');},
+    night:function(){tone(880,0,0.5,0.11);tone(660,0.12,0.5,0.1);tone(440,0.24,0.7,0.1);},
+    day:function(){tone(440,0,0.5,0.11);tone(660,0.12,0.5,0.1);tone(880,0.24,0.7,0.1);} };
+  function say(txt){ toast.textContent=txt; toast.classList.add('show'); clearTimeout(tt);
+    tt=setTimeout(function(){toast.classList.remove('show');},1600); }
+  document.querySelectorAll('.hit').forEach(function(b){
+    b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') SFX.hover(); });
+    b.addEventListener('click',function(e){
+      var d=Math.max(this.clientWidth,this.clientHeight), r=this.getBoundingClientRect();
+      var c=document.createElement('span'); c.className='ripple'; c.style.width=c.style.height=d+'px';
+      c.style.left=(e.clientX-r.left-d/2)+'px'; c.style.top=(e.clientY-r.top-d/2)+'px';
+      var o=this.querySelector('.ripple'); if(o) o.remove(); this.appendChild(c);
+      if(this.dataset.act==='night'){ screenEl.classList.toggle('night');
+        SFX[screenEl.classList.contains('night')?'night':'day'](); return; }
+      SFX[this.dataset.name==='البحث'?'search':'tap'](); say(this.dataset.name);
+    });
+  });
+  document.querySelectorAll('.pcard').forEach(function(b){
+    b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') SFX.hover(); });
+    b.addEventListener('click',function(){ SFX.tap(); say(this.dataset.name); });
+  });
+})();
+</script>
+</body>
+</html>
