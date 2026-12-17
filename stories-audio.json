@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12-17",
   "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/",
   "stories": [
@@ -15,6 +15,11 @@
       "cover": "stories/cover-yousuf.jpg",
       "coverSize": [
         1280,
+        720
+      ],
+      "coverSquare": "stories/cover-yousuf-square.jpg",
+      "coverSquareSize": [
+        720,
         720
       ],
       "parts": [
@@ -48,11 +53,6 @@
           "duration": 321,
           "size": 2567695
         }
-      ],
-      "coverSquare": "stories/cover-yousuf-square.jpg",
-      "coverSquareSize": [
-        720,
-        720
       ]
     },
     {
@@ -67,6 +67,11 @@
       "cover": "stories/cover-nooh.jpg",
       "coverSize": [
         1280,
+        720
+      ],
+      "coverSquare": "stories/cover-nooh-square.jpg",
+      "coverSquareSize": [
+        720,
         720
       ],
       "parts": [
@@ -100,11 +105,6 @@
           "duration": 570,
           "size": 4558850
         }
-      ],
-      "coverSquare": "stories/cover-nooh-square.jpg",
-      "coverSquareSize": [
-        720,
-        720
       ]
     },
     {
@@ -119,6 +119,11 @@
       "cover": "stories/cover-hood.jpg",
       "coverSize": [
         1280,
+        720
+      ],
+      "coverSquare": "stories/cover-hood-square.jpg",
+      "coverSquareSize": [
+        720,
         720
       ],
       "parts": [
@@ -152,11 +157,58 @@
           "duration": 391,
           "size": 3127564
         }
+      ]
+    },
+    {
+      "id": "ibrahim",
+      "type": "audio",
+      "title": "إبراهيم عليه السلام",
+      "narrator": "الشيخ نبيل العوضي",
+      "series": "سلسلة الأنبياء",
+      "duration": 2759,
+      "durationLabel": "45:59",
+      "size": 22079584,
+      "cover": "stories/cover-ibrahim.jpg",
+      "coverSize": [
+        1280,
+        720
       ],
-      "coverSquare": "stories/cover-hood-square.jpg",
+      "coverSquare": "stories/cover-ibrahim-square.jpg",
       "coverSquareSize": [
         720,
         720
+      ],
+      "parts": [
+        {
+          "n": 1,
+          "file": "stories/audio/ibrahim/p1.mp3",
+          "duration": 587,
+          "size": 4695949
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/ibrahim/p2.mp3",
+          "duration": 616,
+          "size": 4931678
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/ibrahim/p3.mp3",
+          "duration": 595,
+          "size": 4764077
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/ibrahim/p4.mp3",
+          "duration": 573,
+          "size": 4582474
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/ibrahim/p5.mp3",
+          "duration": 388,
+          "size": 3105406
+        }
       ]
     }
   ]
