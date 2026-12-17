@@ -1,6 +1,6 @@
 {
  "version": 8,
- "updated": "2026-12-17T11:05:00Z",
+ "updated": "2026-12-17T11:06:00Z",
  "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/",
  "stories": [
   {
@@ -353,12 +353,17 @@
       {
        "n": 14,
        "title": "أسئلة رمضان",
-       "page": 62
+       "page": 62,
+       "colorPage": null
       }
      ]
     }
    ],
-   "refs": "kurrasa-salat/refs/"
+   "refs": "kurrasa-salat/refs/",
+   "pageSize": [
+    1364,
+    1930
+   ]
   }
  ]
 }
