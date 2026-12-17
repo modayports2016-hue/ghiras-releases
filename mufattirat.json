@@ -1,0 +1,315 @@
+{
+ "version": 1,
+ "updated": "2026-12-17",
+ "title": "المفطرات المعاصرة — مسائل",
+ "subtitle": "مسائل الصيام المعاصرة، مقسّمة حلقات",
+ "release": "masael-siyam-v1",
+ "totalDur": "١٥٣:٠٩",
+ "totalSecs": 9189,
+ "count": 28,
+ "episodes": [
+  {
+   "n": 1,
+   "title": "الحلقة الأولى",
+   "count": 10,
+   "dur": "٥٢:٠٦",
+   "secs": 3126
+  },
+  {
+   "n": 2,
+   "title": "الحلقة الثانية",
+   "count": 10,
+   "dur": "٤٧:٣٣",
+   "secs": 2853
+  },
+  {
+   "n": 3,
+   "title": "الحلقة الثالثة",
+   "count": 8,
+   "dur": "٥٣:٣٠",
+   "secs": 3210
+  }
+ ],
+ "items": [
+  {
+   "id": "mf-ep1-m01",
+   "ep": 1,
+   "n": 1,
+   "title": "مقدمة: إيه هي المفطرات المعاصرة وأمثلتها",
+   "dur": "٢:٥٥",
+   "secs": 175,
+   "bytes": 1074717,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m01.m4a"
+  },
+  {
+   "id": "mf-ep1-m02",
+   "ep": 1,
+   "n": 2,
+   "title": "تعريفات الصيام — قراءة من الكتاب",
+   "dur": "٤:٠٨",
+   "secs": 248,
+   "bytes": 1515995,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m02.m4a"
+  },
+  {
+   "id": "mf-ep1-m03",
+   "ep": 1,
+   "n": 3,
+   "title": "المتفق عليها، وضابط الأكل والشرب، وحديث جابر",
+   "dur": "٤:٣٤",
+   "secs": 274,
+   "bytes": 1696273,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m03.m4a"
+  },
+  {
+   "id": "mf-ep1-m04",
+   "ep": 1,
+   "n": 4,
+   "title": "تحديد الجوف عند المذاهب الأربعة",
+   "dur": "٧:٢٤",
+   "secs": 444,
+   "bytes": 2724086,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m04.m4a"
+  },
+  {
+   "id": "mf-ep1-m05",
+   "ep": 1,
+   "n": 5,
+   "title": "القول المختار: الجوف هو المعدة",
+   "dur": "٢:٢٤",
+   "secs": 144,
+   "bytes": 879365,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m05.m4a"
+  },
+  {
+   "id": "mf-ep1-m06",
+   "ep": 1,
+   "n": 6,
+   "title": "بخاخ الربو: التعريف والحكم والأدلة والترجيح",
+   "dur": "٨:٥٢",
+   "secs": 532,
+   "bytes": 3268832,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m06.m4a"
+  },
+  {
+   "id": "mf-ep1-m07",
+   "ep": 1,
+   "n": 7,
+   "title": "البخاخ البودرة وحكم البخاخ العادي",
+   "dur": "٦:٥٠",
+   "secs": 410,
+   "bytes": 2517791,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m07.m4a"
+  },
+  {
+   "id": "mf-ep1-m08",
+   "ep": 1,
+   "n": 8,
+   "title": "الأقراص اللي تحت اللسان",
+   "dur": "٣:٣٦",
+   "secs": 216,
+   "bytes": 1319084,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m08.m4a"
+  },
+  {
+   "id": "mf-ep1-m09",
+   "ep": 1,
+   "n": 9,
+   "title": "منظار المعدة",
+   "dur": "٥:٤٣",
+   "secs": 343,
+   "bytes": 2117622,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m09.m4a"
+  },
+  {
+   "id": "mf-ep1-m10",
+   "ep": 1,
+   "n": 10,
+   "title": "المبحث الثاني: اللي بيدخل عن طريق الأنف — القطرة",
+   "dur": "٥:٤٠",
+   "secs": 340,
+   "bytes": 2093178,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m10.m4a"
+  },
+  {
+   "id": "mf-ep2-m01",
+   "ep": 2,
+   "n": 1,
+   "title": "غاز الأكسجين وأنواعه",
+   "dur": "٦:٢٣",
+   "secs": 383,
+   "bytes": 2349453,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m01.m4a"
+  },
+  {
+   "id": "mf-ep2-m02",
+   "ep": 2,
+   "n": 2,
+   "title": "التخدير (البنج): التعريف والوسائل وحكمه",
+   "dur": "٤:٥٧",
+   "secs": 297,
+   "bytes": 1822407,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m02.m4a"
+  },
+  {
+   "id": "mf-ep2-m03",
+   "ep": 2,
+   "n": 3,
+   "title": "القطرة في الأذن وغسول الأذن",
+   "dur": "٥:٤٥",
+   "secs": 345,
+   "bytes": 2122554,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m03.m4a"
+  },
+  {
+   "id": "mf-ep2-m04",
+   "ep": 2,
+   "n": 4,
+   "title": "الكحل وقطرة العين",
+   "dur": "٨:١٣",
+   "secs": 493,
+   "bytes": 3029823,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m04.m4a"
+  },
+  {
+   "id": "mf-ep2-m05",
+   "ep": 2,
+   "n": 5,
+   "title": "الحقن العلاجية: الجلدية والعضلية والوريدية",
+   "dur": "٧:١٤",
+   "secs": 434,
+   "bytes": 2688465,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m05.m4a"
+  },
+  {
+   "id": "mf-ep2-m06",
+   "ep": 2,
+   "n": 6,
+   "title": "الدهانات والمراهم واللاصقات العلاجية",
+   "dur": "٠:٥٨",
+   "secs": 58,
+   "bytes": 355984,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m06.m4a"
+  },
+  {
+   "id": "mf-ep2-m07",
+   "ep": 2,
+   "n": 7,
+   "title": "إدخال قسطرة في الشرايين",
+   "dur": "٠:٥٦",
+   "secs": 56,
+   "bytes": 345987,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m07.m4a"
+  },
+  {
+   "id": "mf-ep2-m08",
+   "ep": 2,
+   "n": 8,
+   "title": "منظار البطن (تنظير البطن)",
+   "dur": "٣:٣٩",
+   "secs": 219,
+   "bytes": 1339485,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m08.m4a"
+  },
+  {
+   "id": "mf-ep2-m09",
+   "ep": 2,
+   "n": 9,
+   "title": "الغسيل الكلوي",
+   "dur": "٢:٢٧",
+   "secs": 147,
+   "bytes": 902979,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m09.m4a"
+  },
+  {
+   "id": "mf-ep2-m10",
+   "ep": 2,
+   "n": 10,
+   "title": "مراجعة الحلقة (خلاصة الشيخ لكل المسائل)",
+   "dur": "٧:٠١",
+   "secs": 421,
+   "bytes": 2607392,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m10.m4a"
+  },
+  {
+   "id": "mf-ep3-m02",
+   "ep": 3,
+   "n": 1,
+   "title": "الغسول المهبلي وما يدخل عن طريق المهبل",
+   "dur": "٧:٣٠",
+   "secs": 450,
+   "bytes": 2773733,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m02.m4a"
+  },
+  {
+   "id": "mf-ep3-m03",
+   "ep": 3,
+   "n": 2,
+   "title": "الحقنة الشرجية",
+   "dur": "٤:٠٠",
+   "secs": 240,
+   "bytes": 1479367,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m03.m4a"
+  },
+  {
+   "id": "mf-ep3-m04",
+   "ep": 3,
+   "n": 3,
+   "title": "التحاميل (اللبوس)",
+   "dur": "٦:٠٠",
+   "secs": 360,
+   "bytes": 2216753,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m04.m4a"
+  },
+  {
+   "id": "mf-ep3-m05",
+   "ep": 3,
+   "n": 4,
+   "title": "المنظار الشرجي وإصبع الفحص الطبي",
+   "dur": "٤:٣٠",
+   "secs": 270,
+   "bytes": 1661506,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m05.m4a"
+  },
+  {
+   "id": "mf-ep3-m06",
+   "ep": 3,
+   "n": 5,
+   "title": "ما يدخل عن طريق مجرى البول (الإحليل)",
+   "dur": "٨:٤٨",
+   "secs": 528,
+   "bytes": 3264638,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m06.m4a"
+  },
+  {
+   "id": "mf-ep3-m07a",
+   "ep": 3,
+   "n": 6,
+   "title": "التبرع بالدم",
+   "dur": "٤:٣٠",
+   "secs": 270,
+   "bytes": 1647597,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m07a.m4a"
+  },
+  {
+   "id": "mf-ep3-m07b",
+   "ep": 3,
+   "n": 7,
+   "title": "الحجامة: الخلاف والترجيح",
+   "dur": "٥:٥٢",
+   "secs": 352,
+   "bytes": 2174580,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m07b.m4a"
+  },
+  {
+   "id": "mf-ep3-m08",
+   "ep": 3,
+   "n": 8,
+   "title": "نتائج البحث (خلاصة السلسلة)",
+   "dur": "١٢:٢٠",
+   "secs": 740,
+   "bytes": 4565293,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m08.m4a"
+  }
+ ]
+}
