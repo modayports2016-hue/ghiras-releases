@@ -1,0 +1,239 @@
+{
+ "version": 1,
+ "note": "Region map per coloring page. White (#ffffff) = background id 0 (not colorable), black = line art and frame, every other flat colour is one tappable region.",
+ "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/",
+ "page_size": [
+  909,
+  1287
+ ],
+ "background_id": 0,
+ "background_color": "#ffffff",
+ "line_color": "#000000",
+ "total_regions": 2257,
+ "pages": [
+  {
+   "page": 5,
+   "file": "p005-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p005-regions.png",
+   "regions": 48,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 7,
+   "file": "p007-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p007-regions.png",
+   "regions": 50,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 9,
+   "file": "p009-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p009-regions.png",
+   "regions": 33,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 11,
+   "file": "p011-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p011-regions.png",
+   "regions": 46,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 13,
+   "file": "p013-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p013-regions.png",
+   "regions": 29,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 15,
+   "file": "p015-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p015-regions.png",
+   "regions": 11,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 17,
+   "file": "p017-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p017-regions.png",
+   "regions": 19,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 19,
+   "file": "p019-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p019-regions.png",
+   "regions": 53,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 21,
+   "file": "p021-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p021-regions.png",
+   "regions": 23,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 23,
+   "file": "p023-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p023-regions.png",
+   "regions": 36,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 25,
+   "file": "p025-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p025-regions.png",
+   "regions": 32,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 27,
+   "file": "p027-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p027-regions.png",
+   "regions": 53,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 29,
+   "file": "p029-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p029-regions.png",
+   "regions": 31,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 31,
+   "file": "p031-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p031-regions.png",
+   "regions": 24,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 33,
+   "file": "p033-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p033-regions.png",
+   "regions": 17,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 37,
+   "file": "p037-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p037-regions.png",
+   "regions": 62,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 39,
+   "file": "p039-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p039-regions.png",
+   "regions": 102,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 41,
+   "file": "p041-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p041-regions.png",
+   "regions": 93,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 43,
+   "file": "p043-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p043-regions.png",
+   "regions": 136,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 45,
+   "file": "p045-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p045-regions.png",
+   "regions": 110,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 47,
+   "file": "p047-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p047-regions.png",
+   "regions": 135,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 49,
+   "file": "p049-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p049-regions.png",
+   "regions": 170,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 51,
+   "file": "p051-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p051-regions.png",
+   "regions": 217,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 53,
+   "file": "p053-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p053-regions.png",
+   "regions": 103,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 55,
+   "file": "p055-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p055-regions.png",
+   "regions": 211,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 57,
+   "file": "p057-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p057-regions.png",
+   "regions": 64,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 59,
+   "file": "p059-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p059-regions.png",
+   "regions": 185,
+   "width": 909,
+   "height": 1287
+  },
+  {
+   "page": 61,
+   "file": "p061-regions.png",
+   "url": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/kurrasa-salat/regions/p061-regions.png",
+   "regions": 164,
+   "width": 909,
+   "height": 1287
+  }
+ ]
+}
