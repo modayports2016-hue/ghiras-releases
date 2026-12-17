@@ -145,6 +145,7 @@
       var o=this.querySelector('.ripple'); if(o) o.remove(); this.appendChild(c);
       if(this.dataset.act==='night'){ screenEl.classList.toggle('night');
         SFX[screenEl.classList.contains('night')?'night':'day'](); return; }
+      if(this.dataset.name==='خطوات النور'){ SFX.tap(); location.href='youth.html'; return; }
       SFX[this.dataset.name==='البحث'?'search':'tap'](); say(this.dataset.name);
     });
   });
