@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "updated": "2026-12-17",
   "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/",
   "stories": [
@@ -312,6 +312,110 @@
           "file": "stories/audio/yushaa/p5.mp3",
           "duration": 599,
           "size": 4815315
+        }
+      ]
+    },
+    {
+      "id": "isa",
+      "type": "audio",
+      "title": "عيسى عليه السلام",
+      "narrator": "الشيخ نبيل العوضي",
+      "series": "سلسلة الأنبياء",
+      "duration": 2905,
+      "durationLabel": "48:25",
+      "size": 23265535,
+      "cover": "stories/cover-isa.jpg",
+      "coverSize": [
+        1280,
+        720
+      ],
+      "coverSquare": "stories/cover-isa-square.jpg",
+      "coverSquareSize": [
+        720,
+        720
+      ],
+      "parts": [
+        {
+          "n": 1,
+          "file": "stories/audio/isa/p1.mp3",
+          "duration": 600,
+          "size": 4826547
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/isa/p2.mp3",
+          "duration": 596,
+          "size": 4767579
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/isa/p3.mp3",
+          "duration": 588,
+          "size": 4702586
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/isa/p4.mp3",
+          "duration": 558,
+          "size": 4462469
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/isa/p5.mp3",
+          "duration": 563,
+          "size": 4506354
+        }
+      ]
+    },
+    {
+      "id": "adam",
+      "type": "audio",
+      "title": "آدم عليه السلام",
+      "narrator": "الشيخ نبيل العوضي",
+      "series": "سلسلة الأنبياء",
+      "duration": 2796,
+      "durationLabel": "46:36",
+      "size": 22390111,
+      "cover": "stories/cover-adam.jpg",
+      "coverSize": [
+        1280,
+        720
+      ],
+      "coverSquare": "stories/cover-adam-square.jpg",
+      "coverSquareSize": [
+        720,
+        720
+      ],
+      "parts": [
+        {
+          "n": 1,
+          "file": "stories/audio/adam/p1.mp3",
+          "duration": 561,
+          "size": 4507434
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/adam/p2.mp3",
+          "duration": 560,
+          "size": 4481275
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/adam/p3.mp3",
+          "duration": 570,
+          "size": 4559642
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/adam/p4.mp3",
+          "duration": 563,
+          "size": 4505726
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/adam/p5.mp3",
+          "duration": 542,
+          "size": 4336034
         }
       ]
     }
