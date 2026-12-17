@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "updated": "2026-12-17",
   "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/",
   "stories": [
@@ -94,6 +94,53 @@
           "file": "stories/audio/nooh/p5.mp3",
           "duration": 570,
           "size": 4558850
+        }
+      ]
+    },
+    {
+      "id": "hood",
+      "type": "audio",
+      "title": "هود وصالح",
+      "narrator": "الشيخ نبيل العوضي",
+      "series": "سلسلة الأنبياء",
+      "duration": 2829,
+      "durationLabel": "47:09",
+      "size": 22631742,
+      "cover": "stories/cover-hood.jpg",
+      "coverSize": [
+        1280,
+        720
+      ],
+      "parts": [
+        {
+          "n": 1,
+          "file": "stories/audio/hood/p1.mp3",
+          "duration": 614,
+          "size": 4914758
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/hood/p2.mp3",
+          "duration": 596,
+          "size": 4765964
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/hood/p3.mp3",
+          "duration": 615,
+          "size": 4922281
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/hood/p4.mp3",
+          "duration": 613,
+          "size": 4901175
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/hood/p5.mp3",
+          "duration": 391,
+          "size": 3127564
         }
       ]
     }
