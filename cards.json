@@ -1,8 +1,63 @@
 {
-  "version": 9,
-  "batch": "bag-2026-12-16",
-  "updated": "2026-12-16",
+  "version": 10,
+  "batch": "bag-2026-12-17",
+  "updated": "2026-12-17",
   "items": [
+    {
+      "id": "d8-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-17",
+      "badge": "غراس التربوية",
+      "quote": "﴿وَلَا يَجِدُونَ فِي صُدُورِهِمْ حَاجَةً مِمَّا أُوتُوا وَيُؤْثِرُونَ عَلَى أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ﴾ (الحشر ٩)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-01-a4.pdf"
+    },
+    {
+      "id": "d8-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-17",
+      "badge": "غراس التربوية",
+      "quote": "قال عبد الله بن عمرو للرجل: هذه التي بلغت بك، وهي التي لا نطيق",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-02-a4.pdf"
+    },
+    {
+      "id": "d8-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-17",
+      "badge": "غراس التربوية",
+      "quote": "ما هو إلا ما رأيت، غير أني لا أجد على أحد من المسلمين غشًّا ولا حسدًا على خير أعطاه الله إياه",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-03-a4.pdf"
+    },
+    {
+      "id": "d8-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-17",
+      "badge": "غراس التربوية",
+      "quote": "أحق الناس بالأمانة من ليس في نفسه مزاحمة على ما اؤتمن عليه",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-04-a4.pdf"
+    },
+    {
+      "id": "d8-05",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-17",
+      "badge": "غراس التربوية",
+      "quote": "ليست المسألة بكثرة العمل، وإنما بالإخلاص",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-05-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-17/bag-17-05-a4.pdf"
+    },
     {
       "id": "d7-01",
       "type": "بطاقة",
