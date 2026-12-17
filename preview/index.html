@@ -45,6 +45,7 @@
   .eyebrow .ln.r{background:linear-gradient(90deg,rgba(232,200,116,.55),rgba(232,200,116,0))}
   .eyebrow b{font-size:12.5px;font-weight:700;color:#e8c874;white-space:nowrap}
   .eyebrow i{width:5px;height:5px;background:#c9a227;transform:rotate(45deg);border-radius:1px;opacity:.85}
+  .pcard.solo{margin-bottom:14px;border-color:rgba(232,200,116,.34)}
   .pcard{position:relative;width:100%;display:flex;align-items:center;gap:12px;text-align:right;cursor:pointer;
     padding:13px 13px 13px 12px;border-radius:22px;margin-bottom:12px;border:1px solid rgba(232,200,116,.34);
     background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045) 46%,rgba(0,0,0,.16));
@@ -94,6 +95,15 @@
   </div>
 
   <div class="panel">
+    <button class="pcard solo" data-name="مسار النشء">
+      <span class="pic"><svg viewBox="0 0 24 24"><path d="M12 3.5l1.9 4.2 4.6.5-3.4 3.1.9 4.5-4-2.3-4 2.3.9-4.5-3.4-3.1 4.6-.5L12 3.5Z"/><path d="M8.5 19.5h7"/></svg></span>
+      <span class="pbody">
+        <b>مسار النشء</b>
+        <span class="ps">قصص · آداب · اختبارات وأوسمة · مهامي اليوم</span>
+      </span>
+      <span class="ppill">افتح</span>
+    </button>
+
     <div class="eyebrow"><span class="ln"></span><i></i><b>وردك اليوم</b><i></i><span class="ln r"></span></div>
 
     <button class="pcard" data-name="الورد والحفظ والمراجعة">
@@ -145,13 +155,14 @@
       var o=this.querySelector('.ripple'); if(o) o.remove(); this.appendChild(c);
       if(this.dataset.act==='night'){ screenEl.classList.toggle('night');
         SFX[screenEl.classList.contains('night')?'night':'day'](); return; }
-      if(this.dataset.name==='خطوات النور'){ SFX.tap(); location.href='youth.html'; return; }
       SFX[this.dataset.name==='البحث'?'search':'tap'](); say(this.dataset.name);
     });
   });
   document.querySelectorAll('.pcard').forEach(function(b){
     b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') SFX.hover(); });
-    b.addEventListener('click',function(){ SFX.tap(); say(this.dataset.name); });
+    b.addEventListener('click',function(){
+      if(this.dataset.name==='مسار النشء'){ SFX.tap(); location.href='youth.html'; return; }
+      SFX.tap(); say(this.dataset.name); });
   });
 })();
 </script>
