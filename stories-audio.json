@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "updated": "2026-12-17",
   "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/",
   "stories": [
@@ -208,6 +208,58 @@
           "file": "stories/audio/ibrahim/p5.mp3",
           "duration": 388,
           "size": 3105406
+        }
+      ]
+    },
+    {
+      "id": "lot",
+      "type": "audio",
+      "title": "لوط وشعيب",
+      "narrator": "الشيخ نبيل العوضي",
+      "series": "سلسلة الأنبياء",
+      "duration": 2883,
+      "durationLabel": "48:03",
+      "size": 23172056,
+      "cover": "stories/cover-lot.jpg",
+      "coverSize": [
+        1280,
+        720
+      ],
+      "coverSquare": "stories/cover-lot-square.jpg",
+      "coverSquareSize": [
+        720,
+        720
+      ],
+      "parts": [
+        {
+          "n": 1,
+          "file": "stories/audio/lot/p1.mp3",
+          "duration": 611,
+          "size": 4910598
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/lot/p2.mp3",
+          "duration": 608,
+          "size": 4883432
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/lot/p3.mp3",
+          "duration": 481,
+          "size": 3871761
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/lot/p4.mp3",
+          "duration": 482,
+          "size": 3877821
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/lot/p5.mp3",
+          "duration": 701,
+          "size": 5628444
         }
       ]
     }
