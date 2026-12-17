@@ -152,7 +152,7 @@ function show(name){
 }
 function youthBack(){
   if(cur === 'home'){ try{ if(history.length>1) history.back(); else location.href='index.html'; }catch(e){ location.href='index.html'; } return; }
-  if(cur === 'read' || cur === 'list'){ show('home'); return; }
+  setTop('مسار النشء','براعم الغراس — تطبيق النشء والفتيات');
   show('home');
 }
 function setTop(title, sub){
