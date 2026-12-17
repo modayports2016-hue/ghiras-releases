@@ -1,6 +1,6 @@
 {
- "version": 24,
- "updated": "2026-12-15T20:03:45+02:00",
+ "version": 25,
+ "updated": "2026-12-17",
  "topics": [
   {
    "key": "salah",
@@ -453,6 +453,14 @@
    "author": "الجامع في فقه الصيام — الشيخ د. عصام جاد · إعداد وتقديم: محمود السيد علي",
    "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/fiqh-siyam-01.png",
    "desc": "دروس فقه الصيام على متن أبي شجاع، مرتّبة مسألة مسألة: الحكم بدليله، والراجح مع نص كلام الشيخ."
+  },
+  {
+   "id": "qasas",
+   "kind": "stories",
+   "title": "قصص الأنبياء",
+   "author": "سلسلة الأنبياء — الشيخ نبيل العوضي",
+   "cover": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/qasas-anbiya-01.png",
+   "desc": "تسع قصص بصوت الشيخ نبيل العوضي: يوسف، نوح، هود وصالح، إبراهيم، لوط وشعيب، يوشع، عيسى، آدم، وموسى."
   }
  ]
 }
