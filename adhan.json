@@ -1,0 +1,91 @@
+{
+ "version": 3,
+ "updated": "2026-12-17",
+ "note": "قايمة الأذانات: تُقرأ من هنا، فالزيادة الجاية مش محتاجة بيلد جديد. الملفات mono 44.1kHz + loudnorm −16 LUFS + mp3 96k.",
+ "voices": [
+  {
+   "id": "abdelbasit",
+   "name": "أذان عبد الباسط عبد الصمد",
+   "dur": "٣:٠٨",
+   "bytes": 2268088,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-abdelbasit.mp3"
+  },
+  {
+   "id": "minshawi",
+   "name": "أذان محمد صديق المنشاوي",
+   "dur": "٤:١١",
+   "bytes": 3024539,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-minshawi.mp3"
+  },
+  {
+   "id": "naqshabandi",
+   "name": "أذان سيد النقشبندي",
+   "dur": "٢:٣٧",
+   "bytes": 1888165,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-naqshabandi.mp3"
+  },
+  {
+   "id": "rafaat",
+   "name": "أذان محمد رفعت",
+   "dur": "٣:٢٤",
+   "bytes": 2459040,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-rafaat.mp3"
+  },
+  {
+   "id": "shusha",
+   "name": "أذان أبو العنين شعيشع",
+   "dur": "٣:٥٤",
+   "bytes": 2809826,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-shusha.mp3"
+  },
+  {
+   "id": "husary",
+   "name": "أذان محمود خليل الحصري",
+   "dur": "٢:٠٧",
+   "bytes": 1531186,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-husary.mp3"
+  },
+  {
+   "id": "ismail",
+   "name": "أذان مصطفى إسماعيل",
+   "dur": "٣:٠٥",
+   "bytes": 2221424,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-ismail.mp3"
+  },
+  {
+   "id": "1",
+   "name": "أذان قديم — مؤذن غير معروف (١)",
+   "dur": "١:٢٦",
+   "bytes": 692602,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-1/adhan1.mp3"
+  },
+  {
+   "id": "2",
+   "name": "أذان قديم — مؤذن غير معروف (٢)",
+   "dur": "٢:٣٤",
+   "bytes": 1232605,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-1/adhan2.mp3"
+  },
+  {
+   "id": "mala",
+   "name": "أذان الحرم المكي — علي بن أحمد ملا",
+   "dur": "٤:٠٤",
+   "bytes": 2933396,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-mala.mp3"
+  },
+  {
+   "id": "madani",
+   "name": "أذان المسجد النبوي",
+   "dur": "٣:٥٦",
+   "bytes": 2833527,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-madani.mp3"
+  },
+  {
+   "id": "nafis",
+   "name": "أذان أحمد النفيس",
+   "dur": "٣:٣٤",
+   "bytes": 2569646,
+   "url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/v-adhan-2/adhan-nafis.mp3"
+  }
+ ]
+}
