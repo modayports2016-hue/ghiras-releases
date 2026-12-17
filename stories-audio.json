@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "updated": "2026-12-17",
   "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/",
   "stories": [
@@ -260,6 +260,58 @@
           "file": "stories/audio/lot/p5.mp3",
           "duration": 701,
           "size": 5628444
+        }
+      ]
+    },
+    {
+      "id": "yushaa",
+      "type": "audio",
+      "title": "يوشع وداود وسليمان وزكريا ويحيى",
+      "narrator": "الشيخ نبيل العوضي",
+      "series": "سلسلة الأنبياء",
+      "duration": 3012,
+      "durationLabel": "50:12",
+      "size": 24210321,
+      "cover": "stories/cover-yushaa.jpg",
+      "coverSize": [
+        1280,
+        720
+      ],
+      "coverSquare": "stories/cover-yushaa-square.jpg",
+      "coverSquareSize": [
+        720,
+        720
+      ],
+      "parts": [
+        {
+          "n": 1,
+          "file": "stories/audio/yushaa/p1.mp3",
+          "duration": 627,
+          "size": 5040803
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/yushaa/p2.mp3",
+          "duration": 604,
+          "size": 4852305
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/yushaa/p3.mp3",
+          "duration": 598,
+          "size": 4807583
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/yushaa/p4.mp3",
+          "duration": 584,
+          "size": 4694315
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/yushaa/p5.mp3",
+          "duration": 599,
+          "size": 4815315
         }
       ]
     }
