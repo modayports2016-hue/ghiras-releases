@@ -1,5 +1,5 @@
 {
-  "version": 8,
+  "version": 9,
   "updated": "2026-12-17",
   "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/",
   "stories": [
@@ -416,6 +416,58 @@
           "file": "stories/audio/adam/p5.mp3",
           "duration": 542,
           "size": 4336034
+        }
+      ]
+    },
+    {
+      "id": "musa",
+      "type": "audio",
+      "title": "موسى عليه السلام",
+      "narrator": "الشيخ نبيل العوضي",
+      "series": "سلسلة الأنبياء",
+      "duration": 2449,
+      "durationLabel": "40:49",
+      "size": 19582859,
+      "cover": "stories/cover-musa.jpg",
+      "coverSize": [
+        1280,
+        720
+      ],
+      "coverSquare": "stories/cover-musa-square.jpg",
+      "coverSquareSize": [
+        720,
+        720
+      ],
+      "parts": [
+        {
+          "n": 1,
+          "file": "stories/audio/musa/p1.mp3",
+          "duration": 491,
+          "size": 3924680
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/musa/p2.mp3",
+          "duration": 490,
+          "size": 3918411
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/musa/p3.mp3",
+          "duration": 490,
+          "size": 3918411
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/musa/p4.mp3",
+          "duration": 490,
+          "size": 3918411
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/musa/p5.mp3",
+          "duration": 488,
+          "size": 3902946
         }
       ]
     }
