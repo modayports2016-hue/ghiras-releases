@@ -69,9 +69,18 @@
   .orn span.r{background:linear-gradient(90deg,rgba(232,200,116,.6),rgba(232,200,116,0))}
   .orn i{width:4px;height:4px;background:#c9a227;transform:rotate(45deg);border-radius:1px}
   @media (prefers-reduced-motion: reduce){.hit,.pcard{transition:none}.ripple{animation:none}}
+  /* شاشة افتتاحية: الصورة النظيفة بس */
+  #splash{position:fixed;inset:0;z-index:999;display:flex;align-items:flex-start;justify-content:center;
+    background:linear-gradient(180deg,#26331f 0%,#1e2b19 38%,#16200f 70%,#111a0c 100%);transition:opacity .45s ease}
+  #splash.out{opacity:0;pointer-events:none}
+  #splash .sw{position:relative;width:100%;max-width:480px;line-height:0}
+  #splash .sw::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:86px;pointer-events:none;
+    background:linear-gradient(to bottom,rgba(30,43,25,0) 0%,rgba(30,43,25,.5) 52%,#1e2b19 100%)}
+  #splash img{width:100%;height:auto;display:block}
 </style>
 </head>
 <body>
+<div id="splash"><div class="sw"><img src="home.jpg" alt=""></div></div>
 <div id="screen">
   <div id="stage">
     <img src="home.jpg" alt="الشاشة الرئيسية لتطبيق غراس">
@@ -143,6 +152,11 @@
     b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') SFX.hover(); });
     b.addEventListener('click',function(){ SFX.tap(); say(this.dataset.name); });
   });
+})();
+</script>
+<script>
+(function(){ var sp=document.getElementById('splash');
+  setTimeout(function(){ sp.classList.add('out'); setTimeout(function(){ sp.style.display='none'; }, 500); }, 1500);
 })();
 </script>
 </body>
