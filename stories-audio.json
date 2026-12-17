@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-17",
   "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/",
   "stories": [
@@ -10,16 +10,91 @@
       "narrator": "الشيخ نبيل العوضي",
       "series": "سلسلة الأنبياء",
       "duration": 2844,
-      "durationLabel": "٤٧:٢٤",
+      "durationLabel": "47:24",
       "size": 22756647,
       "cover": "stories/cover-yousuf.jpg",
-      "coverSize": [1280, 720],
+      "coverSize": [
+        1280,
+        720
+      ],
       "parts": [
-        { "n": 1, "file": "stories/audio/yousuf/p1.mp3", "duration": 568, "size": 4545896 },
-        { "n": 2, "file": "stories/audio/yousuf/p2.mp3", "duration": 688, "size": 5506784 },
-        { "n": 3, "file": "stories/audio/yousuf/p3.mp3", "duration": 621, "size": 4965527 },
-        { "n": 4, "file": "stories/audio/yousuf/p4.mp3", "duration": 646, "size": 5170745 },
-        { "n": 5, "file": "stories/audio/yousuf/p5.mp3", "duration": 321, "size": 2567695 }
+        {
+          "n": 1,
+          "file": "stories/audio/yousuf/p1.mp3",
+          "duration": 568,
+          "size": 4545896
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/yousuf/p2.mp3",
+          "duration": 688,
+          "size": 5506784
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/yousuf/p3.mp3",
+          "duration": 621,
+          "size": 4965527
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/yousuf/p4.mp3",
+          "duration": 646,
+          "size": 5170745
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/yousuf/p5.mp3",
+          "duration": 321,
+          "size": 2567695
+        }
+      ]
+    },
+    {
+      "id": "nooh",
+      "type": "audio",
+      "title": "نوح عليه السلام",
+      "narrator": "الشيخ نبيل العوضي",
+      "series": "سلسلة الأنبياء",
+      "duration": 2773,
+      "durationLabel": "46:13",
+      "size": 22191556,
+      "cover": "stories/cover-nooh.jpg",
+      "coverSize": [
+        1280,
+        720
+      ],
+      "parts": [
+        {
+          "n": 1,
+          "file": "stories/audio/nooh/p1.mp3",
+          "duration": 567,
+          "size": 4540251
+        },
+        {
+          "n": 2,
+          "file": "stories/audio/nooh/p2.mp3",
+          "duration": 495,
+          "size": 3960960
+        },
+        {
+          "n": 3,
+          "file": "stories/audio/nooh/p3.mp3",
+          "duration": 608,
+          "size": 4866260
+        },
+        {
+          "n": 4,
+          "file": "stories/audio/nooh/p4.mp3",
+          "duration": 533,
+          "size": 4265235
+        },
+        {
+          "n": 5,
+          "file": "stories/audio/nooh/p5.mp3",
+          "duration": 570,
+          "size": 4558850
+        }
       ]
     }
   ]
