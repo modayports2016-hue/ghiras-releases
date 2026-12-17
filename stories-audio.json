@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12-17",
   "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/",
   "stories": [
@@ -48,6 +48,11 @@
           "duration": 321,
           "size": 2567695
         }
+      ],
+      "coverSquare": "stories/cover-yousuf-square.jpg",
+      "coverSquareSize": [
+        720,
+        720
       ]
     },
     {
@@ -95,6 +100,11 @@
           "duration": 570,
           "size": 4558850
         }
+      ],
+      "coverSquare": "stories/cover-nooh-square.jpg",
+      "coverSquareSize": [
+        720,
+        720
       ]
     },
     {
@@ -142,6 +152,11 @@
           "duration": 391,
           "size": 3127564
         }
+      ],
+      "coverSquare": "stories/cover-hood-square.jpg",
+      "coverSquareSize": [
+        720,
+        720
       ]
     }
   ]
