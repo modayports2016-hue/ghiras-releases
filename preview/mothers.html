@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الأمهات والمربيات — غراس</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#e8c874;--gold2:#c9a227;--cream:#f6efd8}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;min-height:100%}
+  body{font-family:'Cairo',system-ui,sans-serif;background:#0d150b;color:#f6efd8;display:flex;justify-content:center}
+  #app{position:relative;width:100%;max-width:480px;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden;
+    background:linear-gradient(180deg,#26331f 0%,#1e2b19 40%,#16200f 72%,#111a0c 100%)}
+  /* ===== رأس الصفحة ===== */
+  .top{position:relative;flex:0 0 auto;overflow:hidden;height:168px;
+    background:radial-gradient(120% 120% at 78% -20%,rgba(232,200,116,.20) 0%,rgba(232,200,116,0) 55%),
+      linear-gradient(180deg,#2b3a23 0%,#22301c 55%,#1e2b19 100%)}
+  .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;
+    background:linear-gradient(180deg,rgba(30,43,25,0),#1e2b19)}
+  .topbar{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;padding:12px 14px}
+  .back{display:inline-flex;align-items:center;gap:6px;background:rgba(12,20,10,.55);border:1px solid rgba(232,200,116,.4);
+    color:#f4e6bb;font-family:'Cairo',sans-serif;font-size:12px;font-weight:700;border-radius:999px;padding:7px 12px;backdrop-filter:blur(6px)}
+  .back svg{width:15px;height:15px;stroke:#f4e6bb;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .topttl{position:absolute;z-index:2;right:16px;left:16px;bottom:14px}
+  .topttl h1{margin:0;font-size:20px;font-weight:800;color:#fff7e2;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+  .topttl p{margin:4px 0 0;font-size:11.5px;color:#dfe6d2;opacity:.95}
+  /* ===== محتوى ===== */
+  .wrap{flex:1 0 auto;padding:12px 15px 26px}
+  .eyebrow{display:flex;align-items:center;gap:8px;justify-content:center;margin:2px 0 12px}
+  .eyebrow .ln{height:1px;flex:1;background:linear-gradient(90deg,rgba(232,200,116,0),rgba(232,200,116,.55))}
+  .eyebrow .ln.r{background:linear-gradient(90deg,rgba(232,200,116,.55),rgba(232,200,116,0))}
+  .eyebrow b{font-size:12.5px;font-weight:700;color:var(--gold);white-space:nowrap}
+  .eyebrow i{width:5px;height:5px;background:var(--gold2);transform:rotate(45deg);border-radius:1px;opacity:.85}
+  .card{position:relative;width:100%;display:flex;align-items:center;gap:12px;text-align:right;cursor:pointer;border:0;
+    padding:14px 13px;border-radius:22px;margin-bottom:12px;border:1px solid rgba(232,200,116,.34);
+    background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045) 46%,rgba(0,0,0,.16));
+    box-shadow:0 10px 22px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .18s;font-family:'Cairo',sans-serif}
+  .card:active{transform:scale(.985)}
+  .ic{width:48px;height:48px;border-radius:15px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,rgba(232,200,116,.30),rgba(201,162,39,.14));border:1px solid rgba(232,200,116,.45);color:#3a2f12}
+  .ic svg{width:24px;height:24px;stroke:#3a2f12;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .body{flex:1;min-width:0}
+  .body b{display:block;font-size:14.5px;font-weight:700;color:#f7ecc9}
+  .body span{display:block;font-size:11px;color:#cfd8c2;margin-top:2px}
+  .chev{flex:0 0 auto;color:#e8c874;opacity:.8}
+  .chev svg{width:16px;height:16px;stroke:#e8c874;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  /* قوائم */
+  .row{display:flex;align-items:center;gap:12px;width:100%;text-align:right;cursor:pointer;font-family:'Cairo',sans-serif;
+    padding:13px;border-radius:18px;margin-bottom:10px;border:1px solid rgba(232,200,116,.22);color:#f2ead2;
+    background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03) 60%,rgba(0,0,0,.14));transition:transform .15s}
+  .row:active{transform:scale(.99)}
+  .row .t{flex:1;min-width:0}
+  .row .t b{display:block;font-size:13.5px;font-weight:700;color:#f7ecc9}
+  .row .t span{display:block;font-size:11px;color:#bcc9ad;margin-top:3px;line-height:1.5}
+  .num{width:30px;height:30px;border-radius:10px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:rgba(232,200,116,.18);border:1px solid rgba(232,200,116,.4);color:#f4e6bb;font-size:12px;font-weight:700}
+  /* قارئ */
+  .reader h2{margin:2px 0 6px;font-size:17px;font-weight:800;color:#fdf6e2;line-height:1.5}
+  .reader .meta{font-size:10.5px;color:#a9b69c;margin-bottom:10px}
+  .verse{margin:0 0 14px;padding:12px 13px;border-radius:16px;border:1px solid rgba(232,200,116,.4);
+    background:linear-gradient(180deg,rgba(232,200,116,.14),rgba(232,200,116,.05));color:#f7ecc9;font-size:13px;line-height:1.9}
+  .reader p{font-size:13.5px;line-height:2;color:#e6ebdc;margin:0 0 12px}
+  /* اختبار */
+  .q{font-size:15px;font-weight:700;color:#fdf6e2;line-height:1.7;margin:4px 0 14px}
+  .opt{display:block;width:100%;text-align:right;font-family:'Cairo',sans-serif;font-size:13.5px;color:#f2ead2;cursor:pointer;
+    padding:13px 14px;border-radius:16px;margin-bottom:10px;border:1px solid rgba(232,200,116,.28);
+    background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));transition:transform .15s}
+  .opt:active{transform:scale(.99)}
+  .opt.ok{border-color:rgba(122,200,120,.8);background:linear-gradient(180deg,rgba(122,200,120,.28),rgba(122,200,120,.1))}
+  .opt.no{border-color:rgba(230,120,110,.75);background:linear-gradient(180deg,rgba(230,120,110,.24),rgba(230,120,110,.08))}
+  .prog{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .prog .bar{flex:1;height:6px;border-radius:99px;background:rgba(0,0,0,.35);overflow:hidden;border:1px solid rgba(255,255,255,.07)}
+  .prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#8f6f1c,#e8c874);width:0%;transition:width .3s}
+  .prog span{font-size:11px;color:#cfd8c2;font-variant-numeric:tabular-nums}
+  .pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:'Cairo',sans-serif;font-size:13px;font-weight:700;
+    color:#2a2410;padding:11px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.55);cursor:pointer;
+    background:linear-gradient(180deg,#f4e6bb,#dcc07a);box-shadow:0 6px 16px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.7)}
+  .center{display:flex;justify-content:center;margin-top:6px}
+  /* مهام */
+  .task{display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:16px;margin-bottom:9px;cursor:pointer;
+    border:1px solid rgba(232,200,116,.22);background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.025))}
+  .task .box{width:22px;height:22px;border-radius:7px;border:2px solid rgba(232,200,116,.55);flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+  .task.done .box{background:linear-gradient(180deg,#f4e6bb,#dcc07a);border-color:#f4e6bb}
+  .task.done .box svg{stroke:#2a2410}
+  .task .box svg{width:13px;height:13px;stroke:transparent;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .task span{font-size:13px;color:#eef2e6;line-height:1.5}
+  .task.done span{color:#9fb28f;text-decoration:line-through}
+  .badge{display:flex;flex-direction:column;align-items:center;gap:8px;padding:22px 16px;border-radius:22px;margin:6px 0 14px;
+    border:1px solid rgba(232,200,116,.45);background:radial-gradient(120% 90% at 50% 0%,rgba(232,200,116,.22),rgba(232,200,116,.03) 60%)}
+  .badge .ring{width:76px;height:76px;border-radius:999px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,#f4e6bb,#c9a227);box-shadow:0 8px 22px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.7)}
+  .badge .ring svg{width:38px;height:38px;stroke:#2a2410;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .badge b{font-size:16px;color:#fdf6e2}
+  .badge span{font-size:11.5px;color:#cfd8c2;text-align:center;line-height:1.6}
+  .hidden{display:none !important}
+  .fade{animation:fade .28s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="top" id="top">
+    <div class="topbar">
+      <button class="back" onclick="mBack()"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg> رجوع</button>
+    </div>
+    <div class="topttl" id="topttl">
+      <h1>الأمهات والمربيات</h1>
+      <p>واحة المربيات — مقالات وأدوات تربوية</p>
+    </div>
+  </div>
+
+  <div class="wrap" id="s-home">
+    <div class="eyebrow"><span class="ln"></span><i></i><b>اختاري الباب</b><i></i><span class="ln r"></span></div>
+    <button class="card" onclick="go(0)">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5.5 9.5V20h13V9.5"/></svg></span>
+      <span class="body"><b>الأسرة والتربية</b><span>2 مقالات</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go(1)">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg></span>
+      <span class="body"><b>العقيدة</b><span>1 مقالات</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go(2)">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.3A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.7C19 15.6 12 20 12 20Z"/></svg></span>
+      <span class="body"><b>واحة الأمهات</b><span>3 مقالات</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go(3)">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5V5.5"/><path d="M9 8h7M9 11.5h5"/></svg></span>
+      <span class="body"><b>الأم مربعات</b><span>3 مقالات</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+  </div>
+
+  <div class="wrap hidden" id="s-list"><div id="list-body"></div></div>
+  <div class="wrap hidden" id="s-read"><div class="reader" id="read-body"></div></div>
+</div>
+
+<script>
+var DATA = [{"label": "الأسرة والتربية", "items": [{"id": "m1", "track": "mothers", "category": "family", "categoryLabel": "الأسرة والتربية", "title": "كيف نغرس حب الصلاة في قلوب أبنائنا دون أوامر متكررة؟", "summary": "أساليب تربوية دافئة تحوّل الصلاة من عبء ثقيل إلى لحظة سكينة ينتظرها الطفل.", "readTime": "٥ دقائق", "verse": "﴿ وَأْمُرْ أَهْلَكَ بِالصَّلَاةِ وَاصْطَبِرْ عَلَيْهَا ﴾", "paragraphs": ["يبدأ غرس الصلاة قبل سن السابعة بسنوات، وذلك من خلال \"القدوة الصامتة\"؛ حين يرى الطفل أمه تترك ما في يدها فور سماع الأذان بابتسامة وسكينة.", "اربطي الصلاة بالله المحب المنعم؛ حدثيه قبل النوم عن نعم الله علينا وكيف أن الصلاة هي لقاؤنا الجميل لنشكر الله ونطلب منه ما نحب.", "اصنعي ركناً صغيراً مبهجاً للصلاة في المنزل، وشاركي طفلكِ في اختيار سجادة صلاة خاصة به، وابتعدي تماماً عن ربط الصلاة بالعقاب أو الصراخ."]}, {"id": "m2", "track": "mothers", "category": "family", "categoryLabel": "الأسرة والتربية", "title": "المودة والرحمة: مفاتيح تجديد السكينة في البيت المسلم", "summary": "وقفات إيمانية وعملية لإدارة ضغوط الحياة اليومية وبناء بيت يملؤه الأنس.", "readTime": "٤ دقائق", "verse": "﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾", "paragraphs": ["البيت المسلم يُبنى على ركيزتين عظيمتين: المودة في أوقات الرخاء، والرحمة والتغافل في أوقات التعب والضغط.", "التغافل عن صغائر الهفوات خلق النبلاء، وهو الذي يحفظ للبيت دفء المشاعر ويمنع تراكم الخلافات.", "اجعلي ذكر الله والقرآن مسموعاً في أرجاء البيت، فإن الملائكة تحفّ البيت الذي يُذكر فيه اسم الله وتنزل عليه السكينة."]}]}, {"label": "العقيدة", "items": [{"id": "m3", "track": "mothers", "category": "aqeedah", "categoryLabel": "العقيدة", "title": "كيف تحوّلين أعمال المنزل اليومية إلى عبادات مثقلة للميزان؟", "summary": "فقه النية الصالحة للمرأة المسلمة في رعاية بيتها وأسرتها.", "readTime": "٣ دقائق", "verse": "«إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى»", "paragraphs": ["من رحمة الله بالمرأة المسلمة أن جعل رعايتها لبيتها وأبنائها جهاداً في سبيل الله إذا احتسبت الأجر عند إعداد الطعام وترتيب المنزل.", "جدّدي نيتكِ كل صباح: اللهم إني أحتسب تعبي هذا في بناء أسرة صالحة تعبدك وتنفع أمتك، ورطّبي لسانكِ بالتسبيح والاستغفار أثناء العمل."]}]}, {"label": "واحة الأمهات", "items": [{"id": "n-m1", "track": "mothers", "category": "oasis", "categoryLabel": "واحة الأمهات", "title": "التربية بالقدوة قبل الكلام", "summary": "أولادنا بيتعلموا بعينهم قبل أذنهم؛ فاللي بتعملينه كل يوم هو المنهج.", "readTime": "٣ دقائق", "verse": "«أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ»", "paragraphs": ["قال النبي ﷺ: «أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ» — متفق عليه. والقاعدة دي في التربية أقوى من أي كلام: عمل صغير ثابت أفضل من خطبة كبيرة مرة واحدة.", "لو عايزة ولادك يصلّوا، خليهم يشوفوك تصلي. لو عايزاهم يذكروا الله، خليهم يسمعوك تذكري. الطفل بيلقط النية قبل الحركة، وبيحس بالراحة اللي في البيت وقت الذكر.", "اختاري عملًا واحدًا صغيرًا وهتعمليه كل يوم: أذكار الصباح بصوت مسموع، أو صفحة قرآن بعد الفجر. ما تحتاجيش خطة كبيرة؛ تحتاجي استمرار."], "source": "«أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ» — متفق عليه"}, {"id": "n-m2", "track": "mothers", "category": "oasis", "categoryLabel": "واحة الأمهات", "title": "بيت فيه ذكر: أثر الكلام الطيب على الأولاد", "summary": "الكلمة في البيت بتكبر مع الطفل؛ فخليها طيبة، وخلي الذكر صوت البيت.", "readTime": "٣ دقائق", "verse": "﴿فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ﴾ — سورة البقرة: ١٥٢", "paragraphs": ["قال النبي ﷺ: «الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ» — متفق عليه. وفي البيت الكلمة أثقل: «الله يكرمك»، «أنا فخورة بيك»، «ربنا يحفظك» — دي بتتحول في قلب الطفل لصورة عن نفسه.", "والقرآن بيقول: ﴿فَٱذْكُرُونِىٓ أَذْكُرْكُمْ﴾ — الذكر سبب لذكر الله لكِ. بيت فيه تسبيح وقرآن، بيبقى فيه سكينة حتى في أيام الزحمة.", "جرّبي عادة صغيرة: بعد المغرب، كلكم مع بعض، تسبيحة واحدة بصوت واحد. مش درس، ولا وقفة طويلة. تسبيحة، وابتسامة، وخلاص."], "source": "«الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ» متفق عليه · ﴿فَٱذْكُرُونِىٓ أَذْكُرْكُمْ﴾ البقرة ١٥٢"}, {"id": "n-m3", "track": "mothers", "category": "oasis", "categoryLabel": "واحة الأمهات", "title": "سكينة البيت تبدأ من الأم", "summary": "الهدوء مش صدفة؛ هو نتيجة قلب مطمئن بذكر الله، وولادك بيشربوا الطمأنينة دي منك.", "readTime": "٣ دقائق", "verse": "﴿أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ﴾ — سورة الرعد: ٢٨", "paragraphs": ["القرآن بيقول: ﴿أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ﴾ — الرعد ٢٨. الطمأنينة مش غياب المشاكل، لكنها قلب عارف إن الأمر كله بيد الله.", "الأم هي مصدر الجو في البيت: لو دخلت متوترة، البيت كله يتوتر؛ ولو دخلت هادية، الأولاد يهدوا من غير كلمة. ولذلك أول ما تحتاجيه مش «أولاد مؤدبين»، لكن قلب هادي.", "خدي عادة: دقيقة واحدة قبل ما تدخلي البيت، استغفار وذكر قصير. الدقيقة دي بتغيّر نبرة الصوت، ونبرة الصوت بتغيّر البيت كله."], "source": "﴿أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ﴾ — الرعد ٢٨"}]}, {"label": "الأم مربعات", "items": [{"id": "n-mm1", "track": "mothers", "category": "murabbiyat", "categoryLabel": "الأم مربعات", "title": "خمس دقائق استماع: أقوى وسيلة تربوية", "summary": "الاستماع بلا مقاطعة أقرب للقلب من ألف نصيحة؛ والطفل اللي بيلاقي ودن تسمعه ما بيدوّرش بره.", "readTime": "٣ دقائق", "verse": "«مَنْ لَا يَرْحَمُ لَا يُرْحَمُ»", "paragraphs": ["قال النبي ﷺ: «مَنْ لَا يَرْحَمُ لَا يُرْحَمُ» — متفق عليه. والرحمة أول مظاهرها: تسمعي قبل ما تحكمي.", "خمس دقائق في اليوم، بدون موبايل، بدون تصحيح ولا «ليه عملت كده؟» — بس استماع. الطفل اللي بيلاقي ودن تسمعه في البيت، ما بيدوّرش ودن بره البيت.", "ابتدئي بسؤال مفتوح: «إيه أحلى حاجة حصلت النهاردة؟» واسمعي للآخر. لو الكلام جه على غلط، أجّلي التوجيه لبكرة؛ الاستماع نفسه تربية."], "source": "«مَنْ لَا يَرْحَمُ لَا يُرْحَمُ» — متفق عليه"}, {"id": "n-mm2", "track": "mothers", "category": "murabbiyat", "categoryLabel": "الأم مربعات", "title": "مهمة واحدة ثابتة أفضل من خطط كبيرة", "summary": "التربية مش مشروع ضخم؛ هي عادة واحدة صغيرة بتتكرر كل يوم.", "readTime": "٣ دقائق", "verse": "«أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ»", "paragraphs": ["قال النبي ﷺ: «أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ» — متفق عليه. والتربية أولى ما تدخل فيه القاعدة دي.", "الخطط الكبيرة بتتعمل بحماس وتتوقف بعد أسبوع. لكن مهمة واحدة ثابتة — مسؤولية صغيرة للطفل، أو قصة قبل النوم، أو مراجعة سورة — بتكبر مع الطفل وتصير عادة.", "اختاري مهمة واحدة لطفلك، واكتبيها في «منظّم المهام التربوية» في التطبيق، وعلّمي عليها كل يوم خلصت. التراكم هو اللي بيبني."], "source": "«أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا وَإِنْ قَلَّ» — متفق عليه"}, {"id": "n-mm3", "track": "mothers", "category": "murabbiyat", "categoryLabel": "الأم مربعات", "title": "شكر محدد يبني السلوك", "summary": "«شكرًا» العامة ما بتغيّرش سلوك؛ لكن «شكرًا لأنك ساعدت أختك» بتثبّت الفعل.", "readTime": "٢ دقائق", "verse": "«الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ»", "paragraphs": ["قال النبي ﷺ: «الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ» — متفق عليه. وفي التربية، الكلمة الطيبة لما تكون محددة، بتبقى أقوى.", "«شكرًا» لوحدها ما بتقولش للطفل هو عمل إيه صح. لكن «شكرًا لأنك رتّبت شنطتك لوحدك» بتوصّله الفعل بالمدح، فيكرره. وده أصل التربية بالتعزيز.", "النهاردة لاحظي فعلًا واحدًا جيدًا واذكريه باسمه. مش مدح عام «إنت شاطر»، لكن وصف دقيق للي عمله. وشوفي الفرق بعد أسبوع."], "source": "«الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ» — متفق عليه"}]}];
+var $ = function(id){ return document.getElementById(id); };
+var cur='home';
+function show(n){ ['home','list','read'].forEach(function(k){ $('s-'+k).classList.add('hidden'); }); $('s-'+n).classList.remove('hidden'); $('s-'+n).classList.add('fade'); cur=n; }
+function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];}); }
+function setTop(t,s){ $('topttl').innerHTML='<h1>'+t+'</h1>'+(s?'<p>'+s+'</p>':''); }
+function mBack(){
+  if(cur==='home'){ try{ if(history.length>1) history.back(); else location.href='index.html'; }catch(e){ location.href='index.html'; } return; }
+  setTop('الأمهات والمربيات','واحة المربيات — مقالات وأدوات تربوية'); show('home');
+}
+function go(ci){
+  var c=DATA[ci]; setTop(c.label, ar(c.items.length)+' مقالات');
+  var h='';
+  c.items.forEach(function(a,i){
+    h+='<button class="row" onclick="openArticle('+ci+','+i+')"><span class="num">'+ar(i+1)+'</span><span class="t"><b>'+a.title+'</b><span>'+a.summary+'</span></span></button>';
+  });
+  $('list-body').innerHTML=h; show('list');
+}
+function openArticle(ci,i){
+  var a=DATA[ci].items[i];
+  var h='<h2>'+a.title+'</h2><div class="meta">'+a.categoryLabel+' · '+a.readTime+'</div>';
+  if(a.verse) h+='<div class="verse">'+a.verse+'</div>';
+  (a.paragraphs||[]).forEach(function(p){ h+='<p>'+p+'</p>'; });
+  $('read-body').innerHTML=h; setTop('مقال', a.title); show('read');
+}
+</script>
+</body>
+</html>
