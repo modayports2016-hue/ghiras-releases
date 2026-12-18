@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "updated": "2026-12-18",
  "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/",
  "stories": [
@@ -173,7 +173,8 @@
    ],
    "date": "2026-12-18",
    "cover": "gawla-akhira-cover.png",
-   "video": "gawla-akhira.mp4"
+   "video": "gawla-akhira.mp4",
+   "age": ""
   }
  ],
  "workbooks": [
