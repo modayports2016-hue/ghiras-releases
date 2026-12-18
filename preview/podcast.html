@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مسار النشء — غراس</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#e8c874;--gold2:#c9a227;--cream:#f6efd8}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;min-height:100%}
+  body{font-family:'Cairo',system-ui,sans-serif;background:#0d150b;color:#f6efd8;display:flex;justify-content:center}
+  #app{position:relative;width:100%;max-width:480px;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden;
+    background:linear-gradient(180deg,#26331f 0%,#1e2b19 40%,#16200f 72%,#111a0c 100%)}
+  /* ===== رأس الصفحة ===== */
+  .top{position:relative;flex:0 0 auto;overflow:hidden;height:168px;
+    background:radial-gradient(120% 120% at 78% -20%,rgba(232,200,116,.20) 0%,rgba(232,200,116,0) 55%),
+      linear-gradient(180deg,#2b3a23 0%,#22301c 55%,#1e2b19 100%)}
+  .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;
+    background:linear-gradient(180deg,rgba(30,43,25,0),#1e2b19)}
+  .topbar{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;padding:12px 14px}
+  .back{display:inline-flex;align-items:center;gap:6px;background:rgba(12,20,10,.55);border:1px solid rgba(232,200,116,.4);
+    color:#f4e6bb;font-family:'Cairo',sans-serif;font-size:12px;font-weight:700;border-radius:999px;padding:7px 12px;backdrop-filter:blur(6px)}
+  .back svg{width:15px;height:15px;stroke:#f4e6bb;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .topttl{position:absolute;z-index:2;right:16px;left:16px;bottom:14px}
+  .topttl h1{margin:0;font-size:20px;font-weight:800;color:#fff7e2;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+  .topttl p{margin:4px 0 0;font-size:11.5px;color:#dfe6d2;opacity:.95}
+  /* ===== محتوى ===== */
+  .wrap{flex:1 0 auto;padding:12px 15px 26px}
+  .eyebrow{display:flex;align-items:center;gap:8px;justify-content:center;margin:2px 0 12px}
+  .eyebrow .ln{height:1px;flex:1;background:linear-gradient(90deg,rgba(232,200,116,0),rgba(232,200,116,.55))}
+  .eyebrow .ln.r{background:linear-gradient(90deg,rgba(232,200,116,.55),rgba(232,200,116,0))}
+  .eyebrow b{font-size:12.5px;font-weight:700;color:var(--gold);white-space:nowrap}
+  .eyebrow i{width:5px;height:5px;background:var(--gold2);transform:rotate(45deg);border-radius:1px;opacity:.85}
+  .card{position:relative;width:100%;display:flex;align-items:center;gap:12px;text-align:right;cursor:pointer;border:0;
+    padding:14px 13px;border-radius:22px;margin-bottom:12px;border:1px solid rgba(232,200,116,.34);
+    background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045) 46%,rgba(0,0,0,.16));
+    box-shadow:0 10px 22px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .18s;font-family:'Cairo',sans-serif}
+  .card:active{transform:scale(.985)}
+  .ic{width:48px;height:48px;border-radius:15px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,rgba(232,200,116,.30),rgba(201,162,39,.14));border:1px solid rgba(232,200,116,.45);color:#3a2f12}
+  .ic svg{width:24px;height:24px;stroke:#3a2f12;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .body{flex:1;min-width:0}
+  .body b{display:block;font-size:14.5px;font-weight:700;color:#f7ecc9}
+  .body span{display:block;font-size:11px;color:#cfd8c2;margin-top:2px}
+  .chev{flex:0 0 auto;color:#e8c874;opacity:.8}
+  .chev svg{width:16px;height:16px;stroke:#e8c874;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  /* قوائم */
+  .row{display:flex;align-items:center;gap:12px;width:100%;text-align:right;cursor:pointer;font-family:'Cairo',sans-serif;
+    padding:13px;border-radius:18px;margin-bottom:10px;border:1px solid rgba(232,200,116,.22);color:#f2ead2;
+    background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03) 60%,rgba(0,0,0,.14));transition:transform .15s}
+  .row:active{transform:scale(.99)}
+  .row .t{flex:1;min-width:0}
+  .row .t b{display:block;font-size:13.5px;font-weight:700;color:#f7ecc9}
+  .row .t span{display:block;font-size:11px;color:#bcc9ad;margin-top:3px;line-height:1.5}
+  .num{width:30px;height:30px;border-radius:10px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:rgba(232,200,116,.18);border:1px solid rgba(232,200,116,.4);color:#f4e6bb;font-size:12px;font-weight:700}
+  /* قارئ */
+  .reader h2{margin:2px 0 6px;font-size:17px;font-weight:800;color:#fdf6e2;line-height:1.5}
+  .reader .meta{font-size:10.5px;color:#a9b69c;margin-bottom:10px}
+  .verse{margin:0 0 14px;padding:12px 13px;border-radius:16px;border:1px solid rgba(232,200,116,.4);
+    background:linear-gradient(180deg,rgba(232,200,116,.14),rgba(232,200,116,.05));color:#f7ecc9;font-size:13px;line-height:1.9}
+  .reader p{font-size:13.5px;line-height:2;color:#e6ebdc;margin:0 0 12px}
+  /* اختبار */
+  .q{font-size:15px;font-weight:700;color:#fdf6e2;line-height:1.7;margin:4px 0 14px}
+  .opt{display:block;width:100%;text-align:right;font-family:'Cairo',sans-serif;font-size:13.5px;color:#f2ead2;cursor:pointer;
+    padding:13px 14px;border-radius:16px;margin-bottom:10px;border:1px solid rgba(232,200,116,.28);
+    background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));transition:transform .15s}
+  .opt:active{transform:scale(.99)}
+  .opt.ok{border-color:rgba(122,200,120,.8);background:linear-gradient(180deg,rgba(122,200,120,.28),rgba(122,200,120,.1))}
+  .opt.no{border-color:rgba(230,120,110,.75);background:linear-gradient(180deg,rgba(230,120,110,.24),rgba(230,120,110,.08))}
+  .prog{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .prog .bar{flex:1;height:6px;border-radius:99px;background:rgba(0,0,0,.35);overflow:hidden;border:1px solid rgba(255,255,255,.07)}
+  .prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#8f6f1c,#e8c874);width:0%;transition:width .3s}
+  .prog span{font-size:11px;color:#cfd8c2;font-variant-numeric:tabular-nums}
+  .pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:'Cairo',sans-serif;font-size:13px;font-weight:700;
+    color:#2a2410;padding:11px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.55);cursor:pointer;
+    background:linear-gradient(180deg,#f4e6bb,#dcc07a);box-shadow:0 6px 16px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.7)}
+  .center{display:flex;justify-content:center;margin-top:6px}
+  /* مهام */
+  .task{display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:16px;margin-bottom:9px;cursor:pointer;
+    border:1px solid rgba(232,200,116,.22);background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.025))}
+  .task .box{width:22px;height:22px;border-radius:7px;border:2px solid rgba(232,200,116,.55);flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+  .task.done .box{background:linear-gradient(180deg,#f4e6bb,#dcc07a);border-color:#f4e6bb}
+  .task.done .box svg{stroke:#2a2410}
+  .task .box svg{width:13px;height:13px;stroke:transparent;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .task span{font-size:13px;color:#eef2e6;line-height:1.5}
+  .task.done span{color:#9fb28f;text-decoration:line-through}
+  .badge{display:flex;flex-direction:column;align-items:center;gap:8px;padding:22px 16px;border-radius:22px;margin:6px 0 14px;
+    border:1px solid rgba(232,200,116,.45);background:radial-gradient(120% 90% at 50% 0%,rgba(232,200,116,.22),rgba(232,200,116,.03) 60%)}
+  .badge .ring{width:76px;height:76px;border-radius:999px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,#f4e6bb,#c9a227);box-shadow:0 8px 22px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.7)}
+  .badge .ring svg{width:38px;height:38px;stroke:#2a2410;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .badge b{font-size:16px;color:#fdf6e2}
+  .badge span{font-size:11.5px;color:#cfd8c2;text-align:center;line-height:1.6}
+  .hidden{display:none !important}
+  .fade{animation:fade .28s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+<style>
+.chip{font-size:11px;font-weight:700;color:#0e1a0c;background:#e8c874;padding:6px 11px;border-radius:999px}
+.gate{padding:26px 18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.gateic{width:76px;height:76px;border-radius:24px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#e8c874,#c9a227)}
+.gateic svg{width:36px;height:36px;stroke:#2a2410;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gate h2{font-size:17px;color:#f7ecc9;line-height:1.6}
+.gate p{font-size:12.5px;color:#bcc9ad;line-height:1.9;max-width:320px}
+.follow{margin-top:6px;font-family:'Cairo',sans-serif;font-weight:800;font-size:14px;color:#1a2410;background:linear-gradient(180deg,#f0d795,#c9a227);border:0;border-radius:16px;padding:13px 26px;cursor:pointer}
+#player{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;gap:10px;padding:10px 14px 14px;background:rgba(20,30,17,.97);border-top:1px solid rgba(232,200,116,.28);z-index:20}
+#player.hidden{display:none}
+.pinfo{flex:1;min-width:0}
+.pinfo b{display:block;font-size:12.5px;color:#f7ecc9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pinfo span{font-size:11px;color:#a9b89b}
+#p-btn{width:44px;height:44px;border-radius:50%;border:0;background:linear-gradient(180deg,#f0d795,#c9a227);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
+#p-btn svg{width:20px;height:20px;fill:#1a2410;stroke:none}
+.pbar{position:absolute;left:0;right:0;top:0;height:3px;background:rgba(255,255,255,.1)}
+.pbar i{display:block;height:100%;width:0;background:#e8c874}
+.ep{display:flex;align-items:center;gap:10px;width:100%;text-align:right;cursor:pointer;font-family:'Cairo',sans-serif;
+  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid rgba(232,200,116,.22);
+  border-radius:16px;padding:12px 13px;margin-bottom:9px;color:#f7ecc9}
+.ep .pb{width:36px;height:36px;border-radius:50%;flex:0 0 auto;background:linear-gradient(180deg,#f0d795,#c9a227);display:flex;align-items:center;justify-content:center}
+.ep .pb svg{width:15px;height:15px;fill:#1a2410;stroke:none}
+.ep .et{flex:1;min-width:0}
+.ep .et b{display:block;font-size:13px;font-weight:700}
+.ep .et span{display:block;font-size:11px;color:#bcc9ad;margin-top:2px}
+.topics{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.topics button{font-family:'Cairo',sans-serif;font-size:11.5px;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer;
+  background:rgba(255,255,255,.06);border:1px solid rgba(232,200,116,.25);color:#d8e3cc}
+.topics button.on{background:#e8c874;color:#1a2410;border-color:#e8c874}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="top" id="top">
+    <div class="topbar">
+      <button class="back" onclick="pBack()"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg> رجوع</button>
+      <span id="follow-chip" class="chip hidden">متابع ✓</span>
+    </div>
+    <div class="topttl" id="topttl"><h1>البودكاست والصوتيات</h1><p>حلقات وسلاسل صوتية بدون موسيقى</p></div>
+  </div>
+
+  <div class="wrap" id="s-gate">
+    <div class="gate">
+      <div class="gateic"><svg viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2.6" y="13.4" width="4.2" height="6.2" rx="1.6"/><rect x="17.2" y="13.4" width="4.2" height="6.2" rx="1.6"/></svg></div>
+      <h2>البودكاست بيظهر لما تتابع فيه</h2>
+      <p>دوس «متابعة» وتفتح لك الحلقات والسلاسل كلها، وهتلاقيها في «متابعة الاستماع» في الرئيسية.</p>
+      <button class="follow" onclick="followPodcast()">متابعة البودكاست</button>
+    </div>
+  </div>
+
+  <div class="wrap hidden" id="s-home">
+    <div class="eyebrow"><span class="ln"></span><i></i><b>أقسام البودكاست</b><i></i><span class="ln r"></span></div>
+    <button class="card" onclick="go('talks')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v10"/><circle cx="12" cy="16" r="3"/><path d="M6 8v4M18 8v4"/></svg></span>
+      <span class="body"><b>الحلقات الصوتية</b><span id="sub-talks"></span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('muf')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h10M4 17.5h7"/></svg></span>
+      <span class="body"><b>المفطرات المعاصرة</b><span id="sub-muf"></span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('qissa')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5Z"/><path d="M4 20.5V5.5"/></svg></span>
+      <span class="body"><b>قصة وآية</b><span id="sub-qissa"></span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('wseries')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 4v16M6 8h12M8 12h8"/></svg></span>
+      <span class="body"><b>سلاسل للقراءة</b><span id="sub-ws"></span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+  </div>
+
+  <div class="wrap hidden" id="s-list"><div id="list-body"></div></div>
+  <div class="wrap hidden" id="s-read"><div class="reader" id="read-body"></div></div>
+</div>
+
+<div id="player" class="hidden">
+  <div class="pinfo"><b id="p-title"></b><span id="p-time">0:00</span></div>
+  <button id="p-btn" onclick="togglePlay()"><svg id="p-ico" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></button>
+  <div class="pbar"><i id="p-fill"></i></div>
+  <audio id="audio" preload="none"></audio>
+</div>
+
+<script>
+var DATA = {"topics": [{"k": "salah", "l": "الصلاة"}, {"k": "tazkia", "l": "التوبة والتزكية"}, {"k": "goals", "l": "الأهداف والنجاح"}, {"k": "tarbiya", "l": "التربية والأمومة"}, {"k": "time", "l": "الوقت والتنظيم"}, {"k": "quran", "l": "القرآن والتدبر"}, {"k": "akhlaq", "l": "الأخلاق والقلب"}, {"k": "dua", "l": "الدعاء والذكر"}, {"k": "family", "l": "الأسرة"}, {"k": "youngwomen", "l": "الشابات"}], "talks": [{"id": "talk-01", "t": "نصرة فلسطين تبدأ من أنفسنا", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-01.mp3", "d": "11:48", "tp": ["youngwomen", "tazkia"]}, {"id": "talk-02", "t": "نصائح مهمة للعطلة", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-02.mp3", "d": "13:54", "tp": ["time", "tarbiya"]}, {"id": "talk-03", "t": "كيف تجهزين نفسك للعام الجديد", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-03.mp3", "d": "13:20", "tp": ["goals", "time"]}, {"id": "talk-04", "t": "كيف أصبح المسلمة الملتزمة", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-04.mp3", "d": "7:25", "tp": ["tazkia", "salah"]}, {"id": "talk-05", "t": "لحظة تدبر معي", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-05.mp3", "d": "5:23", "tp": ["quran", "tazkia"]}, {"id": "talk-06", "t": "خطوات وضع أهدافك في كل الجوانب", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-06.mp3", "d": "16:20", "tp": ["goals", "time"]}, {"id": "talk-07", "t": "روتين التوازن بين الدراسة والعبادات — الجزء الثاني", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-07.mp3", "d": "9:17", "tp": ["time", "tazkia"]}, {"id": "talk-08", "t": "النجاح الحقيقي كما يريده الله", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-08.mp3", "d": "23:00", "tp": ["goals", "tazkia"]}, {"id": "talk-09", "t": "إلى كل بنت عندها هدف", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-09.mp3", "d": "21:10", "tp": ["goals", "youngwomen"]}, {"id": "talk-10", "t": "التزكية للمرأة المسلمة", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-10.mp3", "d": "20:40", "tp": ["tazkia", "quran"]}, {"id": "talk-11", "t": "الرضا والقناعة في زمن المقارنات", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-11.mp3", "d": "14:49", "tp": ["tazkia", "akhlaq"]}, {"id": "talk-12", "t": "كيف تحافظين على صلاة الفجر — الجزء الثاني", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-12.mp3", "d": "9:05", "tp": ["salah", "tarbiya"]}, {"id": "talk-13", "t": "شعورك بالضياع والعجز", "a": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/talks/talk-13.mp3", "d": "3:51", "tp": ["tazkia", "dua"]}, {"id": "fiqh-siyam-01", "t": "الدرس الأول: شروط وجوب الصوم", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-01.m4a", "d": "39:42", "tp": ["fiqh", "siyam"]}, {"id": "fiqh-siyam-02", "t": "الدرس الثاني: فرائض الصوم", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-02.m4a", "d": "59:54", "tp": ["fiqh", "siyam"]}, {"id": "fiqh-siyam-03", "t": "الدرس الثالث: المفطرات", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-03.m4a", "d": "48:01", "tp": ["fiqh", "siyam"]}, {"id": "fiqh-siyam-04", "t": "الدرس الرابع: تكملة كتاب الصيام (١)", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-04.m4a", "d": "51:39", "tp": ["fiqh", "siyam"]}, {"id": "fiqh-siyam-05", "t": "الدرس الرابع: تكملة كتاب الصيام (٢)", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-05.m4a", "d": "33:16", "tp": ["fiqh", "siyam"]}, {"id": "fiqh-siyam-06", "t": "الدرس الخامس: الفدية وصوم التطوع", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-06.m4a", "d": "45:43", "tp": ["fiqh", "siyam"]}, {"id": "fiqh-siyam-07", "t": "الدرس السادس: الاعتكاف", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/podcast-fiqh-siyam/fiqh-siyam-07.m4a", "d": "46:16", "tp": ["fiqh", "siyam"]}, {"id": "qasas-01", "t": "آدم عليه السلام — الجزء ١", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/01.mp3", "d": "28:51", "tp": []}, {"id": "qasas-02", "t": "آدم عليه السلام — الجزء ٢", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/02.mp3", "d": "28:38", "tp": []}, {"id": "qasas-03", "t": "إدريس ونوح عليهما السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/03.mp3", "d": "26:10", "tp": []}, {"id": "qasas-04", "t": "هود عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/04.mp3", "d": "27:48", "tp": []}, {"id": "qasas-05", "t": "صالح عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/05.mp3", "d": "27:00", "tp": []}, {"id": "qasas-06", "t": "إبراهيم عليه السلام — الجزء ١", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/06.mp3", "d": "27:28", "tp": []}, {"id": "qasas-07", "t": "إبراهيم عليه السلام — الجزء ٢", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/07.mp3", "d": "28:44", "tp": []}, {"id": "qasas-08", "t": "إبراهيم عليه السلام — الجزء ٣", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/08.mp3", "d": "28:27", "tp": []}, {"id": "qasas-09", "t": "لوط عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/09.mp3", "d": "28:01", "tp": []}, {"id": "qasas-10", "t": "شعيب عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/10.mp3", "d": "25:57", "tp": []}, {"id": "qasas-11", "t": "يوسف عليه السلام — الجزء ١", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/11.mp3", "d": "27:39", "tp": []}, {"id": "qasas-12", "t": "يوسف عليه السلام — الجزء ٢", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/12.mp3", "d": "27:27", "tp": []}, {"id": "qasas-13", "t": "يوسف عليه السلام — الجزء ٣", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/13.mp3", "d": "27:30", "tp": []}, {"id": "qasas-14", "t": "أيوب عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/14.mp3", "d": "27:33", "tp": []}, {"id": "qasas-15", "t": "يونس عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/15.mp3", "d": "28:19", "tp": []}, {"id": "qasas-16", "t": "موسى عليه السلام — الجزء ١", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/16.mp3", "d": "27:41", "tp": []}, {"id": "qasas-17", "t": "موسى عليه السلام — الجزء ٢", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/17.mp3", "d": "28:40", "tp": []}, {"id": "qasas-18", "t": "موسى عليه السلام — الجزء ٣", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/18.mp3", "d": "28:07", "tp": []}, {"id": "qasas-19", "t": "موسى عليه السلام — الجزء ٤", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/19.mp3", "d": "26:52", "tp": []}, {"id": "qasas-20", "t": "الخضر عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/20.mp3", "d": "27:26", "tp": []}, {"id": "qasas-21", "t": "يوشع بن نون", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/21.mp3", "d": "27:40", "tp": []}, {"id": "qasas-22", "t": "داوود عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/22.mp3", "d": "28:14", "tp": []}, {"id": "qasas-23", "t": "سليمان عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/23.mp3", "d": "28:05", "tp": []}, {"id": "qasas-24", "t": "سليمان عليه السلام وقصة العزير — الجزء ٢", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/24.mp3", "d": "27:57", "tp": []}, {"id": "qasas-25", "t": "زكريا ويحيى عليهما السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/25.mp3", "d": "27:46", "tp": []}, {"id": "qasas-26", "t": "مريم عليها السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/26.mp3", "d": "25:12", "tp": []}, {"id": "qasas-27", "t": "عيسى عليه السلام", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/27.mp3", "d": "27:24", "tp": []}, {"id": "qasas-28", "t": "محمد ﷺ", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/qasas/28.mp3", "d": "28:36", "tp": []}, {"id": "seerah-01", "t": "مقدمة وكيف وصلت إلينا السيرة", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-01.m4a", "d": "30:39", "tp": ["seerah"]}, {"id": "seerah-02", "t": "أسماء النبي ﷺ ونسبه الشريف", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-02.m4a", "d": "33:26", "tp": ["seerah"]}, {"id": "seerah-03", "t": "مولده ﷺ ونشأته", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-03.m4a", "d": "40:30", "tp": ["seerah"]}, {"id": "seerah-04", "t": "مبعثه ﷺ وبدء الوحي", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-04.m4a", "d": "38:45", "tp": ["seerah"]}, {"id": "seerah-05", "t": "فتنة المعذبين والهجرة إلى الحبشة", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-05.m4a", "d": "44:27", "tp": ["seerah"]}, {"id": "seerah-06", "t": "إسلام حمزة وعمر بن الخطاب", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-06.m4a", "d": "25:08", "tp": ["seerah"]}, {"id": "seerah-07", "t": "الإسراء والمعراج", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-07.m4a", "d": "39:44", "tp": ["seerah"]}, {"id": "seerah-08", "t": "عرض الدعوة على القبائل ورحلة الطائف", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-08.m4a", "d": "31:25", "tp": ["seerah"]}, {"id": "seerah-09", "t": "إسلام الأنصار وبيعة العقبة الأولى", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-09.m4a", "d": "38:16", "tp": ["seerah"]}, {"id": "seerah-10", "t": "بيعة العقبة الثانية والهجرة إلى المدينة", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-10.m4a", "d": "1:04:04", "tp": ["seerah"]}, {"id": "seerah-11", "t": "دروس وعبر من الهجرة", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-11.m4a", "d": "32:59", "tp": ["seerah"]}, {"id": "seerah-12", "t": "دخول المدينة وبناء المسجد النبوي", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-12.m4a", "d": "28:50", "tp": ["seerah"]}, {"id": "seerah-13", "t": "الموادعة والمؤاخاة في المدينة", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-13.m4a", "d": "24:32", "tp": ["seerah"]}, {"id": "seerah-14", "t": "الإذن بالجهاد وبدء القتال", "a": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/9915e5cda9d4403fea3d61118f405d04a70da5b8/seerah-14.m4a", "d": "28:34", "tp": ["seerah"]}], "tseries": [{"t": "السيرة النبوية", "d": "سلسلة في السيرة النبوية — ١٣ حلقة، إعداد وتقديم: محمود السيد علي، والشيخ د. عصام جاد.", "c": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/seerah-01.png"}, {"t": "فقه الصيام", "d": "دروس فقه الصيام على متن أبي شجاع، مرتّبة مسألة مسألة: الحكم بدليله، والراجح مع نص كلام الشيخ.", "c": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/fiqh-siyam-01.png"}, {"t": "قصص الأنبياء", "d": "سلسلة الأنبياء بصوت الشيخ نبيل العوضي — ١٩ قصة في ٢٨ حلقة كاملة، كل حلقة ٢٦–٢٩ دقيقة.", "c": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/covers/qasas-anbiya-02.png"}], "muf": [{"id": "mf-ep1-m01", "t": "مقدمة: إيه هي المفطرات المعاصرة وأمثلتها", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m01.m4a", "d": "٢:٥٥", "ep": 1}, {"id": "mf-ep1-m02", "t": "تعريفات الصيام — قراءة من الكتاب", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m02.m4a", "d": "٤:٠٨", "ep": 1}, {"id": "mf-ep1-m03", "t": "المتفق عليها، وضابط الأكل والشرب، وحديث جابر", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m03.m4a", "d": "٤:٣٤", "ep": 1}, {"id": "mf-ep1-m04", "t": "تحديد الجوف عند المذاهب الأربعة", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m04.m4a", "d": "٧:٢٤", "ep": 1}, {"id": "mf-ep1-m05", "t": "القول المختار: الجوف هو المعدة", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m05.m4a", "d": "٢:٢٤", "ep": 1}, {"id": "mf-ep1-m06", "t": "بخاخ الربو: التعريف والحكم والأدلة والترجيح", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m06.m4a", "d": "٨:٥٢", "ep": 1}, {"id": "mf-ep1-m07", "t": "البخاخ البودرة وحكم البخاخ العادي", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m07.m4a", "d": "٦:٥٠", "ep": 1}, {"id": "mf-ep1-m08", "t": "الأقراص اللي تحت اللسان", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m08.m4a", "d": "٣:٣٦", "ep": 1}, {"id": "mf-ep1-m09", "t": "منظار المعدة", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m09.m4a", "d": "٥:٤٣", "ep": 1}, {"id": "mf-ep1-m10", "t": "المبحث الثاني: اللي بيدخل عن طريق الأنف — القطرة", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep1-m10.m4a", "d": "٥:٤٠", "ep": 1}, {"id": "mf-ep2-m01", "t": "غاز الأكسجين وأنواعه", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m01.m4a", "d": "٦:٢٣", "ep": 2}, {"id": "mf-ep2-m02", "t": "التخدير (البنج): التعريف والوسائل وحكمه", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m02.m4a", "d": "٤:٥٧", "ep": 2}, {"id": "mf-ep2-m03", "t": "القطرة في الأذن وغسول الأذن", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m03.m4a", "d": "٥:٤٥", "ep": 2}, {"id": "mf-ep2-m04", "t": "الكحل وقطرة العين", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m04.m4a", "d": "٨:١٣", "ep": 2}, {"id": "mf-ep2-m05", "t": "الحقن العلاجية: الجلدية والعضلية والوريدية", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m05.m4a", "d": "٧:١٤", "ep": 2}, {"id": "mf-ep2-m06", "t": "الدهانات والمراهم واللاصقات العلاجية", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m06.m4a", "d": "٠:٥٨", "ep": 2}, {"id": "mf-ep2-m07", "t": "إدخال قسطرة في الشرايين", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m07.m4a", "d": "٠:٥٦", "ep": 2}, {"id": "mf-ep2-m08", "t": "منظار البطن (تنظير البطن)", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m08.m4a", "d": "٣:٣٩", "ep": 2}, {"id": "mf-ep2-m09", "t": "الغسيل الكلوي", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m09.m4a", "d": "٢:٢٧", "ep": 2}, {"id": "mf-ep2-m10", "t": "مراجعة الحلقة (خلاصة الشيخ لكل المسائل)", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep2-m10.m4a", "d": "٧:٠١", "ep": 2}, {"id": "mf-ep3-m02", "t": "الغسول المهبلي وما يدخل عن طريق المهبل", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m02.m4a", "d": "٧:٣٠", "ep": 3}, {"id": "mf-ep3-m03", "t": "الحقنة الشرجية", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m03.m4a", "d": "٤:٠٠", "ep": 3}, {"id": "mf-ep3-m04", "t": "التحاميل (اللبوس)", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m04.m4a", "d": "٦:٠٠", "ep": 3}, {"id": "mf-ep3-m05", "t": "المنظار الشرجي وإصبع الفحص الطبي", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m05.m4a", "d": "٤:٣٠", "ep": 3}, {"id": "mf-ep3-m06", "t": "ما يدخل عن طريق مجرى البول (الإحليل)", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m06.m4a", "d": "٨:٤٨", "ep": 3}, {"id": "mf-ep3-m07a", "t": "التبرع بالدم", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m07a.m4a", "d": "٤:٣٠", "ep": 3}, {"id": "mf-ep3-m07b", "t": "الحجامة: الخلاف والترجيح", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m07b.m4a", "d": "٥:٥٢", "ep": 3}, {"id": "mf-ep3-m08", "t": "نتائج البحث (خلاصة السلسلة)", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/masael-siyam-v1/ep3-m08.m4a", "d": "١٢:٢٠", "ep": 3}], "qissa": [{"id": "qs1-qissa-01", "t": "الروم", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-01.m4a", "d": "١٠:٠٥", "p": 1, "l": "الحلقة ١ — الروم"}, {"id": "qs1-qissa-02", "t": "وإن", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-02.m4a", "d": "١٠:٤٢", "p": 1, "l": "الحلقة ٢ — وإن"}, {"id": "qs1-qissa-03", "t": "تتجافى", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-03.m4a", "d": "١١:٠٨", "p": 1, "l": "الحلقة ٣ — تتجافى"}, {"id": "qs1-qissa-04", "t": "ميراث", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-04.m4a", "d": "١٠:١٨", "p": 1, "l": "الحلقة ٤ — ميراث"}, {"id": "qs1-qissa-05", "t": "رجال", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-05.m4a", "d": "١٠:٢٧", "p": 1, "l": "الحلقة ٥ — رجال"}, {"id": "qs1-qissa-06", "t": "الذكور", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-06.m4a", "d": "١٠:٣٩", "p": 1, "l": "الحلقة ٦ — الذكور"}, {"id": "qs1-qissa-07", "t": "بيوت", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-07.m4a", "d": "١١:٠٣", "p": 1, "l": "الحلقة ٧ — بيوت"}, {"id": "qs1-qissa-08", "t": "المتصدق", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-08.m4a", "d": "١٠:٤٢", "p": 1, "l": "الحلقة ٨ — المتصدق"}, {"id": "qs1-qissa-09", "t": "توبة عياش", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-09.m4a", "d": "١٠:٥٣", "p": 1, "l": "الحلقة ٩ — توبة عياش"}, {"id": "qs1-qissa-10", "t": "المودة بالقربى", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-10.m4a", "d": "١٠:٠٦", "p": 1, "l": "الحلقة ١٠ — المودة بالقربى"}, {"id": "qs1-qissa-11", "t": "شجرة الزقوم", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-11.m4a", "d": "١٠:٤٠", "p": 1, "l": "الحلقة ١١ — شجرة الزقوم"}, {"id": "qs1-qissa-12", "t": "لو كان خير", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-12.m4a", "d": "١١:١٩", "p": 1, "l": "الحلقة ١٢ — لو كان خير"}, {"id": "qs1-qissa-13", "t": "إنا فتحنا", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-13.m4a", "d": "١٠:٤١", "p": 1, "l": "الحلقة ١٣ — إنا فتحنا"}, {"id": "qs1-qissa-14", "t": "قصة ثابت", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-14.m4a", "d": "١٠:٥٣", "p": 1, "l": "الحلقة ١٤ — قصة ثابت"}, {"id": "qs1-qissa-15", "t": "فأصلحوا", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-15.m4a", "d": "١٠:٣٨", "p": 1, "l": "الحلقة ١٥ — فأصلحوا"}, {"id": "qs1-qissa-16", "t": "اقتربت الساعة", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-16.m4a", "d": "١٠:٠٦", "p": 1, "l": "الحلقة ١٦ — اقتربت الساعة"}, {"id": "qs1-qissa-17", "t": "يتناجون", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-17.m4a", "d": "١٠:٤٢", "p": 1, "l": "الحلقة ١٧ — يتناجون"}, {"id": "qs1-qissa-18", "t": "لا يوادون", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-18.m4a", "d": "١٠:٥٨", "p": 1, "l": "الحلقة ١٨ — لا يوادون"}, {"id": "qs1-qissa-19", "t": "يحبون من", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-19.m4a", "d": "١٠:١٩", "p": 1, "l": "الحلقة ١٩ — يحبون من"}, {"id": "qs1-qissa-20", "t": "لم يقاتلوكم", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-20.m4a", "d": "١٠:١٨", "p": 1, "l": "الحلقة ٢٠ — لم يقاتلوكم"}, {"id": "qs1-qissa-21", "t": "فضيحة المنافقين", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-21.m4a", "d": "١٠:٢٣", "p": 1, "l": "الحلقة ٢١ — فضيحة المنافقين"}, {"id": "qs1-qissa-22", "t": "تقوى وصبر", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-22.m4a", "d": "١١:٠٢", "p": 1, "l": "الحلقة ٢٢ — تقوى وصبر"}, {"id": "qs1-qissa-23", "t": "أول مانزل", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-23.m4a", "d": "١١:٠٤", "p": 1, "l": "الحلقة ٢٣ — أول مانزل"}, {"id": "qs1-qissa-24", "t": "عبس وتولى", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-24.m4a", "d": "١٠:٣٠", "p": 1, "l": "الحلقة ٢٤ — عبس وتولى"}, {"id": "qs1-qissa-25", "t": "إن سعيكم", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-25.m4a", "d": "٩:٥٩", "p": 1, "l": "الحلقة ٢٥ — إن سعيكم"}, {"id": "qs1-qissa-26", "t": "إقرأ باسم", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-26.m4a", "d": "١٠:٥٤", "p": 1, "l": "الحلقة ٢٦ — إقرأ باسم"}, {"id": "qs1-qissa-27", "t": "ليلة القدر", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-27.m4a", "d": "١١:٣٥", "p": 1, "l": "الحلقة ٢٧ — ليلة القدر"}, {"id": "qs1-qissa-28", "t": "حوض الكوثر", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-28.m4a", "d": "٨:٥٤", "p": 1, "l": "الحلقة ٢٨ — حوض الكوثر"}, {"id": "qs1-qissa-29", "t": "تبت يدا", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/qissa-29.m4a", "d": "٩:٠٥", "p": 1, "l": "الحلقة ٢٩ — تبت يدا"}, {"id": "qs2-q2-01", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-01.m4a", "d": "١٢:٥٦", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١"}, {"id": "qs2-q2-02", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-02.m4a", "d": "١٤:٢٤", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢"}, {"id": "qs2-q2-03", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-03.m4a", "d": "١٢:٣١", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٣"}, {"id": "qs2-q2-04", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-04.m4a", "d": "١٢:٤١", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٤"}, {"id": "qs2-q2-05", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-05.m4a", "d": "١٤:٠٤", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٥"}, {"id": "qs2-q2-06", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-06.m4a", "d": "١٣:٣٩", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٦"}, {"id": "qs2-q2-07", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-07.m4a", "d": "١٢:٤٧", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٧"}, {"id": "qs2-q2-08", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-08.m4a", "d": "١٢:٤٩", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٨"}, {"id": "qs2-q2-09", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-09.m4a", "d": "١٣:٣٦", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٩"}, {"id": "qs2-q2-10", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-10.m4a", "d": "١٣:٤٦", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٠"}, {"id": "qs2-q2-11", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-11.m4a", "d": "١٢:٥٢", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١١"}, {"id": "qs2-q2-12", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-12.m4a", "d": "١٣:٤٢", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٢"}, {"id": "qs2-q2-13", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-13.m4a", "d": "١٤:٠٦", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٣"}, {"id": "qs2-q2-14", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-14.m4a", "d": "١٢:١٠", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٤"}, {"id": "qs2-q2-15", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-15.m4a", "d": "١٣:١٢", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٥"}, {"id": "qs2-q2-16", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-16.m4a", "d": "١٤:٣٩", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٦"}, {"id": "qs2-q2-17", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-17.m4a", "d": "١٣:٥٠", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٧"}, {"id": "qs2-q2-18", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-18.m4a", "d": "١٤:١١", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٨"}, {"id": "qs2-q2-19", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-19.m4a", "d": "١٣:٣٦", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ١٩"}, {"id": "qs2-q2-20", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-20.m4a", "d": "١٤:٥٤", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٠"}, {"id": "qs2-q2-21", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-21.m4a", "d": "١٤:٣٤", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢١"}, {"id": "qs2-q2-22", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-22.m4a", "d": "١٣:٤٤", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٢"}, {"id": "qs2-q2-23", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-23.m4a", "d": "١٣:٤٥", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٣"}, {"id": "qs2-q2-24", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-24.m4a", "d": "١٤:٢٤", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٤"}, {"id": "qs2-q2-25", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-25.m4a", "d": "١٣:٤٤", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٥"}, {"id": "qs2-q2-26", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-26.m4a", "d": "١٢:٣٢", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٦"}, {"id": "qs2-q2-27", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-27.m4a", "d": "١٣:٤٤", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٧"}, {"id": "qs2-q2-28", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-28.m4a", "d": "١٤:٢١", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٨"}, {"id": "qs2-q2-29", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-29.m4a", "d": "١٣:٣٩", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٢٩"}, {"id": "qs2-q2-30", "t": "", "a": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/qissa-wa-aya-v1/q2-30.m4a", "d": "١٣:١١", "p": 2, "l": "قصة وآية — الجزء الثاني — الحلقة ٣٠"}], "wseries": [{"id": "ser_seed_1", "h": "الاستعداد لرمضان وتخلية القلوب (1) | التوقف عن الضجيج", "th": "التوقف عن الضجيج", "b": ["أول خطوة لتخلية القلب هي إننا نهدّي السرعة شوية.", "كثرة الكلام، ومتابعة الأخبار، والتنقل بين الشاشات بيعملوا «دوشة» جوه القلب بتمنعنا نحس بحلاوة الطاعة والعبادة، من ذكر أو خشوع في الصلاة أو ورد قرآني وغيرها من العبادات."], "w": "وردنا العملي النهاردة:"}, {"id": "ser_seed_2", "h": "الاستعداد لرمضان وتخلية القلوب (2) | الذنب المخفي", "th": "الذنب المخفي", "b": ["الذنب المخفي.. ثقلٌ يُتعب قلبكِ في صمت، لكن التحرر منه أقرب مما تظنين.", "أصعب ما في ذنب الخلوة أنه يسرق طمأنينتكِ ويجعلكِ تعيشين بصورتين: صورة يراها الناس جميلة، وصورة تنكسرين بها وحدكِ في السر. لكن تذكّري دائمًا أن ستر الله عليكِ رحمة ومحبة، وأنه ينتظر عودتكِ لا فضيحتكِ."], "w": "كيف تتخلصين من ذنب السر وتبدئين صفحة نقية؟"}, {"id": "ser_seed_3", "h": "الاستعداد لرمضان وتخلية القلوب (3) | تقوية القلوب", "th": "تقوية القلوب", "b": ["رمضان موسم طاعة ومجاهدة، ويحتاج قلبًا قويًا ثابتًا مستعدًا لاستقبال نفحات الله. وقلب المؤمنة سُمّي قلبًا لكثرة تقلّبه، وكان النبي صلى الله عليه وسلم يكثر من قول: «يا مقلّب القلوب ثبّت قلبي على دينك».", "تقوية القلب معناها إننا نخرجه من دايرة التشتت والضعف ونملأه باليقين والثبات، فيقدر على الصيام والقيام والخشوع بلذة وحب، مش مجرد عادة."], "w": "مفاتيح عملية لتقوية قلبك قبل الشهر الكريم:"}, {"id": "ser_seed_4", "h": "الاستعداد لرمضان وتخلية القلوب (4) | لذة المناجاة مع الله", "th": "لذة المناجاة مع الله", "b": ["حبيباتي في الله.. نواصل معًا رحلتنا في تصفية قلوبنا وتهيئتها لاستقبال شهر الخير، واليوم نقف مع سرٍّ عظيم من أسرار حياة القلب، ألا وهو: المناجاة مع الله.", "كثيرًا ما نشكو من ثقل الهموم، أو نبحث عن شخص يفهمنا ويشعر بنا، وننسى أن لنا ربًا قريبًا مجيبًا ينتظر أن نطرق بابه ونبث له شكوانا! فالمناجاة هي أن تخلي قلبكِ من كل ضجيج الدنيا، وتختلي بربكِ، تتحدثين إليه بصدق وعفوية، بلا تكلف ولا مقدمات.", "لماذا نحتاج إلى المناجاة قبل رمضان؟", "• لتذوقي حلاوة الخلوة: من ذاقت أنس الحديث مع الله في سكون الليل أو في سجدة خاشعة، هانت عليها كل متاعب الدنيا.", "• لترميم ما انكسر في القلب: في المناجاة تضعين مخاوفكِ وضعفكِ بين يدي القوي الرحيم، فتخرجين من صلاتكِ بقلب مطمئن وسكينة عجيبة.", "• لتهيئة الروح للقيام: فرمضان شهر القيام والأسحار، ومن تعودت على مناجاة ربها من الآن، دخلت رمضان وقلبها مشتاق للوقوف بين يديه."], "w": "خطواتنا العملية هذا الأسبوع:"}]};
+</script>
+
+<script>
+var $ = function(id){ return document.getElementById(id); };
+var cur = 'gate', curSec = null, curTopic = 'all';
+function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];}); }
+function followed(){ try{ return localStorage.getItem('ghiras_podcast_follow')==='1'; }catch(e){ return false; } }
+function followPodcast(){ try{ localStorage.setItem('ghiras_podcast_follow','1'); }catch(e){} boot(true); }
+function show(name){
+  ['gate','home','list','read'].forEach(function(k){ var e=$('s-'+k); if(e) e.classList.add('hidden'); });
+  var t=$('s-'+name); if(t){ t.classList.remove('hidden'); t.classList.add('fade'); }
+  cur = name;
+  window.scrollTo(0,0);
+}
+function setTop(t,sub){ $('topttl').innerHTML = '<h1>'+t+'</h1>'+(sub?'<p>'+sub+'</p>':''); }
+function pBack(){
+  if(cur === 'gate' || cur === 'home'){ try{ if(history.length>1) history.back(); else location.href='index.html'; }catch(e){ location.href='index.html'; } return; }
+  setTop('البودكاست والصوتيات','حلقات وسلاسل صوتية بدون موسيقى');
+  show('home');
+}
+function boot(force){
+  var f = followed();
+  $('follow-chip').classList.toggle('hidden', !f);
+  if(!f){ setTop('البودكاست والصوتيات','حلقات وسلاسل صوتية بدون موسيقى'); show('gate'); return; }
+  setTop('البودكاست والصوتيات','حلقات وسلاسل صوتية بدون موسيقى');
+  $('sub-talks').textContent = ar(DATA.talks.length)+' حلقة · '+ar(DATA.topics.length)+' مواضيع';
+  $('sub-muf').textContent = ar(DATA.muf.length)+' مقطع صوتي';
+  $('sub-qissa').textContent = ar(DATA.qissa.length)+' حلقة صوتية';
+  $('sub-ws').textContent = ar(DATA.wseries.length)+' سلاسل مكتوبة';
+  show('home');
+}
+function play(a,title){
+  var au=$('audio');
+  $('player').classList.remove('hidden');
+  $('p-title').textContent = title;
+  au.src = a; au.play().catch(function(){});
+  $('p-ico').innerHTML = '<path d="M8 5h3v14H8zM13 5h3v14h-3z"/>';
+}
+function togglePlay(){
+  var au=$('audio');
+  if(au.paused){ au.play().catch(function(){}); $('p-ico').innerHTML='<path d="M8 5h3v14H8zM13 5h3v14h-3z"/>'; }
+  else { au.pause(); $('p-ico').innerHTML='<path d="M8 5.5v13l11-6.5-11-6.5Z"/>'; }
+}
+(function(){
+  var au=$('audio');
+  au.addEventListener('timeupdate',function(){
+    if(!au.duration) return;
+    $('p-fill').style.width = (au.currentTime/au.duration*100)+'%';
+    var m=Math.floor(au.currentTime/60), s=Math.floor(au.currentTime%60);
+    $('p-time').textContent = m+':'+(s<10?'0':'')+s;
+  });
+  au.addEventListener('ended',function(){ $('p-ico').innerHTML='<path d="M8 5.5v13l11-6.5-11-6.5Z"/>'; });
+})();
+function row(title, sub, onclick){
+  return '<button class="ep" onclick="'+onclick+'"><span class="pb"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>'
+    + '<span class="et"><b>'+title+'</b><span>'+sub+'</span></span></button>';
+}
+function go(sec){
+  curSec = sec;
+  if(sec === 'talks'){ setTop('الحلقات الصوتية','اختار الموضوع'); renderTalks(); show('list'); return; }
+  if(sec === 'muf'){ setTop('المفطرات المعاصرة', ar(DATA.muf.length)+' مقطع'); renderSimple('muf'); show('list'); return; }
+  if(sec === 'qissa'){ setTop('قصة وآية', ar(DATA.qissa.length)+' حلقة'); renderSimple('qissa'); show('list'); return; }
+  if(sec === 'wseries'){ setTop('سلاسل للقراءة', ar(DATA.wseries.length)+' سلاسل'); renderWSeries(); show('list'); return; }
+}
+function renderTalks(){
+  var h='<div class="topics">';
+  h += '<button class="'+(curTopic==='all'?'on':'')+'" onclick="pickTopic(\'all\')">الكل</button>';
+  DATA.topics.forEach(function(t){ h += '<button class="'+(curTopic===t.k?'on':'')+'" onclick="pickTopic(\''+t.k+'\')">'+t.l+'</button>'; });
+  h += '</div>';
+  var items = DATA.talks.filter(function(x){ return curTopic==='all' || (x.tp||[]).indexOf(curTopic)>=0; });
+  items.forEach(function(x,i){
+    h += row(x.t, ar(x.d), "play(\''+x.a+'\',\''+x.t.replace(/'/g,'')+'\')");
+  });
+  $('list-body').innerHTML = h;
+}
+function pickTopic(k){ curTopic = k; renderTalks(); }
+function renderSimple(sec){
+  var arr = DATA[sec], h='';
+  arr.forEach(function(x){
+    var sub = ar(x.d.replace(/[0-9]/g,function(c){return c;})) + (sec==='qissa' && x.p>1 ? ' · الجزء '+ar(x.p) : '');
+    h += row(x.t, sub, "play(\''+x.a+'\',\''+x.t.replace(/'/g,'')+'\')");
+  });
+  $('list-body').innerHTML = h;
+}
+function renderWSeries(){
+  var h='';
+  DATA.wseries.forEach(function(x,i){
+    h += '<button class="row" onclick="openSerie('+i+')"><span class="num">'+ar(i+1)+'</span>'
+      + '<span class="t"><b>'+x.h+'</b><span>'+(x.th||'')+'</span></span></button>';
+  });
+  $('list-body').innerHTML = h;
+}
+function openSerie(i){
+  var x = DATA.wseries[i];
+  var h = '<h2>'+x.h+'</h2><div class="meta">'+(x.th||'')+'</div>';
+  (x.b||[]).forEach(function(p){ h += '<p>'+p+'</p>'; });
+  if(x.w) h += '<p style="color:#e8c874;font-weight:700">'+x.w+'</p>';
+  $('read-body').innerHTML = h;
+  setTop('سلسلة', x.h);
+  show('read');
+}
+boot();
+</script>
+</body>
+</html>
