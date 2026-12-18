@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مسار النشء — غراس</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#e8c874;--gold2:#c9a227;--cream:#f6efd8}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;min-height:100%}
+  body{font-family:'Cairo',system-ui,sans-serif;background:#0d150b;color:#f6efd8;display:flex;justify-content:center}
+  #app{position:relative;width:100%;max-width:480px;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden;
+    background:linear-gradient(180deg,#26331f 0%,#1e2b19 40%,#16200f 72%,#111a0c 100%)}
+  /* ===== رأس الصفحة ===== */
+  .top{position:relative;flex:0 0 auto;overflow:hidden;height:168px;
+    background:radial-gradient(120% 120% at 78% -20%,rgba(232,200,116,.20) 0%,rgba(232,200,116,0) 55%),
+      linear-gradient(180deg,#2b3a23 0%,#22301c 55%,#1e2b19 100%)}
+  .top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;
+    background:linear-gradient(180deg,rgba(30,43,25,0),#1e2b19)}
+  .topbar{position:absolute;inset:0;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;padding:12px 14px}
+  .back{display:inline-flex;align-items:center;gap:6px;background:rgba(12,20,10,.55);border:1px solid rgba(232,200,116,.4);
+    color:#f4e6bb;font-family:'Cairo',sans-serif;font-size:12px;font-weight:700;border-radius:999px;padding:7px 12px;backdrop-filter:blur(6px)}
+  .back svg{width:15px;height:15px;stroke:#f4e6bb;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .topttl{position:absolute;z-index:2;right:16px;left:16px;bottom:14px}
+  .topttl h1{margin:0;font-size:20px;font-weight:800;color:#fff7e2;text-shadow:0 2px 10px rgba(0,0,0,.55)}
+  .topttl p{margin:4px 0 0;font-size:11.5px;color:#dfe6d2;opacity:.95}
+  /* ===== محتوى ===== */
+  .wrap{flex:1 0 auto;padding:12px 15px 26px}
+  .eyebrow{display:flex;align-items:center;gap:8px;justify-content:center;margin:2px 0 12px}
+  .eyebrow .ln{height:1px;flex:1;background:linear-gradient(90deg,rgba(232,200,116,0),rgba(232,200,116,.55))}
+  .eyebrow .ln.r{background:linear-gradient(90deg,rgba(232,200,116,.55),rgba(232,200,116,0))}
+  .eyebrow b{font-size:12.5px;font-weight:700;color:var(--gold);white-space:nowrap}
+  .eyebrow i{width:5px;height:5px;background:var(--gold2);transform:rotate(45deg);border-radius:1px;opacity:.85}
+  .card{position:relative;width:100%;display:flex;align-items:center;gap:12px;text-align:right;cursor:pointer;border:0;
+    padding:14px 13px;border-radius:22px;margin-bottom:12px;border:1px solid rgba(232,200,116,.34);
+    background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045) 46%,rgba(0,0,0,.16));
+    box-shadow:0 10px 22px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .18s;font-family:'Cairo',sans-serif}
+  .card:active{transform:scale(.985)}
+  .ic{width:48px;height:48px;border-radius:15px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,rgba(232,200,116,.30),rgba(201,162,39,.14));border:1px solid rgba(232,200,116,.45);color:#3a2f12}
+  .ic svg{width:24px;height:24px;stroke:#3a2f12;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .body{flex:1;min-width:0}
+  .body b{display:block;font-size:14.5px;font-weight:700;color:#f7ecc9}
+  .body span{display:block;font-size:11px;color:#cfd8c2;margin-top:2px}
+  .chev{flex:0 0 auto;color:#e8c874;opacity:.8}
+  .chev svg{width:16px;height:16px;stroke:#e8c874;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  /* قوائم */
+  .row{display:flex;align-items:center;gap:12px;width:100%;text-align:right;cursor:pointer;font-family:'Cairo',sans-serif;
+    padding:13px;border-radius:18px;margin-bottom:10px;border:1px solid rgba(232,200,116,.22);color:#f2ead2;
+    background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.03) 60%,rgba(0,0,0,.14));transition:transform .15s}
+  .row:active{transform:scale(.99)}
+  .row .t{flex:1;min-width:0}
+  .row .t b{display:block;font-size:13.5px;font-weight:700;color:#f7ecc9}
+  .row .t span{display:block;font-size:11px;color:#bcc9ad;margin-top:3px;line-height:1.5}
+  .num{width:30px;height:30px;border-radius:10px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+    background:rgba(232,200,116,.18);border:1px solid rgba(232,200,116,.4);color:#f4e6bb;font-size:12px;font-weight:700}
+  /* قارئ */
+  .reader h2{margin:2px 0 6px;font-size:17px;font-weight:800;color:#fdf6e2;line-height:1.5}
+  .reader .meta{font-size:10.5px;color:#a9b69c;margin-bottom:10px}
+  .verse{margin:0 0 14px;padding:12px 13px;border-radius:16px;border:1px solid rgba(232,200,116,.4);
+    background:linear-gradient(180deg,rgba(232,200,116,.14),rgba(232,200,116,.05));color:#f7ecc9;font-size:13px;line-height:1.9}
+  .reader p{font-size:13.5px;line-height:2;color:#e6ebdc;margin:0 0 12px}
+  /* اختبار */
+  .q{font-size:15px;font-weight:700;color:#fdf6e2;line-height:1.7;margin:4px 0 14px}
+  .opt{display:block;width:100%;text-align:right;font-family:'Cairo',sans-serif;font-size:13.5px;color:#f2ead2;cursor:pointer;
+    padding:13px 14px;border-radius:16px;margin-bottom:10px;border:1px solid rgba(232,200,116,.28);
+    background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));transition:transform .15s}
+  .opt:active{transform:scale(.99)}
+  .opt.ok{border-color:rgba(122,200,120,.8);background:linear-gradient(180deg,rgba(122,200,120,.28),rgba(122,200,120,.1))}
+  .opt.no{border-color:rgba(230,120,110,.75);background:linear-gradient(180deg,rgba(230,120,110,.24),rgba(230,120,110,.08))}
+  .prog{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+  .prog .bar{flex:1;height:6px;border-radius:99px;background:rgba(0,0,0,.35);overflow:hidden;border:1px solid rgba(255,255,255,.07)}
+  .prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#8f6f1c,#e8c874);width:0%;transition:width .3s}
+  .prog span{font-size:11px;color:#cfd8c2;font-variant-numeric:tabular-nums}
+  .pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-family:'Cairo',sans-serif;font-size:13px;font-weight:700;
+    color:#2a2410;padding:11px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.55);cursor:pointer;
+    background:linear-gradient(180deg,#f4e6bb,#dcc07a);box-shadow:0 6px 16px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.7)}
+  .center{display:flex;justify-content:center;margin-top:6px}
+  /* مهام */
+  .task{display:flex;align-items:center;gap:11px;padding:12px 13px;border-radius:16px;margin-bottom:9px;cursor:pointer;
+    border:1px solid rgba(232,200,116,.22);background:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.025))}
+  .task .box{width:22px;height:22px;border-radius:7px;border:2px solid rgba(232,200,116,.55);flex:0 0 auto;display:flex;align-items:center;justify-content:center}
+  .task.done .box{background:linear-gradient(180deg,#f4e6bb,#dcc07a);border-color:#f4e6bb}
+  .task.done .box svg{stroke:#2a2410}
+  .task .box svg{width:13px;height:13px;stroke:transparent;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .task span{font-size:13px;color:#eef2e6;line-height:1.5}
+  .task.done span{color:#9fb28f;text-decoration:line-through}
+  .badge{display:flex;flex-direction:column;align-items:center;gap:8px;padding:22px 16px;border-radius:22px;margin:6px 0 14px;
+    border:1px solid rgba(232,200,116,.45);background:radial-gradient(120% 90% at 50% 0%,rgba(232,200,116,.22),rgba(232,200,116,.03) 60%)}
+  .badge .ring{width:76px;height:76px;border-radius:999px;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,#f4e6bb,#c9a227);box-shadow:0 8px 22px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.7)}
+  .badge .ring svg{width:38px;height:38px;stroke:#2a2410;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .badge b{font-size:16px;color:#fdf6e2}
+  .badge span{font-size:11.5px;color:#cfd8c2;text-align:center;line-height:1.6}
+  .hidden{display:none !important}
+  .fade{animation:fade .28s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div class="top" id="top">
+    <div class="topbar">
+      <button class="back" onclick="youthBack()"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg> رجوع</button>
+    </div>
+    <div class="topttl" id="topttl">
+      <h1>مسار النور</h1>
+      <p>خطوات النور — مسار الشابات</p>
+    </div>
+  </div>
+
+  <!-- 1) الرئيسية -->
+  <div class="wrap" id="s-home">
+    <div class="eyebrow"><span class="ln"></span><i></i><b>أبواب المسار</b><i></i><span class="ln r"></span></div>
+    <button class="card" onclick="go('aqeedah')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6Z"/></svg></span>
+      <span class="body"><b>العقيدة</b><span>٤ مقالات · أساس القلب: التوحيد وأركان الإيمان</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('dawah')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 10v4h3l5 4V6L7 10H4Z"/><path d="M16.5 8.2a6 6 0 0 1 0 7.6"/></svg></span>
+      <span class="body"><b>الدعوة إلى الله</b><span>٣ مقالات · النصيحة والقدوة والكلمة الطيبة</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('suhbah')">
+      <span class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.4"/><path d="M14.6 19a4.5 4.5 0 0 1 6.4-3.9"/></svg></span>
+      <span class="body"><b>الصحبة الصالحة</b><span>٣ مقالات · كيف تختارين صحبتك وتحفظينها</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+    <button class="card" onclick="go('tazkiyah')">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 4.6-7 9-7 9Z"/></svg></span>
+      <span class="body"><b>تزكية النفس</b><span>٢ مقالات · ترتيب اليوم مع القرآن وسط الانشغال</span></span>
+      <span class="chev"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></span>
+    </button>
+  </div>
+
+  <div class="wrap hidden" id="s-list"><div id="list-body"></div></div>
+  <div class="wrap hidden" id="s-read"><div class="reader" id="read-body"></div></div>
+</div>
+
+<script>
+var DATA = {"aqeedah": [{"id": "w2", "title": "فقه الزينة واللباس: الجمال الذي يرضي الله", "summary": "نظرة متوازنة تجمع بين الفطرة الأنثوية في حب الجمال وضوابط الشرع الحكيم.", "categoryLabel": "العقيدة", "readTime": "٥ دقائق", "verse": "﴿ يَا بَنِي آدَمَ قَدْ أَنزَلْنَا عَلَيْكُمْ لِبَاسًا يُوَارِي سَوْآتِكُمْ وَرِيشًا وَلِبَاسُ التَّقْوَىٰ ذَٰلِكَ خَيْرٌ ﴾", "paragraphs": ["فطر الله المرأة على حب الجمال والتزين، والإسلام لم يحرم الزينة بل هذّبها وجعلها مصدر عزة وكرامة للمرأة المسلمة.", "الحجاب الشرعي ليس مجرد قطعة قماش، بل هو عبادة تعبّر عن طاعة الله، ورسالة وقار تحفظ للمرأة مكانتها.", "احرصي أن يكون لباسكِ ساتراً، فضفاضاً، أنيقاً بألوان هادئة تعكس صفاء روحكِ واعتزازكِ بهويتكِ."]}, {"id": "n-aq1", "title": "أوّل ما تعرفه القلوب: الله واحد", "summary": "التوحيد مش درس نحفظه، ده أول حاجة يعرفها القلب: إن ربك واحد، مفيش زيه ولا شريك له.", "categoryLabel": "العقيدة", "readTime": "٣ دقائق", "verse": "﴿قُلْ هُوَ ٱللَّهُ أَحَدٌ﴾ — سورة الإخلاص", "paragraphs": ["قبل أي عبادة، وقبل أي خطة، القلب محتاج يعرف ربنا. والسؤال الأول اللي بيسأله الإنسان في أي عمر: مين اللي خلقني وخلق السماوات والأرض؟ والجواب في كلمة واحدة: الله وحده.", "التوحيد يعني إن الله واحد في ربوبيته، مفيش خالق غيره ولا مدبّر معه؛ وواحد في ألوهيته، فما نعبد ولا ندعي ولا نستغيث إلا بيه؛ وواحد في أسمائه وصفاته، مفيش أحد يشبهه في كماله. الآية اللي بتلخّص ده كله سورة الإخلاص: ﴿قُلْ هُوَ ٱللَّهُ أَحَدٌ﴾.", "ولما يثبت في القلب إن الله واحد، الحياة تهدى: الخوف يقل، والطمع في الناس ينزل، والدعاء يبقى لواحد بس. ابدأي يومك بسؤال: أنا بعبد مين؟ لو الجواب واضح، باقي اليوم بيترتب عليه."]}, {"id": "n-aq2", "title": "أركان الإيمان الستة: خريطة القلب", "summary": "ستة أصول لو ثبتت في القلب، ما بقيت الحياة تتلخبط: الله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر.", "categoryLabel": "العقيدة", "readTime": "٣ دقائق", "verse": "«أَنْ تُؤْمِنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الْآخِرِ، وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ»", "paragraphs": ["لما سأل جبريلُ النبيَّ ﷺ عن الإيمان، أجابه بأصول ستة: أن تؤمن بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، وتؤمن بالقدر خيره وشره. ستة أصول بتشكّل خريطة كاملة للقلب.", "معنى الإيمان بالله: إنه الخالق المدبّر المستحق للعبادة وحده. والإيمان بالملائكة: إنهم خلق من نور ما يعصون الله. والكتب: إن الله أنزل الوحي على أنبيائه. والرسل: إن الله بعث من يبلّغ الناس. واليوم الآخر: إن فيه حساب وجزاء، فمش أي حاجة تفوت. والقدر: إن ما أصابك ما كان ليخطئك.", "لما الأصول دي تثبت، الواحدة ما بتسألش «ليه ده حصل لي؟» بنفس القلق، ولا بتربط راحتها بمزاج الناس. الخريطة الستة دي بتخليكي ماشية على طريق وأنتِ عارفة الاتجاه."]}, {"id": "n-aq3", "title": "لماذا نعبد الله؟ معنى العبودية في يومك", "summary": "العبادة مش شعائر بس؛ هي إن كل يومك يبقى لله: نيتك في الشغل، وصبرك في البيت، ولسانك مع الناس.", "categoryLabel": "العقيدة", "readTime": "٣ دقائق", "verse": "﴿وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ﴾ — سورة الذاريات: ٥٦", "paragraphs": ["الآية واضحة: خلقنا الله لعبادته. لكن العبادة في فهمنا بتبقى ضيقة: صلاة وصيام، وبعد كده باقي اليوم بره الحساب. والحقيقة إن العبادة اسم جامع لكل ما يحبه الله ويرضاه من قول وعمل.", "فالنية بتحوّل العادة عبادة: تسهيرك على ولادك، وترتيبك للبيت، ودراستك، وشغلك، وصدقك في الكلام، كل ده لو بنيّة القيام بالواجب وطلب الحلال، يبقى في الميزان.", "والإخلاص هو الشرط: العمل اللي بنعمله عشان رضا الله ما يحتاجش حد يشوفه. اسألي نفسك في آخر اليوم سؤال واحد: أنا عملت النهاردة كام حاجة وأنا عارفة إني بعملها لله؟"]}], "dawah": [{"id": "n-d1", "title": "الدين النصيحة: أوّل باب للدعوة", "summary": "الدعوة مش منبر؛ هي نصيحة صادقة لواحد قريب منك، بكلمة خفيفة ومحبة.", "categoryLabel": "الدعوة إلى الله", "readTime": "٣ دقائق", "verse": "«الدِّينُ النَّصِيحَةُ»", "paragraphs": ["قال النبي ﷺ: «الدِّينُ النَّصِيحَةُ» — رواه مسلم. والنصيحة معناها إرادة الخير للآخر: تشرحي له الحق وهو مستريح، مش تنتصري عليه في كلام.", "الدعوة لله مش محتاجة لقب ولا منصب. اللي عندها كلمة طيبة تبقى داعية في بيتها وشغلها ووسط صاحباتها. تعرفي صاحبة قصّرت في الصلاة؟ كلّمتها لوحدها بلطف، وذكرتها بالله من غير تقريع.", "وأهم شرط في النصيحة: ما تكونش أمام الناس. النصيحة في السر فيها رحمة وحفظ لماء الوجه. ابدأي النهاردة بواحدة: نصحتي واحدة لوجه الله، وكلمتك تكون خير أو تصمتِ."]}, {"id": "n-d2", "title": "بالقدوة قبل الكلام", "summary": "أقوى دعوة هي اللي الناس تشوفها فيك، مش تسمعها منك.", "categoryLabel": "الدعوة إلى الله", "readTime": "٣ دقائق", "verse": "«خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ»", "paragraphs": ["قال النبي ﷺ: «خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ» — رواه البخاري. وفي الحديث إن التعليم من أفضل الخير، لكن الشرط الأول: تعلّمي أنتِ الأول.", "اللي بتشوفه الناس منك أقوى من اللي بتقوليه. لو بيتك فيه ذكر، وأخلاقك مع أهلك فيها صبر، وصيامك مش سره في وشك، الناس هتسأل بنفسها: إيه سر الراحة دي؟", "احفظي حديثًا واحدًا الشهر ده، وعلّميه لولادك أو لصاحبة. كده بتجمعي بين التعلم والتعليم، والبركة بتجري على اللي حولك."]}, {"id": "n-d3", "title": "الكلمة الطيبة صدقة", "summary": "مش لازم خطبة ولا درس؛ كلمة طيبة واحدة قد تغيّر يوم إنسان.", "categoryLabel": "الدعوة إلى الله", "readTime": "٢ دقائق", "verse": "«الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ»", "paragraphs": ["قال النبي ﷺ: «الْكَلِمَةُ الطَّيِّبَةُ صَدَقَةٌ» — متفق عليه. يعني ما تستهونيش بالكلمة: «ربنا يكرمك»، «جزاكِ الله خيرًا»، «الله يبارك في أولادك» — كلها صدقة تجري.", "والابتسامة كمان: «تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ» — رواه الترمذي. ما فيش صدقة أرخص ولا أعظم أثر من وش ضاحك في يوم مزدحم.", "النهاردة جرّبي: كلمة طيبة للبواب، وللسواق، وللمرأة اللي بتشتغل معاك. وشوفي إزاي البيت أو الشغل بيبقى أخف لما لساننا يبقى أرحم."]}], "suhbah": [{"id": "n-s1", "title": "الصاحب ساحب: كيف تختارين صحبتك؟", "summary": "الصحبة مش رفاهية؛ هي اللي بتشدّك لفوق أو تسحبك لتحت، والاختيار مش سهل لكنه محسوب.", "categoryLabel": "الصحبة الصالحة", "readTime": "٣ دقائق", "verse": "«لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ»", "paragraphs": ["قال النبي ﷺ: «لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ» — متفق عليه. ده مقياس الصحبة الصالحة: صاحبة تحبي لها الخير زي ما بتحبي لنفسك.", "الصحبة الطيبة بتسأل عنك، وبتذكّرك بالله من غير منّة، وبتستر عليك، ومش بتخليكي تعملي حاجة بعدين تندمي عليها. والصحبة اللي تكلفك دينك، تخليكي تسوّفي الصلاة أو تكذبي أو تخاصمي أهلك، دي مش صحبة، دي حمل.", "اسألي نفسك: بعد ما أقابل فلانة، أنا أقرب لله ولا أبعد؟ ده الجواب الصادق. ولو لقيتِها بتبعدك، خفّفي براحة من غير قطع جفاء، ودوّري على صحبة تذكّرك بالله."]}, {"id": "n-s2", "title": "الصحبة في زمن الشاشات", "summary": "أغلب صحبتنا اليوم بقت في جروبات؛ ومحتاجة نفس الأدب: كلام خير أو سكوت.", "categoryLabel": "الصحبة الصالحة", "readTime": "٣ دقائق", "verse": "«مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ»", "paragraphs": ["قال النبي ﷺ: «مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ» — متفق عليه. والحديث ده بيحكم على الجروبات والكومنتات زي ما بيحكم على المجلس.", "في الشاشة بننسى إن الكلمة بتفضل. الرسالة بتتشير، والكومنت بيتقرأ بعد سنين، والغيبة في الجروب مش أخف من الغيبة في المجلس. ولو الكلام مش خير، فالسكوت عبادة.", "النهاردة جرّبي حاجة بسيطة: قبل ما تبعتي أي رسالة، اسألي نفسك: لو اتقرأت عليّ يوم القيامة، أرضاها؟ لو لأ، امسحيها. ده أدب الصحبة في زمن الشاشات."]}, {"id": "n-s3", "title": "حق الصحبة: النصيحة بلطف", "summary": "الصاحبة الصادقة تنصح، لكن نصيحتها بترحم مش بتجرح.", "categoryLabel": "الصحبة الصالحة", "readTime": "٢ دقائق", "verse": "«مَنْ لَا يَرْحَمُ لَا يُرْحَمُ»", "paragraphs": ["قال النبي ﷺ: «مَنْ لَا يَرْحَمُ لَا يُرْحَمُ» — متفق عليه. الرحمة أساس كل نصيحة ناجحة؛ لأن القلب اللي بيتجرح ما بيسمعش.", "لو شوفتِ صاحبتك بتغلط، ابدأي بالستر: كلّميها لوحدك، واذكري الخير اللي فيها قبل النصيحة، واختاري وقت هادي. النصيحة اللي هدفها الرحمة بتبني، واللي هدفها الانتصار بتهدّ.", "ولو نصحتِ وما سمعتش، ما تقطعيش الحبل: ادعي لها في غيابها، وارجعي تاني بلطف. النصيحة كلمة تُزرع، مش أمر يُفرض."]}], "tazkiyah": [{"id": "w1", "title": "كيف أرتب يومي مع القرآن وسط انشغال الدراسة والعمل؟", "summary": "خطوات عملية يسيرة تجعل القرآن رفيق يومكِ دون انقطاع أو فتور.", "categoryLabel": "تزكية النفس", "readTime": "٤ دقائق", "verse": "﴿ وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ ﴾", "paragraphs": ["كثيراً ما نبدأ بحماس كبير لقراءة جزء كامل يومياً، ثم ما يلبث أن ينقطع الورد مع أول اختبار أو ضغط عمل. السر الحقيقي في الاستمرار هو \"القليل الدائم\".", "أولاً: اربطي وردكِ بعبادة ثابتة لا تتغير، مثل قراءة صفحتين بعد صلاة الفجر مباشرة قبل الإمساك بالهاتف.", "ثانياً: اجعلي لكِ مصحفاً صغيراً في حقيبتكِ أو استثمري أوقات الانتظار والمواصلات في مراجعة ما تحفظين.", "ثالثاً: لا تكتفي بالقراءة السريعة؛ توقفي عند آية واحدة يومياً واسألي نفسكِ: ماذا تطلب مني هذه الآية اليوم؟"]}, {"id": "w3", "title": "اختيار الصحبة الصالحة في زمن التواصل الرقمي", "summary": "معايير الصديقة التي تأخذ بيدكِ إلى الله وتعينكِ على الثبات.", "categoryLabel": "تزكية النفس", "readTime": "٤ دقائق", "verse": "﴿ وَاصْبِرْ نَفْسَكَ مَعَ الَّذِينَ يَدْعُونَ رَبَّهُم بِالْغَدَاةِ وَالْعَشِيِّ يُرِيدُونَ وَجْهَهُ ﴾", "paragraphs": ["المرء على دين خليله؛ والصحبة الصالحة هي التي إذا نسيتِ ذكّرتكِ، وإذا ذكرتِ أعانتكِ، وإذا رأيتِها تذكرتِ الآخرة.", "ابحثي عن الأرواح النقية في حلقات القرآن والعمل التطوعي، واجعلي لكِ أثراً طيباً في محيطكِ بالكلمة اللينة والنصيحة الصادقة."]}]};
+var $ = function(id){ return document.getElementById(id); };
+var SEC = {"aqeedah": {"label": "العقيدة", "sub": "أساس القلب: التوحيد وأركان الإيمان"}, "dawah": {"label": "الدعوة إلى الله", "sub": "النصيحة والقدوة والكلمة الطيبة"}, "suhbah": {"label": "الصحبة الصالحة", "sub": "كيف تختارين صحبتك وتحفظينها"}, "tazkiyah": {"label": "تزكية النفس", "sub": "ترتيب اليوم مع القرآن وسط الانشغال"}};
+var cur = 'home';
+function show(name){
+  ['home','list','read'].forEach(function(k){ var e=$('s-'+k); if(e) e.classList.add('hidden'); });
+  var t=$('s-'+name); if(t){ t.classList.remove('hidden'); t.classList.add('fade'); }
+  cur = name;
+}
+function setTop(title, sub){
+  $('topttl').innerHTML = '<h1>'+title+'</h1>'+(sub?'<p>'+sub+'</p>':'');
+}
+function youthBack(){
+  if(cur === 'home'){ try{ if(history.length>1) history.back(); else location.href='index.html'; }catch(e){ location.href='index.html'; } return; }
+  setTop('مسار النور','خطوات النور — مسار الشابات');
+  show('home');
+}
+function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];}); }
+function go(sec){
+  var meta = SEC[sec] || {label:'', sub:''};
+  setTop(meta.label, meta.sub);
+  var items = DATA[sec] || [];
+  var h = '';
+  items.forEach(function(a,i){
+    h += '<button class="row" onclick="openArticle(\''+sec+'\','+i+')"><span class="num">'+ar(i+1)+'</span>'
+      + '<span class="t"><b>'+a.title+'</b><span>'+a.summary+'</span></span></button>';
+  });
+  $('list-body').innerHTML = h;
+  show('list');
+}
+function openArticle(sec,i){
+  var a = DATA[sec][i];
+  var rt = (a.readTime||'').replace(/[٠-٩]/g, function(d){ return '٠١٢٣٤٥٦٧٨٩'.indexOf(d); });
+  var showRt = rt && parseInt(rt,10) > 0;
+  var h = '<h2>'+a.title+'</h2><div class="meta">'+a.categoryLabel+(showRt?' · '+a.readTime:'')+'</div>';
+  if(a.verse) h += '<div class="verse">'+a.verse+'</div>';
+  (a.paragraphs||[]).forEach(function(p){ h += '<p>'+p+'</p>'; });
+  $('read-body').innerHTML = h;
+  setTop(a.categoryLabel || 'قراءة', a.title);
+  show('read');
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
