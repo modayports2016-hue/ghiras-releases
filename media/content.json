@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "updated": "2026-12-18",
  "base": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/main/media/",
  "stories": [
@@ -172,8 +172,8 @@
     "اللعب ليس عدوًّا. لكن الوقت أمانة، ومن يحفظ وقته يصنع حلمه بيده. قال زياد: «سألعب بعد واجبي، وحين يرنّ المنبّه سأتوقّف.»"
    ],
    "date": "2026-12-18",
-   "cover": "media/gawla-akhira-cover.png",
-   "video": "media/gawla-akhira.mp4"
+   "cover": "gawla-akhira-cover.png",
+   "video": "gawla-akhira.mp4"
   }
  ],
  "workbooks": [
