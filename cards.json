@@ -1,8 +1,63 @@
 {
-  "version": 10,
-  "batch": "bag-2026-12-17",
-  "updated": "2026-12-17",
+  "version": 11,
+  "batch": "bag-2026-12-18",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "id": "d9-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-18",
+      "badge": "غراس التربوية",
+      "quote": "﴿أَمْ يَحْسُدُونَ النَّاسَ عَلَى مَا آتَاهُمُ اللَّهُ مِنْ فَضْلِهِ﴾ (النساء ٥٤)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-01-a4.pdf"
+    },
+    {
+      "id": "d9-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-18",
+      "badge": "غراس التربوية",
+      "quote": "الحاسد المبغض للنعمة على من أنعم الله عليه بها ظالم معتد",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-02-a4.pdf"
+    },
+    {
+      "id": "d9-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-18",
+      "badge": "غراس التربوية",
+      "quote": "﴿وَمِنْ شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾ (الفلق ٥)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-03-a4.pdf"
+    },
+    {
+      "id": "d9-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-18",
+      "badge": "غراس التربوية",
+      "quote": "أعمال القلوب يؤاخذ عليها الإنسان",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-04-a4.pdf"
+    },
+    {
+      "id": "d9-05",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-18",
+      "badge": "غراس التربوية",
+      "quote": "﴿لَا تَقْصُصْ رُؤْيَاكَ عَلَى إِخْوَتِكَ فَيَكِيدُوا لَكَ كَيْدًا﴾ (يوسف ٥)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-05-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-18/bag-18-05-a4.pdf"
+    },
     {
       "id": "d8-01",
       "type": "بطاقة",
