@@ -146,12 +146,15 @@
       if(this.dataset.act==='night'){ screenEl.classList.toggle('night');
         SFX[screenEl.classList.contains('night')?'night':'day'](); return; }
       if(this.dataset.name==='خطوات النور'){ SFX.tap(); location.href='noor.html'; return; }
+      if(this.dataset.name==='بودكاست وصوتيات'){ SFX.tap(); location.href='podcast.html'; return; }
       SFX[this.dataset.name==='البحث'?'search':'tap'](); say(this.dataset.name);
     });
   });
   document.querySelectorAll('.pcard').forEach(function(b){
     b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') SFX.hover(); });
-    b.addEventListener('click',function(){ SFX.tap(); say(this.dataset.name); });
+    b.addEventListener('click',function(){
+      if(this.dataset.name==='متابعة الاستماع'){ SFX.tap(); location.href='podcast.html'; return; }
+      SFX.tap(); say(this.dataset.name); });
   });
 })();
 </script>
