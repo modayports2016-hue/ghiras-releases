@@ -1,86 +1,126 @@
 {
- "version": 14,
- "updated": "2026-12-15T21:19:29+02:00",
- "items": [
-  {
-   "id": "nafs-namat",
-   "title": "على نفس النمط في نظري",
-   "body": "لا توجد فتاة تستحق أن أغار منها، سوى تلك التي زاد إيمانها واحتشامها عني، وتقرّبت إلى الله أكثر مني!",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-nafs-namat.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "la-tantazir",
-   "title": "لا تنتظر حتى تتفرغ لآخرتك",
-   "body": "الأشغال لا تنتهي، والفراغ الذي نرجوه قد لا يأتي. فلا تجعلي طاعتك مؤجّلة إلى حين الفراغ، بل اجعليها جزءًا من يومك مهما ازدحمت تفاصيله؛ فالدنيا تمضي، والأعمار تنقضي، وما يبقى هو العمل الصالح.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-tantazir.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "la-takilni",
-   "title": "اللهم لا تكلني إلى نفسي",
-   "body": "اللهم لا تكلني إلى عبّادك، ولا إلى نفسي، ولكن كلني إليك؛ فأنت الراحم الرحيم، القادر القدير، الذي إذا أراد شيئًا فإنما يقول له كن.. فيكون.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-takilni.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "istighfar",
-   "title": "الاستغفار.. نجاة المستغفرين، وراحة القلوب المثقلة",
-   "body": "الاستغفار نجاة المستغفرين وراحة القلوب المثقلة. الورد اليومي: ١٠٠٠ استغفار، فمن لها؟ أحسن الله إليك، وتقبل الله منا ومنكم صالح الأعمال.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/istighfar3.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "kan-malazan",
-   "title": "كن ملاذًا آمنًا لإخوانك",
-   "body": "كُن ذلك القلب الذي يجدون عنده سعةً حين تضيق بهم الدنيا، وتلك الأذن التي تُحسن الاستماع دون ملل. فما أجمل أن تكون سببًا في طمأنينة قلب أرهقته الحياة، وأن يجدك الله ثِقَةً لمن يلجأ إليك!",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/kan-malazan.jpg",
-   "date": "2026-12-14",
-   "category": "خواطر"
-  },
-  {
-   "id": "wird-salah-nabi",
-   "title": "وردنا اليوم: الصلاة على النبي ﷺ",
-   "body": "١٠٠٠ مرة في يومك. قال تعالى: ﴿إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾ (الأحزاب: ٥٦).",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/wird-salah-nabi.jpg",
-   "date": "2026-12-14",
-   "category": "أذكار"
-  },
-  {
-   "id": "wird-zidi",
-   "title": "ورد اليوم: زيدي ولا تتوقفي",
-   "body": "ركعتان من قيام الليل، والاستغفار والصلاة على النبي ﷺ من ١٠٠ إلى ١٠٠٠ مرة، ومحافظة على أذكار الصلاة من غير تفريط.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/wird-zidi.jpg",
-   "date": "2026-12-14",
-   "category": "ورد"
-  },
-  {
-   "id": "app-easy",
-   "title": "تطبيق سهل في تليفونك",
-   "body": "وردك من القرآن والأذكار، والفتاوى المهمة بصوت الشيخ عصام جاد، وصلاتك وصيامك، وكل ده على قدر طاقتك.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/app-easy.jpg",
-   "date": "2026-12-14",
-   "category": "التطبيق"
-  },
-  {
-   "id": "tahleya-04",
-   "title": "لذة المناجاة مع الله — الاستعداد لرمضان (٤)",
-   "body": "نواصل رحلتنا في تصفية القلوب وتهيئتها لشهر الخير. المناجاة سرّ حياة القلب: خلوة، وحديث بسيط مع الله، ونصيب ثابت من القرآن.",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/tahleya-04-monajat.jpg",
-   "date": "2026-12-15",
-   "category": "مسارات"
-  },
-  {
-   "id": "tahleya-05",
-   "title": "إيّاك أن تنسب تيسير الأمور لنفسك",
-   "body": "",
-   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/tahleya-05-taysir-al-omour.jpg",
-   "date": "2026-12-15",
-   "category": "بوستات دعوية"
-  }
- ]
+  "version": 15,
+  "updated": "2026-12-18",
+  "items": [
+    {
+      "id": "post-istiqama",
+      "title": "الاستقامة",
+      "body": "الاستقامة ليست أن تكون معصومًا من الخطأ، بل أن يكون قلبك كلما مال.. عاد، وكلما تعثر.. استغفر ونهض.\n\nهي طمأنينة تسكن الروح حين تختار رضا الله على هوى النفس، وثباتٌ يُنير دربك مهما اشتدت العواصف.\n\nاللهم ارزقنا قلبًا لا يميل عن طاعتك، وخطواتٍ ثابتةً إليك حتى نلقاك.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-01-istiqama.jpg",
+      "date": "2026-12-18",
+      "category": "خواطر"
+    },
+    {
+      "id": "post-dua-aqdar",
+      "title": "الدعاء يغيّر الأقدار",
+      "body": "في لحظات الضيق، حين تضيق بك السبل وتظن أن الأبواب قد أُغلقت، تذكّر أن باب السماء لا يُغلق أبدًا.\n\nالدعاء ليس مجرد كلمات نرددها، بل هو صلة بالله، ويقين بأن الأمر كله بيده، وأن المستحيل في حسابات البشر، هيّن يسير بـ«كن فيكون».\n\nارفع حاجاتك، أمنياتك، ومخاوفك إلى الله، واترك التدبير لمن بيده ملكوت كل شيء.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-02-dua-yughayyir-al-aqdar.jpg",
+      "date": "2026-12-18",
+      "category": "خواطر"
+    },
+    {
+      "id": "post-asrar-dua",
+      "title": "أسرار الدعاء",
+      "body": "لا تستهن بدعوة ترفعها في جوف الليل، أو همسة تخرج من قلب منكسر في سجدة..\n\nقد تتأخر الإجابة لحكمة يعلمها الله، لكن تأكد أن الله لا يرد يدًا ارتفعت إليه بصدق، فإما أن يعطيك ما سألت، أو يصرف عنك من السوء مثله، أو يدخرها لك أجرًا عظيمًا في الآخرة.\n\nألحّ في دعائك، فالله يحب العبد اللحوح.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-03-asrar-al-dua.jpg",
+      "date": "2026-12-18",
+      "category": "خواطر"
+    },
+    {
+      "id": "post-nimal-abd",
+      "title": "نِعْمَ العَبْدُ إِنَّهُ أَوَّابُ",
+      "body": "",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-04-nimal-abd.jpg",
+      "date": "2026-12-18",
+      "category": "خواطر"
+    },
+    {
+      "id": "post-qiyam-layl",
+      "title": "قيام الليل",
+      "body": "غالية، لو يومك كان طويل وتعبانة، مفيش أريح لقلبك من ركعتين قيام ليل.\n\nتفضفضي فيه لربنا بكل اللي في قلبك.. قومي اتوضي وصلي ولو ركعة وتر قبل الفجر، ربنا يجبر خاطرك ويرزقك راحة البال.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-05-qiyam-al-layl.jpg",
+      "date": "2026-12-18",
+      "category": "خواطر"
+    },
+    {
+      "id": "nafs-namat",
+      "title": "على نفس النمط في نظري",
+      "body": "لا توجد فتاة تستحق أن أغار منها، سوى تلك التي زاد إيمانها واحتشامها عني، وتقرّبت إلى الله أكثر مني!",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-nafs-namat.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "la-tantazir",
+      "title": "لا تنتظر حتى تتفرغ لآخرتك",
+      "body": "الأشغال لا تنتهي، والفراغ الذي نرجوه قد لا يأتي. فلا تجعلي طاعتك مؤجّلة إلى حين الفراغ، بل اجعليها جزءًا من يومك مهما ازدحمت تفاصيله؛ فالدنيا تمضي، والأعمار تنقضي، وما يبقى هو العمل الصالح.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-tantazir.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "la-takilni",
+      "title": "اللهم لا تكلني إلى نفسي",
+      "body": "اللهم لا تكلني إلى عبّادك، ولا إلى نفسي، ولكن كلني إليك؛ فأنت الراحم الرحيم، القادر القدير، الذي إذا أراد شيئًا فإنما يقول له كن.. فيكون.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/khawater-la-takilni.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "istighfar",
+      "title": "الاستغفار.. نجاة المستغفرين، وراحة القلوب المثقلة",
+      "body": "الاستغفار نجاة المستغفرين وراحة القلوب المثقلة. الورد اليومي: ١٠٠٠ استغفار، فمن لها؟ أحسن الله إليك، وتقبل الله منا ومنكم صالح الأعمال.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/istighfar3.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "kan-malazan",
+      "title": "كن ملاذًا آمنًا لإخوانك",
+      "body": "كُن ذلك القلب الذي يجدون عنده سعةً حين تضيق بهم الدنيا، وتلك الأذن التي تُحسن الاستماع دون ملل. فما أجمل أن تكون سببًا في طمأنينة قلب أرهقته الحياة، وأن يجدك الله ثِقَةً لمن يلجأ إليك!",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/kan-malazan.jpg",
+      "date": "2026-12-14",
+      "category": "خواطر"
+    },
+    {
+      "id": "wird-salah-nabi",
+      "title": "وردنا اليوم: الصلاة على النبي ﷺ",
+      "body": "١٠٠٠ مرة في يومك. قال تعالى: ﴿إِنَّ اللَّهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا﴾ (الأحزاب: ٥٦).",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/wird-salah-nabi.jpg",
+      "date": "2026-12-14",
+      "category": "أذكار"
+    },
+    {
+      "id": "wird-zidi",
+      "title": "ورد اليوم: زيدي ولا تتوقفي",
+      "body": "ركعتان من قيام الليل، والاستغفار والصلاة على النبي ﷺ من ١٠٠ إلى ١٠٠٠ مرة، ومحافظة على أذكار الصلاة من غير تفريط.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/wird-zidi.jpg",
+      "date": "2026-12-14",
+      "category": "ورد"
+    },
+    {
+      "id": "app-easy",
+      "title": "تطبيق سهل في تليفونك",
+      "body": "وردك من القرآن والأذكار، والفتاوى المهمة بصوت الشيخ عصام جاد، وصلاتك وصيامك، وكل ده على قدر طاقتك.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/app-easy.jpg",
+      "date": "2026-12-14",
+      "category": "التطبيق"
+    },
+    {
+      "id": "tahleya-04",
+      "title": "لذة المناجاة مع الله — الاستعداد لرمضان (٤)",
+      "body": "نواصل رحلتنا في تصفية القلوب وتهيئتها لشهر الخير. المناجاة سرّ حياة القلب: خلوة، وحديث بسيط مع الله، ونصيب ثابت من القرآن.",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/tahleya-04-monajat.jpg",
+      "date": "2026-12-15",
+      "category": "مسارات"
+    },
+    {
+      "id": "tahleya-05",
+      "title": "إيّاك أن تنسب تيسير الأمور لنفسك",
+      "body": "",
+      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/tahleya-05-taysir-al-omour.jpg",
+      "date": "2026-12-15",
+      "category": "بوستات دعوية"
+    }
+  ]
 }
