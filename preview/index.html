@@ -50,18 +50,6 @@
     background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045) 46%,rgba(0,0,0,.16));
     box-shadow:0 10px 22px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .18s}
   .pcard:active{transform:scale(.985)}
-  #screen.night .qcard{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.03) 46%,rgba(0,0,0,.24))}
-  .qgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:0 0 12px}
-  .qcard{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
-    padding:10px 6px;border-radius:18px;border:1px solid rgba(232,200,116,.34);cursor:pointer;
-    background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.045) 46%,rgba(0,0,0,.16));
-    box-shadow:0 8px 18px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.16);transition:transform .18s}
-  .qcard:active{transform:scale(.97)}
-  .qic{width:34px;height:34px;border-radius:11px;display:flex;align-items:center;justify-content:center;
-    background:linear-gradient(180deg,rgba(232,200,116,.30),rgba(201,162,39,.14));border:1px solid rgba(232,200,116,.45);
-    box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
-  .qic svg{width:18px;height:18px;stroke:#3a2f12;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-  .qt{font-size:11px;font-weight:700;color:#f7ecc9;line-height:1.2;text-align:center}
   .pic{width:46px;height:46px;border-radius:14px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
     background:linear-gradient(180deg,rgba(232,200,116,.30),rgba(201,162,39,.14));border:1px solid rgba(232,200,116,.45);color:#3a2f12}
   .pic svg{width:23px;height:23px;stroke:#3a2f12;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
@@ -130,18 +118,6 @@
       <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
     </button>
 
-
-    <div class="qgrid">
-      <button class="qcard" data-name="إشراقة اليوم"><span class="qic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 12H2M22 12h-2.2M5.6 5.6 4.1 4.1M19.9 19.9l-1.5-1.5M18.4 5.6l1.5-1.5M4.1 19.9l1.5-1.5"/></svg></span><span class="qt">إشراقة اليوم</span></button>
-      <button class="qcard" data-name="الأناشيد"><span class="qic"><svg viewBox="0 0 24 24"><path d="M9 18V6.5l10-2v11"/><circle cx="6.5" cy="18" r="2.6"/><circle cx="16.5" cy="15.5" r="2.6"/></svg></span><span class="qt">الأناشيد</span></button>
-      <button class="qcard" data-name="الكتاب الملوّن"><span class="qic"><svg viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.4 0 2-.9 2-1.9 0-1.3-1.1-1.6-1.1-2.6 0-.9.8-1.6 1.8-1.6h1.6a4.2 4.2 0 0 0 4.2-4.2c0-3.6-3.7-6.7-8.5-6.7Z"/><circle cx="8" cy="10" r="1.1"/><circle cx="12" cy="7.6" r="1.1"/><circle cx="15.8" cy="10.4" r="1.1"/></svg></span><span class="qt">الكتاب الملوّن</span></button>
-      <button class="qcard" data-name="بطاقة الاختبار"><span class="qic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.6 2.3c-.7.4-1.2 1-1.2 1.8v.3"/><path d="M12 17.2h.01"/></svg></span><span class="qt">بطاقة الاختبار</span></button>
-      <button class="qcard" data-name="القصص"><span class="qic"><svg viewBox="0 0 24 24"><path d="M12 6.5C10.6 5 8.6 4.3 6.5 4.3H4v13.4h2.5c2.1 0 4.1.7 5.5 2.2 1.4-1.5 3.4-2.2 5.5-2.2H20V4.3h-2.5c-2.1 0-4.1.7-5.5 2.2Z"/><path d="M12 6.5v13.4"/></svg></span><span class="qt">القصص</span></button>
-      <button class="qcard" data-name="الفتاوى"><span class="qic"><svg viewBox="0 0 24 24"><path d="M12 4v15.5M6.5 19.5h11M4.5 8.5h15"/><path d="M4.5 8.5 2 14.2h5L4.5 8.5ZM19.5 8.5 17 14.2h5l-2.5-5.7Z"/></svg></span><span class="qt">الفتاوى</span></button>
-      <button class="qcard" data-name="الفيديوهات"><span class="qic"><svg viewBox="0 0 24 24"><rect x="2.6" y="6" width="13" height="12" rx="2.4"/><path d="M15.6 11.2 21.4 8v8l-5.8-3.2Z"/></svg></span><span class="qt">الفيديوهات</span></button>
-      <button class="qcard" data-name="الأذكار"><span class="qic"><svg viewBox="0 0 24 24"><path d="M12 20.2S3.8 15.6 3.8 9.9A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 8.2 2.3c0 5.7-8.2 10.3-8.2 10.3Z"/></svg></span><span class="qt">الأذكار</span></button>
-      <button class="qcard" data-name="الأذان"><span class="qic"><svg viewBox="0 0 24 24"><path d="M18 16.2H6l1.2-1.8v-4a4.8 4.8 0 0 1 9.6 0v4l1.2 1.8Z"/><path d="M10.2 19.2a2 2 0 0 0 3.6 0"/></svg></span><span class="qt">الأذان</span></button>
-    </div>
     <div class="orn"><span></span><i></i><span class="r"></span></div>
   </div>
 </div>
@@ -173,10 +149,6 @@
       if(this.dataset.name==='بودكاست وصوتيات'){ SFX.tap(); location.href='podcast.html'; return; }
       SFX[this.dataset.name==='البحث'?'search':'tap'](); say(this.dataset.name);
     });
-  });
-  document.querySelectorAll('.qcard').forEach(function(b){
-    b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') SFX.hover(); });
-    b.addEventListener('click',function(){ SFX.tap(); say(this.dataset.name); });
   });
   document.querySelectorAll('.pcard').forEach(function(b){
     b.addEventListener('pointerenter',function(e){ if(e.pointerType==='mouse') SFX.hover(); });
