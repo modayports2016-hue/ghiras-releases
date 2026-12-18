@@ -1,12 +1,12 @@
 {
-  "version": 15,
+  "version": 16,
   "updated": "2026-12-18",
   "items": [
     {
       "id": "post-istiqama",
       "title": "الاستقامة",
       "body": "الاستقامة ليست أن تكون معصومًا من الخطأ، بل أن يكون قلبك كلما مال.. عاد، وكلما تعثر.. استغفر ونهض.\n\nهي طمأنينة تسكن الروح حين تختار رضا الله على هوى النفس، وثباتٌ يُنير دربك مهما اشتدت العواصف.\n\nاللهم ارزقنا قلبًا لا يميل عن طاعتك، وخطواتٍ ثابتةً إليك حتى نلقاك.",
-      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-01-istiqama.jpg",
+      "image": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/audio/audio/posts/post-01-istiqama.jpg",
       "date": "2026-12-18",
       "category": "خواطر"
     },
@@ -14,7 +14,7 @@
       "id": "post-dua-aqdar",
       "title": "الدعاء يغيّر الأقدار",
       "body": "في لحظات الضيق، حين تضيق بك السبل وتظن أن الأبواب قد أُغلقت، تذكّر أن باب السماء لا يُغلق أبدًا.\n\nالدعاء ليس مجرد كلمات نرددها، بل هو صلة بالله، ويقين بأن الأمر كله بيده، وأن المستحيل في حسابات البشر، هيّن يسير بـ«كن فيكون».\n\nارفع حاجاتك، أمنياتك، ومخاوفك إلى الله، واترك التدبير لمن بيده ملكوت كل شيء.",
-      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-02-dua-yughayyir-al-aqdar.jpg",
+      "image": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/audio/audio/posts/post-02-dua-yughayyir-al-aqdar.jpg",
       "date": "2026-12-18",
       "category": "خواطر"
     },
@@ -22,7 +22,7 @@
       "id": "post-asrar-dua",
       "title": "أسرار الدعاء",
       "body": "لا تستهن بدعوة ترفعها في جوف الليل، أو همسة تخرج من قلب منكسر في سجدة..\n\nقد تتأخر الإجابة لحكمة يعلمها الله، لكن تأكد أن الله لا يرد يدًا ارتفعت إليه بصدق، فإما أن يعطيك ما سألت، أو يصرف عنك من السوء مثله، أو يدخرها لك أجرًا عظيمًا في الآخرة.\n\nألحّ في دعائك، فالله يحب العبد اللحوح.",
-      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-03-asrar-al-dua.jpg",
+      "image": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/audio/audio/posts/post-03-asrar-al-dua.jpg",
       "date": "2026-12-18",
       "category": "خواطر"
     },
@@ -30,7 +30,7 @@
       "id": "post-nimal-abd",
       "title": "نِعْمَ العَبْدُ إِنَّهُ أَوَّابُ",
       "body": "",
-      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-04-nimal-abd.jpg",
+      "image": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/audio/audio/posts/post-04-nimal-abd.jpg",
       "date": "2026-12-18",
       "category": "خواطر"
     },
@@ -38,7 +38,7 @@
       "id": "post-qiyam-layl",
       "title": "قيام الليل",
       "body": "غالية، لو يومك كان طويل وتعبانة، مفيش أريح لقلبك من ركعتين قيام ليل.\n\nتفضفضي فيه لربنا بكل اللي في قلبك.. قومي اتوضي وصلي ولو ركعة وتر قبل الفجر، ربنا يجبر خاطرك ويرزقك راحة البال.",
-      "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/post-05-qiyam-al-layl.jpg",
+      "image": "https://raw.githubusercontent.com/modayports2016-hue/ghiras-releases/audio/audio/posts/post-05-qiyam-al-layl.jpg",
       "date": "2026-12-18",
       "category": "خواطر"
     },
