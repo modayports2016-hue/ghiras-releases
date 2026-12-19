@@ -1,8 +1,63 @@
 {
-  "version": 11,
-  "batch": "bag-2026-12-18",
-  "updated": "2026-12-18",
+  "version": 12,
+  "batch": "bag-2026-12-19",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "id": "d10-01",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-19",
+      "badge": "غراس التربوية",
+      "quote": "الحسد مرض من أمراض النفس، وهو مرض غالب، فلا يخلص منه إلا القليل",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-01-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-01-a4.pdf"
+    },
+    {
+      "id": "d10-02",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-19",
+      "badge": "غراس التربوية",
+      "quote": "ما خلا جسد من حسد، لكن اللئيم يبديه والكريم يخفيه",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-02-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-02-a4.pdf"
+    },
+    {
+      "id": "d10-03",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-19",
+      "badge": "غراس التربوية",
+      "quote": "دب إليكم داء الأمم قبلكم: الحسد والبغضاء، وهي الحالقة، لا أقول تحلق الشعر ولكن تحلق الدين (رواه الترمذي)",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-03-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-03-a4.pdf"
+    },
+    {
+      "id": "d10-04",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-19",
+      "badge": "غراس التربوية",
+      "quote": "قال الحسن البصري: الحسد في صدرك لا يضرك ما لم تعد به يدًا ولسانًا",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-04-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-04-a4.pdf"
+    },
+    {
+      "id": "d10-05",
+      "type": "بطاقة",
+      "batch": "bag-2026-12-19",
+      "badge": "غراس التربوية",
+      "quote": "من وجد في نفسه حسدًا لغيره فعليه أن يستعمل معه التقوى والصبر",
+      "sub": "",
+      "source": "",
+      "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-05-share.png",
+      "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-19/bag-19-05-a4.pdf"
+    },
     {
       "id": "d9-01",
       "type": "بطاقة",
