@@ -1,7 +1,7 @@
 {
- "version": 13,
+ "version": 14,
  "batch": "bag-2026-12-20",
- "updated": "2026-12-20T07:25:00+02:00",
+ "updated": "2026-12-20T09:28:00+02:00",
  "items": [
   {
    "id": "d11-01",
@@ -41,9 +41,9 @@
    "type": "بطاقة",
    "batch": "bag-2026-12-20",
    "badge": "غراس التربوية",
-   "quote": "إياكم والشح، فإنه أهلك من كان قبلكم (متفق عليه)",
+   "quote": "واتقوا الشح، فإن الشح أهلك من كان قبلكم (رواه مسلم ٢٥٧٨)",
    "sub": "",
-   "source": "",
+   "source": "صحيح مسلم ٢٥٧٨",
    "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-20/bag-20-04-share.png",
    "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-20/bag-20-04-a4.pdf"
   },
