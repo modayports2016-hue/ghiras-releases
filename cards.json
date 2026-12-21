@@ -1,8 +1,63 @@
 {
- "version": 14,
- "batch": "bag-2026-12-20",
- "updated": "2026-12-20T09:28:00+02:00",
+ "version": 15,
+ "batch": "bag-2026-12-21",
+ "updated": "2026-12-21T07:22:00+02:00",
  "items": [
+  {
+   "id": "d12-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-21",
+   "badge": "غراس التربوية",
+   "quote": "البخل والحسد مرضان في القلب، يوجبان بغض النفس لما ينفعها",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-01-a4.pdf"
+  },
+  {
+   "id": "d12-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-21",
+   "badge": "غراس التربوية",
+   "quote": "الحسد يقترن بالحقد والغضب، ثم يأتي العدوان والبغي",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-02-a4.pdf"
+  },
+  {
+   "id": "d12-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-21",
+   "badge": "غراس التربوية",
+   "quote": "العشق من الأمراض التي تفسد دين صاحبها وعرضه، ثم قد تفسد عقله ثم جسمه",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-03-a4.pdf"
+  },
+  {
+   "id": "d12-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-21",
+   "badge": "غراس التربوية",
+   "quote": "العشق في العرف إنما يستعمل في محبة امرأة أو صبي، لا في محبة الأهل والمال والجاه",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-04-a4.pdf"
+  },
+  {
+   "id": "d12-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-21",
+   "badge": "غراس التربوية",
+   "quote": "وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنِ الْهَوَىٰ * فَإِنَّ الْجَنَّةَ هِيَ الْمَأْوَىٰ (سورة النازعات ٤٠–٤١)",
+   "sub": "",
+   "source": "القرآن الكريم",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-21/bag-21-05-a4.pdf"
+  },
   {
    "id": "d11-01",
    "type": "بطاقة",
