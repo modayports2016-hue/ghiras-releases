@@ -1,7 +1,7 @@
 {
- "version": 15,
+ "version": 16,
  "batch": "bag-2026-12-21",
- "updated": "2026-12-21T07:22:00+02:00",
+ "updated": "2026-12-21T11:19:00+02:00",
  "items": [
   {
    "id": "d12-01",
@@ -107,9 +107,9 @@
    "type": "بطاقة",
    "batch": "bag-2026-12-20",
    "badge": "غراس التربوية",
-   "quote": "الحسد يأكل الحسنات كما تأكل النار الحطب (رواه أبو داود)",
+   "quote": "الحسد يأكل الحسنات كما تأكل النار الحطب (رواه أبو داود، ضعيف، ضعفه الألباني)",
    "sub": "",
-   "source": "",
+   "source": "سنن أبي داود؛ ضعيف، ضعفه الألباني",
    "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-20/bag-20-05-share.png",
    "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-20/bag-20-05-a4.pdf"
   },
