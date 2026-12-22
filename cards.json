@@ -1,8 +1,63 @@
 {
- "version": 16,
- "batch": "bag-2026-12-21",
- "updated": "2026-12-21T11:19:00+02:00",
+ "version": 17,
+ "batch": "bag-2026-12-22",
+ "updated": "2026-12-22T07:28:00+02:00",
  "items": [
+  {
+   "id": "d13-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-22",
+   "badge": "غراس التربوية",
+   "quote": "القلب إنما خُلق لأجل حب الله تعالى",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-01-a4.pdf"
+  },
+  {
+   "id": "d13-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-22",
+   "badge": "غراس التربوية",
+   "quote": "كل مولود يولد على الفطرة، فأبواه يهودانه أو ينصرانه أو يمجسانه (متفق عليه)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-02-a4.pdf"
+  },
+  {
+   "id": "d13-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-22",
+   "badge": "غراس التربوية",
+   "quote": "الرسل بعثوا لتقرير الفطرة وتكميلها، لا لتغيير الفطرة وتحويلها",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-03-a4.pdf"
+  },
+  {
+   "id": "d13-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-22",
+   "badge": "غراس التربوية",
+   "quote": "القلب المنيب إلى الله الخائف منه فيه صارِفان يصرفانه عن العشق: إنابته إلى الله ومحبته له، وخوفه من الله",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-04-a4.pdf"
+  },
+  {
+   "id": "d13-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-22",
+   "badge": "غراس التربوية",
+   "quote": "فإذا كان الله أحب إلى العبد من كل شيء وأخوف عنده من كل شيء لم يحصل معه عشق ولا مزاحمة",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22/bag-22-05-a4.pdf"
+  },
   {
    "id": "d12-01",
    "type": "بطاقة",
