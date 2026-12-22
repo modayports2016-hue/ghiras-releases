@@ -1,62 +1,72 @@
 {
- "version": 18,
+ "version": 19,
  "batch": "bag-2026-12-22",
- "updated": "2026-12-22T14:57:00+02:00",
+ "updated": "2026-12-22T15:50:00+02:00",
  "items": [
   {
    "id": "daf-01",
    "type": "بطاقة",
    "batch": "bag-2026-12-22-daf2",
-   "badge": "دفء البيوت",
+   "badge": "بيت دافئ",
    "quote": "من محنةٍ إلى منحة — قد يمرّ المرءُ بفترةٍ يظنّها محنةً خالصة: يشتكي، ويتعب، ويحاسب نفسه. ثم يكتشف أنها كانت منحةً في ثوب محنة: أيقظته من غفلة، وعرّفته ما ينقص بيته، وأعادته إلى أهله بقلبٍ أرقّ. ما يوقظك خيرٌ مما يُنسيك. اجعل ما مررت به بداية رجوع، لا نهاية طريق.",
    "sub": "",
    "source": "",
    "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-01-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-01-a4.pdf"
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-01-a4.pdf",
+   "shelf": "بيت دافئ",
+   "bab": "mothers"
   },
   {
    "id": "daf-02",
    "type": "بطاقة",
    "batch": "bag-2026-12-22-daf2",
-   "badge": "دفء البيوت",
+   "badge": "بيت دافئ",
    "quote": "الدفءُ الذي يبرد — الدفءُ في البيوت لا يختفي بغتةً، لكنه يبرد. يبرد حين يقلّ الكلام، ويطول الصمت، ويجلس كلٌّ في زاويته. ولا يشعر أحدٌ بالبرودة في يومها الأول؛ يشعرون بها بعد سنين، حين يبحثون عن شيء كان بينهم فلا يجدونه.",
    "sub": "",
    "source": "",
    "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-02-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-02-a4.pdf"
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-02-a4.pdf",
+   "shelf": "بيت دافئ",
+   "bab": "mothers"
   },
   {
    "id": "daf-03",
    "type": "بطاقة",
    "batch": "bag-2026-12-22-daf2",
-   "badge": "دفء البيوت",
+   "badge": "بيت دافئ",
    "quote": "البيوتُ لا تُهدَم في يوم — البيتُ لا يُهدَم في يوم، بل يتباعد أهله شيئًا فشيئًا: كلمةٌ تُؤجَّل، وجلسةٌ تُلغى، وهاتفٌ يحتلّ مكان الحديث. وكذلك يُعمَر: كلمةٌ تُقال، وجلسةٌ لا تُلغى، ويدٌ تُمسك.",
    "sub": "",
    "source": "",
    "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-03-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-03-a4.pdf"
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-03-a4.pdf",
+   "shelf": "بيت دافئ",
+   "bab": "mothers"
   },
   {
    "id": "daf-04",
    "type": "بطاقة",
    "batch": "bag-2026-12-22-daf2",
-   "badge": "دفء البيوت",
+   "badge": "بيت دافئ",
    "quote": "«أنا أحتاج» لا «أنتِ لا تفعلين» — أكثرُ ما يُبعد القلوبَ أن تُقال الحاجةُ في صورة عتاب. «أنتِ لا تجلسين معي» تُغلِق البيت، و«أنا أحتاج أن أجلس معك عشر دقائق» تفتحه.",
    "sub": "",
    "source": "",
    "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-04-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-04-a4.pdf"
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-04-a4.pdf",
+   "shelf": "بيت دافئ",
+   "bab": "mothers"
   },
   {
    "id": "daf-05",
    "type": "بطاقة",
    "batch": "bag-2026-12-22-daf2",
-   "badge": "دفء البيوت",
+   "badge": "بيت دافئ",
    "quote": "عشرُ دقائق — عشرُ دقائق كل يوم، بلا هاتف، تُعيد إلى البيت أكثر مما تُعيده سنةٌ من الوعود. اسأل عن يومها، واسمع من غير أن تحاكم.",
    "sub": "",
    "source": "",
    "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-05-share.png",
-   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-05-a4.pdf"
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-22-daf2/daf-05-a4.pdf",
+   "shelf": "بيت دافئ",
+   "bab": "mothers"
   },
   {
    "id": "d13-01",
