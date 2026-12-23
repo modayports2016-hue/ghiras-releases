@@ -1,8 +1,63 @@
 {
- "version": 19,
- "batch": "bag-2026-12-22",
- "updated": "2026-12-22T15:50:00+02:00",
+ "version": 20,
+ "batch": "bag-2026-12-23",
+ "updated": "2026-12-23T07:35:00+02:00",
  "items": [
+  {
+   "id": "d14-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-23",
+   "badge": "غراس التربوية",
+   "quote": "إنَّ الله لا ينظر إلى صوركم وأموالكم، ولكن ينظر إلى قلوبكم وأعمالكم (رواه مسلم)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-01-a4.pdf"
+  },
+  {
+   "id": "d14-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-23",
+   "badge": "غراس التربوية",
+   "quote": "ليس كلُّ حبٍّ يُذَمّ: حبُّ الولد والزوجة والأخ حبٌّ في الله ولله، وإنما يُذَمّ الحبُّ الذي يزاحم محبةَ الله في القلب",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-02-a4.pdf"
+  },
+  {
+   "id": "d14-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-23",
+   "badge": "غراس التربوية",
+   "quote": "ما ابتُلي أحدٌ بالعشق إلا لنقصِ توحيده وإيمانه",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-03-a4.pdf"
+  },
+  {
+   "id": "d14-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-23",
+   "badge": "غراس التربوية",
+   "quote": "صحّةُ القلب بالإيمان تُحفَظ بالمِثل، ومرضُه يُدفَع بالضدّ",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-04-a4.pdf"
+  },
+  {
+   "id": "d14-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-23",
+   "badge": "غراس التربوية",
+   "quote": "يتعاهَد قلبَه: قيامَ آخر الليل، وما بين الأذان والإقامة، والسجودَ، وأدبارَ الصلوات، والاستغفار",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-23/bag-23-05-a4.pdf"
+  },
   {
    "id": "daf-01",
    "type": "بطاقة",
