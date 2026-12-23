@@ -1,7 +1,15 @@
 {
- "version": 17,
- "updated": "2026-12-20",
+ "version": 18,
+ "updated": "2026-12-23",
  "items": [
+  {
+   "id": "anas-billah",
+   "title": "الأنس بالله",
+   "body": "هو أن تجد في الله سندًا وطمأنينة وراحة، وتشعر أن وجوده معك يكفيك عن كل شيء.",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/anas-billah.jpg",
+   "date": "2026-12-23",
+   "category": "بوستات دعوية"
+  },
   {
    "id": "siyam-ithnayn",
    "title": "غدًا صيام يوم الإثنين",
