@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "updated": "2026-12-23",
+  "enabled": true,
+  "mode": "eve",
+  "fromHour": 17,
+  "_note": "mode=eve: الإعلان يظهر من الساعة fromHour بالليل لصيام بكرة. mode=day: يظهر في نفس اليوم. weekday: 0=الأحد ... 1=الاثنين ... 4=الخميس. الأيام البيض: day = اليوم الهجري. أي عنصر من غير image بيتجاهل.",
+  "items": [
+    { "key": "monday", "kind": "weekly", "weekday": 1, "title": "غدًا صيام الاثنين", "image": "" },
+    { "key": "thursday", "kind": "weekly", "weekday": 4, "title": "غدًا صيام الخميس", "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/fasting/thursday.jpg" },
+    { "key": "white13", "kind": "hijri", "day": 13, "title": "غدًا أول الأيام البيض", "image": "" },
+    { "key": "white14", "kind": "hijri", "day": 14, "title": "غدًا الأيام البيض", "image": "" },
+    { "key": "white15", "kind": "hijri", "day": 15, "title": "غدًا آخر الأيام البيض", "image": "" }
+  ]
+}
