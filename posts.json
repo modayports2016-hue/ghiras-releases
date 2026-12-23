@@ -1,7 +1,15 @@
 {
- "version": 22,
+ "version": 23,
  "updated": "2026-12-23",
  "items": [
+  {
+   "id": "nasal-allah-al-halal",
+   "title": "نسأل الله الحلال",
+   "body": "اللهم اكفنا بحلالك عن حرامك، وأغننا بفضلك عمّن سواك.",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/nasal-allah-al-halal.jpg",
+   "date": "2026-12-23",
+   "category": "بوستات دعوية"
+  },
   {
    "id": "la-taqlaq",
    "title": "لا تقلق",
