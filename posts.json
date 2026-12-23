@@ -1,7 +1,15 @@
 {
- "version": 18,
+ "version": 19,
  "updated": "2026-12-23",
  "items": [
+  {
+   "id": "siyam-khamis",
+   "title": "غدًا صيام الخميس",
+   "body": "",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/fasting/thursday.jpg",
+   "date": "2026-12-23",
+   "category": "بوستات دعوية"
+  },
   {
    "id": "anas-billah",
    "title": "الأنس بالله",
