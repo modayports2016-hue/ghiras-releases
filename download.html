@@ -55,7 +55,7 @@ footer a{color:var(--sage)}
 <div class="badges"><span class="badge">مجاني بالكامل</span><span class="badge">بدون إعلانات</span><span class="badge gold">يعمل بدون إنترنت</span></div>
 <div class="cta">
 <a class="btn" href="https://github.com/modayports2016-hue/ghiras-releases/releases/download/v2.1.59/1-ghiras.apk" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 12 5 5 5-5"/><path d="M5 21h14"/></svg>تحميل التطبيق (APK)</a>
-<div class="meta"><span>الإصدار <b id="m-ver">٢٫١٫٥٩</b></span><span>الحجم <b id="m-size">٤٥٫٤ ميجابايت</b></span><span>أندرويد <b>٥٫٠ وأحدث</b></span><span>تاريخ النشر <b id="m-date">١٣ ديسمبر ٢٠٢٦</b></span><span id="m-dl-wrap" hidden>التحميلات <b id="m-dl">—</b></span></div>
+<div class="meta"><span>الإصدار <b id="m-ver">٢٫١٫٥٩</b></span><span>الحجم <b id="m-size">٤٥٫٤ ميجابايت</b></span><span>أندرويد <b>٥٫٠ وأحدث</b></span><span>تاريخ النشر <b id="m-date">١٣ ديسمبر ٢٠٢٦</b></span><span id="m-dl-wrap" hidden>تحميل مباشر (جيت هاب) <b id="m-dl">—</b></span></div>
 <p class="note">الملف مباشر من صفحة الإصدارات، وموقّع. لو التطبيق مثبّت عندك، التحديث بيتسطّب فوقه وبيحفظ بياناتك.</p>
 </div>
 </header>
@@ -96,10 +96,11 @@ footer a{color:var(--sage)}
     if(n>=3&&n<=10) return n2ar(n)+' مرات';
     return n2ar(n)+' مرة';
   }
-  // العدّاد تراكمي: أساس محفوظ في counter.json + تحميلات الإصدار الحالي من GitHub.
-  var baseP = fetch('counter.json',{cache:'no-store'})
+  // عدد التحميل المباشر: أساس من counters.json (بيتحدّث دوريًا)، وبعدين تحديث من GitHub API لو شغّال.
+  function fmtN(n){return n2ar(String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u066C'));}
+  var baseP = fetch('counters.json',{cache:'no-store'})
     .then(function(r){return r.ok?r.json():null})
-    .then(function(j){var n=Number(j&&j.total_so_far);return (isFinite(n)&&n>=0)?n:null;})
+    .then(function(j){var n=Number(j&&j.apk_direct);return (isFinite(n)&&n>=0)?n:null;})
     .catch(function(){return null;});
   var relP = fetch('https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases?per_page=30',{cache:'no-store'})
     .then(function(r){return r.ok?r.json():null})
@@ -126,14 +127,22 @@ footer a{color:var(--sage)}
       if(a&&a.size){var mb=(a.size/1048576).toFixed(1);var s=document.getElementById('m-size');if(s)s.textContent=n2ar(mb)+' ميجابايت';}
       if(d.published_at){var dt=new Date(d.published_at);var months=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];var dd=document.getElementById('m-date');if(dd)dd.textContent=n2ar(dt.getDate())+' '+months[dt.getMonth()]+' '+n2ar(dt.getFullYear());}
     }
-    var cur=null;
-    if(d&&d.assets&&d.assets[0]&&typeof d.assets[0].download_count==='number'&&isFinite(d.assets[0].download_count)&&d.assets[0].download_count>=0){cur=d.assets[0].download_count;}
     var w=document.getElementById('m-dl-wrap'), n=document.getElementById('m-dl');
     if(!w||!n) return;
-    if(base===null&&cur===null){ w.setAttribute('hidden',''); return; }  // مفيش رقم موثوق: نخفي بدل ما نعرض صفر
-    var total=(base===null?0:base)+(cur===null?0:cur);
-    n.textContent=dlText(total);
-    w.removeAttribute('hidden');
+    if(base===null){ w.setAttribute('hidden',''); } else { n.textContent=fmtN(base); w.removeAttribute('hidden'); }
+    // مجموع تحميل الـAPK من كل الإصدارات (قراءة عامة بدون توكن)
+    var tot=0,pg=1;
+    function sumStep(){
+      fetch('https://api.github.com/repos/modayports2016-hue/ghiras-releases/releases?per_page=100&page='+pg,{cache:'no-store'})
+        .then(function(r){return r.ok?r.json():null;})
+        .then(function(list){
+          if(!Array.isArray(list)) return;
+          list.forEach(function(rel){(rel.assets||[]).forEach(function(a){if(/\.apk$/i.test(a.name||'')) tot+=(a.download_count||0);});});
+          if(tot>0){ n.textContent=fmtN(tot); w.removeAttribute('hidden'); }
+          if(list.length===100){pg++;sumStep();}
+        }).catch(function(){});
+    }
+    sumStep();
   }).catch(function(){});
 })();
 </script>
