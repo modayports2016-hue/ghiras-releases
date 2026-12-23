@@ -1,7 +1,15 @@
 {
- "version": 20,
+ "version": 21,
  "updated": "2026-12-23",
  "items": [
+  {
+   "id": "kam-shasi-al-farq",
+   "title": "كم هو شاسع الفرق",
+   "body": "امرأتان أمام المرآة: الأولى تبحث عن إعجاب الناس… والثانية تبحث عن رضا الله، وأمن قلبها وطمأنينتها.\nفاختاري لنفسك طريق الطمأنينة؛ فيه الجمال الحقيقي والسعادة الدائمة.",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/kam-shasi-al-farq.jpg",
+   "date": "2026-12-23",
+   "category": "بوستات دعوية"
+  },
   {
    "id": "siyam-khamis",
    "title": "غدًا صيام الخميس",
