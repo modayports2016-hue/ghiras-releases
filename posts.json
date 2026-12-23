@@ -1,7 +1,15 @@
 {
- "version": 21,
+ "version": 22,
  "updated": "2026-12-23",
  "items": [
+  {
+   "id": "la-taqlaq",
+   "title": "لا تقلق",
+   "body": "هناك أيام بحياتك كنت تظنها لن تمر.. كانت همّك الكبير.. مرّت ولعلك نسيتها.. والآن أيضًا سيمرّ..\nلا تقلق.",
+   "image": "https://cdn.jsdelivr.net/gh/modayports2016-hue/ghiras-releases@audio/audio/posts/la-taqlaq.jpg",
+   "date": "2026-12-23",
+   "category": "بوستات دعوية"
+  },
   {
    "id": "kam-shasi-al-farq",
    "title": "كم هو شاسع الفرق",
