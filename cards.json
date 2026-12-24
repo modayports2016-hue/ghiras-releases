@@ -1,8 +1,63 @@
 {
- "version": 20,
- "batch": "bag-2026-12-23",
- "updated": "2026-12-23T07:35:00+02:00",
+ "version": 21,
+ "batch": "bag-2026-12-24",
+ "updated": "2026-12-24T07:35:00+02:00",
  "items": [
+  {
+   "id": "d15-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-24",
+   "badge": "غراس التربوية",
+   "quote": "قلوبُ العباد بين أصبعين من أصابع الرحمن، يقلِّبها كيف يشاء (رواه مسلم)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-01-a4.pdf"
+  },
+  {
+   "id": "d15-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-24",
+   "badge": "غراس التربوية",
+   "quote": "إذا أخذتما مضجعَكما: كبِّرا أربعًا وثلاثين، وسبِّحا ثلاثًا وثلاثين، واحمَدا ثلاثًا وثلاثين (متفق عليه)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-02-a4.pdf"
+  },
+  {
+   "id": "d15-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-24",
+   "badge": "غراس التربوية",
+   "quote": "لا حولَ ولا قوّة إلا بالله: بها تُحمَل الأفكار، وتُقابَل الأهوال، ويُنال رفيعُ الأحوال",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-03-a4.pdf"
+  },
+  {
+   "id": "d15-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-24",
+   "badge": "غراس التربوية",
+   "quote": "ولا يسأمَنّ من الدعاء؛ فإن النصرَ مع الصبر، والفرجَ مع الكرب، وأنَّ مع العُسرِ يُسرًا",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-04-a4.pdf"
+  },
+  {
+   "id": "d15-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-24",
+   "badge": "غراس التربوية",
+   "quote": "إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ (الزمر: ١٠)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-24/bag-24-05-a4.pdf"
+  },
   {
    "id": "d14-01",
    "type": "بطاقة",
