@@ -1,8 +1,63 @@
 {
- "version": 21,
- "batch": "bag-2026-12-24",
- "updated": "2026-12-24T07:35:00+02:00",
+ "version": 22,
+ "batch": "bag-2026-12-25",
+ "updated": "2026-12-25T07:40:00+02:00",
  "items": [
+  {
+   "id": "d16-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-25",
+   "badge": "غراس التربوية",
+   "quote": "الكلامُ بذكرِ الله حسن، والفكرةُ في نعمِ الله أفضلُ العبادة (عمر بن عبد العزيز)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-01-a4.pdf"
+  },
+  {
+   "id": "d16-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-25",
+   "badge": "غراس التربوية",
+   "quote": "ما طالت فِكرةُ امرئٍ قط إلا فهِم، ولا فهِم امرؤٌ قط إلا علِم، ولا علِم امرؤٌ قط إلا عمِل (وهب بن منبه)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-02-a4.pdf"
+  },
+  {
+   "id": "d16-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-25",
+   "badge": "غراس التربوية",
+   "quote": "إني لأخرج من منزلي، فما يقع بصري على شيء إلا رأيتُ لله عليّ فيه نعمة، ولي فيه عِبرة (أبو سليمان الداراني)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-03-a4.pdf"
+  },
+  {
+   "id": "d16-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-25",
+   "badge": "غراس التربوية",
+   "quote": "التدبُّرُ يُوقع صاحبه من الإيمان على ما لا يُوقعه عليه العملُ المجرَّد (ابن القيم)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-04-a4.pdf"
+  },
+  {
+   "id": "d16-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-25",
+   "badge": "غراس التربوية",
+   "quote": "وَيَتَفَكَّرُونَ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا (آل عمران: ١٩١)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-25/bag-25-05-a4.pdf"
+  },
   {
    "id": "d15-01",
    "type": "بطاقة",
