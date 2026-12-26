@@ -1,8 +1,63 @@
 {
- "version": 22,
- "batch": "bag-2026-12-25",
- "updated": "2026-12-25T07:40:00+02:00",
+ "version": 23,
+ "batch": "bag-2026-12-26",
+ "updated": "2026-12-26T07:20:00+02:00",
  "items": [
+  {
+   "id": "d17-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-26",
+   "badge": "غراس التربوية",
+   "quote": "نِعْمَ المالُ الصالحُ للرجلِ الصالح (رواه البخاري في الأدب المفرد، وصححه الألباني)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-01-a4.pdf"
+  },
+  {
+   "id": "d17-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-26",
+   "badge": "غراس التربوية",
+   "quote": "أتّجِرُ لأصونَ به وجهي، وأُكرمَ به عِرضي، وأستعينَ به على طاعةِ ربّي (عبد الله بن المبارك)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-02-a4.pdf"
+  },
+  {
+   "id": "d17-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-26",
+   "badge": "غراس التربوية",
+   "quote": "الدنيا حجابٌ عن الله لأعدائه، ومطيّةٌ موصِّلةٌ إليه لأوليائه (أبو سليمان الداراني)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-03-a4.pdf"
+  },
+  {
+   "id": "d17-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-26",
+   "badge": "غراس التربوية",
+   "quote": "من فضيلةِ المالِ أنَّ اللهَ سمّاه قَرضًا، وهو المالكُ له، ليدلَّ على أنّه مما يُتقرَّبُ به إليه",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-04-a4.pdf"
+  },
+  {
+   "id": "d17-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-26",
+   "badge": "غراس التربوية",
+   "quote": "فَإِذَا قُضِيَتِ الصَّلَاةُ فَانتَشِرُوا فِي الْأَرْضِ وَابْتَغُوا مِن فَضْلِ اللَّهِ (الجمعة: ١٠)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-26/bag-26-05-a4.pdf"
+  },
   {
    "id": "d16-01",
    "type": "بطاقة",
