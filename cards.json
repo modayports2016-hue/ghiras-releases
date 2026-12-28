@@ -1,8 +1,63 @@
 {
- "version": 24,
- "batch": "bag-2026-12-27",
- "updated": "2026-12-27T07:20:00+02:00",
+ "version": 25,
+ "batch": "bag-2026-12-28",
+ "updated": "2026-12-28T07:00:00+02:00",
  "items": [
+  {
+   "id": "d19-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-28",
+   "badge": "غراس التربوية",
+   "quote": "اسْتَفْتِ قَلْبَكَ: الْبِرُّ مَا اطْمَأَنَّتْ إِلَيْهِ النَّفْسُ، وَالْإِثْمُ مَا حَاكَ فِي النَّفْسِ وَتَرَدَّدَ فِي الصَّدْرِ، وَإِنْ أَفْتَاكَ النَّاسُ وَأَفْتَوْكَ (رواه أحمد، وحسَّنه النووي)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-01-a4.pdf"
+  },
+  {
+   "id": "d19-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-28",
+   "badge": "غراس التربوية",
+   "quote": "كُلَّمَا حَصَّلْتُ شَيْئًا مِنَ الدُّنْيَا بِنَوْعٍ مِنَ الرُّخَصِ فَاتَنِي مِنْ قَلْبِي شَيْءٌ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-02-a4.pdf"
+  },
+  {
+   "id": "d19-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-28",
+   "badge": "غراس التربوية",
+   "quote": "النَّوْمُ عَلَى الْمَزَابِلِ مَعَ سَلَامَةِ الْقَلْبِ مِنَ الْكَدَرِ أَلَذُّ مِنْ تَكْأَةِ الْمُلُوكِ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-03-a4.pdf"
+  },
+  {
+   "id": "d19-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-28",
+   "badge": "غراس التربوية",
+   "quote": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا ۚ وَإِنَّ اللَّهَ لَمَعَ الْمُحْسِنِينَ (العنكبوت: ٦٩)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-04-a4.pdf"
+  },
+  {
+   "id": "d19-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-28",
+   "badge": "غراس التربوية",
+   "quote": "يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ ۙ إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ (الشعراء: ٨٨-٨٩)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-28/bag-28-05-a4.pdf"
+  },
   {
    "id": "d18-01",
    "type": "بطاقة",
