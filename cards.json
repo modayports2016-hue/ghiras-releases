@@ -1,8 +1,63 @@
 {
- "version": 25,
- "batch": "bag-2026-12-28",
- "updated": "2026-12-28T07:00:00+02:00",
+ "version": 26,
+ "batch": "bag-2026-12-29",
+ "updated": "2026-12-29T07:25:00+02:00",
  "items": [
+  {
+   "id": "d20-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-29",
+   "badge": "غراس التربوية",
+   "quote": "لَا إِلَهَ إِلَّا اللَّهُ، إِنَّ لِلْمَوْتِ سَكَرَاتٍ (رواه البخاري)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-01-a4.pdf"
+  },
+  {
+   "id": "d20-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-29",
+   "badge": "غراس التربوية",
+   "quote": "مِنْ أَظْرَفِ الْأَشْيَاءِ إِفَاقَةُ الْمُحْتَضَرِ عِنْدَ مَوْتِهِ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-02-a4.pdf"
+  },
+  {
+   "id": "d20-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-29",
+   "badge": "غراس التربوية",
+   "quote": "حَتَّى إِذَا جَاءَ أَحَدَهُمُ الْمَوْتُ قَالَ رَبِّ ارْجِعُونِ لَعَلِّي أَعْمَلُ صَالِحًا فِيمَا تَرَكْتُ ۚ كَلَّا (المؤمنون: ٩٩-١٠٠)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-03-a4.pdf"
+  },
+  {
+   "id": "d20-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-29",
+   "badge": "غراس التربوية",
+   "quote": "لَوْ لَمْ يَكُنْ بَيْنَ يَدَيِ الْعَبْدِ إِلَّا سَكَرَاتُ الْمَوْتِ لَكَانَ جَدِيرًا أَنْ يَتَمَغَّصَ عَلَيْهِ عَيْشُهُ (الغزالي)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-04-a4.pdf"
+  },
+  {
+   "id": "d20-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-29",
+   "badge": "غراس التربوية",
+   "quote": "الْقَبْرُ أَوَّلُ مَنَازِلِ الْآخِرَةِ، فَإِنْ نَجَا مِنْهُ فَمَا بَعْدَهُ أَيْسَرُ مِنْهُ، وَإِنْ لَمْ يَنْجُ مِنْهُ فَمَا بَعْدَهُ أَشَدُّ (رواه الترمذي، وحسَّنه الألباني)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-29/bag-29-05-a4.pdf"
+  },
   {
    "id": "d19-01",
    "type": "بطاقة",
