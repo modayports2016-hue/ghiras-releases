@@ -1,8 +1,63 @@
 {
- "version": 26,
- "batch": "bag-2026-12-29",
- "updated": "2026-12-29T07:25:00+02:00",
+ "version": 27,
+ "batch": "bag-2026-12-30",
+ "updated": "2026-12-30T06:55:00+02:00",
  "items": [
+  {
+   "id": "d21-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-30",
+   "badge": "غراس التربوية",
+   "quote": "تَأَمَّلْتُ الْعِلْمَ وَالْمَيْلَ إِلَيْهِ وَالتَّشَاغُلَ بِهِ، فَإِذَا هُوَ يُقَوِّي الْقَلْبَ قُوَّةً تَمِيلُ بِهِ إِلَى نَوْعِ قَسَاوَةٍ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-01-a4.pdf"
+  },
+  {
+   "id": "d21-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-30",
+   "badge": "غراس التربوية",
+   "quote": "فَإِذَا تَأَمَّلْتُ بَابَ الْمُعَامَلَاتِ قَلَّ الْأَمَلُ، وَرَقَّ الْقَلْبُ، وَجَاءَتِ الدُّمُوعُ، وَطَابَتِ الْمُنَاجَاةُ، وَغَشِيَتِ السَّكِينَةُ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-02-a4.pdf"
+  },
+  {
+   "id": "d21-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-30",
+   "badge": "غراس التربوية",
+   "quote": "لَوْ كُنْتُمْ كَمَا تَكُونُونَ عِنْدِي لَصَافَحَتْكُمُ الْمَلَائِكَةُ عَلَى فُرُشِكُمْ، يَا حَنْظَلَةُ سَاعَةً وَسَاعَةً (رواه ابن ماجه، وصححه الألباني)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-03-a4.pdf"
+  },
+  {
+   "id": "d21-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-30",
+   "badge": "غراس التربوية",
+   "quote": "أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَن تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ وَمَا نَزَلَ مِنَ الْحَقِّ (الحديد: ١٦)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-04-a4.pdf"
+  },
+  {
+   "id": "d21-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-30",
+   "badge": "غراس التربوية",
+   "quote": "وَلَوْلَا قُوَّةُ الْقَلْبِ وَطُولُ الْأَمَلِ لَمْ يَقَعِ التَّشَاغُلُ بِهِ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-30/bag-30-05-a4.pdf"
+  },
   {
    "id": "d20-01",
    "type": "بطاقة",
