@@ -1,8 +1,63 @@
 {
- "version": 27,
- "batch": "bag-2026-12-30",
- "updated": "2026-12-30T06:55:00+02:00",
+ "version": 28,
+ "batch": "bag-2026-12-31",
+ "updated": "2026-12-31T07:26:00+02:00",
  "items": [
+  {
+   "id": "d22-01",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-31",
+   "badge": "غراس التربوية",
+   "quote": "وَكَانَ أَنْفَعَهُمْ لِي فِي صُحْبَتِهِ الْعَامِلُ مِنْهُمْ بِعِلْمِهِ، وَإِنْ كَانَ غَيْرُهُ أَعْلَمَ مِنْهُ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-01-a4.pdf"
+  },
+  {
+   "id": "d22-02",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-31",
+   "badge": "غراس التربوية",
+   "quote": "الْمِسْكِينُ كُلُّ الْمِسْكِينِ مَنْ ضَاعَ عُمُرُهُ فِي عِلْمٍ لَمْ يَعْمَلْ بِهِ، فَفَاتَتْهُ لَذَّاتُ الدُّنْيَا وَخَيْرَاتُ الْآخِرَةِ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-02-a4.pdf"
+  },
+  {
+   "id": "d22-03",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-31",
+   "badge": "غراس التربوية",
+   "quote": "كَمْ مِنْ حَرِيصٍ جَامِعٍ لِلْعِلْمِ لَيْسَ بِمُنْتَفِعٍ وَلَا نَافِعٍ (الأوزاعي)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-03-a4.pdf"
+  },
+  {
+   "id": "d22-04",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-31",
+   "badge": "غراس التربوية",
+   "quote": "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ (المجادلة: ١١)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-04-a4.pdf"
+  },
+  {
+   "id": "d22-05",
+   "type": "بطاقة",
+   "batch": "bag-2026-12-31",
+   "badge": "غراس التربوية",
+   "quote": "رَأْسُ الْفِقْهِ الْعَمَلُ بِالْعِلْمِ (الخطيب البغدادي)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2026-12-31/bag-31-05-a4.pdf"
+  },
   {
    "id": "d21-01",
    "type": "بطاقة",
