@@ -1,8 +1,63 @@
 {
- "version": 28,
- "batch": "bag-2026-12-31",
- "updated": "2026-12-31T07:26:00+02:00",
+ "version": 29,
+ "batch": "bag-2027-01-01",
+ "updated": "2027-01-01T06:52:00+02:00",
  "items": [
+  {
+   "id": "d23-01",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-01",
+   "badge": "غراس التربوية",
+   "quote": "أَضَرُّ مَا عَلَى الْمَرِيضِ التَّخْلِيطُ، وَمَا مِنْ أَحَدٍ إِلَّا وَهُوَ مَرِيضٌ بِالْهَوَى، وَالْحِمْيَةُ عَنْهُ رَأْسُ الدَّوَاءِ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-01-a4.pdf"
+  },
+  {
+   "id": "d23-02",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-01",
+   "badge": "غراس التربوية",
+   "quote": "إِنَّ اللَّهَ إِذَا أَحَبَّ عَبْدًا حَمَاهُ مِنَ الدُّنْيَا كَمَا يَحْمِي أَحَدُكُمْ مَرِيضَهُ عَنِ الطَّعَامِ وَالشَّرَابِ (رواه الحاكم، وصححه على شرط الشيخين)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-02-a4.pdf"
+  },
+  {
+   "id": "d23-03",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-01",
+   "badge": "غراس التربوية",
+   "quote": "إِنَّهُمْ يُضْعِفُونَ قُوَى يَقِينِهِمْ، وَكُلَّمَا زَادَتِ الْمُخَالَطَةُ فَقَدُوا دَلِيلَهُمْ عِنْدَ الْمُرِيدِينَ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-03-a4.pdf"
+  },
+  {
+   "id": "d23-04",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-01",
+   "badge": "غراس التربوية",
+   "quote": "وَقَدْ يَكُونُ بِحِفْظِ النَّامُوسِ فِي إِظْهَارِ التَّخَشُّعِ لِاجْتِلَابِ مَحَبَّةِ الْعَوَامِّ، فَاللَّهَ اللَّهَ، فَإِنَّ نَاقِدَ الْجَزَاءِ بَصِيرٌ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-04-a4.pdf"
+  },
+  {
+   "id": "d23-05",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-01",
+   "badge": "غراس التربوية",
+   "quote": "الْهَوَى مَا خَالَطَ شَيْئًا إِلَّا أَفْسَدَهُ (ابن الجوزي)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-01/bag-01-05-a4.pdf"
+  },
   {
    "id": "d22-01",
    "type": "بطاقة",
