@@ -1,8 +1,63 @@
 {
- "version": 29,
- "batch": "bag-2027-01-01",
- "updated": "2027-01-01T06:52:00+02:00",
+ "version": 30,
+ "batch": "bag-2027-01-02",
+ "updated": "2027-01-02T07:20:00+02:00",
  "items": [
+  {
+   "id": "d24-01",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-02",
+   "badge": "غراس التربوية",
+   "quote": "رَأَيْتُ عُمُومَ الْخَلْقِ يَدْفَعُونَ الزَّمَانَ دَفْعًا عَجِيبًا: إِنْ طَالَ اللَّيْلُ فَبِحَدِيثٍ لَا يَنْفَعُ، وَإِنْ طَالَ النَّهَارُ فَبِالنَّوْمِ (ابن الجوزي، صيد الخاطر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-01-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-01-a4.pdf"
+  },
+  {
+   "id": "d24-02",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-02",
+   "badge": "غراس التربوية",
+   "quote": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ: الصِّحَّةُ وَالْفَرَاغُ (رواه البخاري)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-02-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-02-a4.pdf"
+  },
+  {
+   "id": "d24-03",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-02",
+   "badge": "غراس التربوية",
+   "quote": "يَا ابْنَ آدَمَ، إِنَّمَا أَنْتَ أَيَّامٌ مَعْدُودَةٌ، كُلَّمَا مَضَى يَوْمٌ مَضَى بَعْضُكَ (الحسن البصري)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-03-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-03-a4.pdf"
+  },
+  {
+   "id": "d24-04",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-02",
+   "badge": "غراس التربوية",
+   "quote": "إِضَاعَةُ الْوَقْتِ أَشَدُّ مِنَ الْمَوْتِ (ابن القيم)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-04-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-04-a4.pdf"
+  },
+  {
+   "id": "d24-05",
+   "type": "بطاقة",
+   "batch": "bag-2027-01-02",
+   "badge": "غراس التربوية",
+   "quote": "وَالْعَصْرِ إِنَّ الْإِنسَانَ لَفِي خُسْرٍ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ (العصر)",
+   "sub": "",
+   "source": "",
+   "share_image_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-05-share.png",
+   "a4_pdf_url": "https://github.com/modayports2016-hue/ghiras-releases/releases/download/bag-2027-01-02/bag-02-05-a4.pdf"
+  },
   {
    "id": "d23-01",
    "type": "بطاقة",
